@@ -721,7 +721,7 @@ Guides publiés (36) : `administration-publique`, `aeronautique-espace`, `agricu
 | 71 | `systeme-os` | Utilitaires | Informatique — Système & OS | Outils utilitaires pour l’administration et l’observation des systèmes. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 72 | `telechargement` | Utilitaires | Nouvelles catégories consolidées — Téléchargement | Outils de gestion de téléchargements légitimes et de fichiers. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 
-> Relevé du 2026-12-18 : 40 des 72 dépôts cibles sont publics et 32 absents. Dix dépôts manquants ont été créés et leurs branches `main` poussées puis vérifiées. La création s’est arrêtée après le refus de limite secondaire sur `emulation-multi`; ce nom a été vérifié absent et aucune nouvelle tentative n’a été faite.
+> Relevé du 2026-12-18 : 40 des 72 dépôts cibles sont publics et 32 absents. Dix dépôts manquants ont été créés et leurs branches `main` poussées puis vérifiées. Une tentative contrôlée ultérieure de création de `emulation-multi` a de nouveau été refusée par la limite secondaire GitHub; le nom reste absent, aucun dépôt ni push n’a résulté et aucune autre tentative n’est lancée tant que le blocage persiste.
 ## 💻 Scripts de synchronisation et création de dépôts
 
 Les trois scripts et leur manifeste TSV sont dans le même dossier que ce fichier. Le chemin local par défaut est `$HOME/Projets` et reste configurable; aucun script n’écrit dans `.copilot/repos`.
