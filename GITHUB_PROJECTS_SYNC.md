@@ -29,17 +29,17 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 |-------|--------|
 | Propriétaire | `@secouworld` |
 | Dernière mise à jour | `2026-12-18` |
-| Total dépôts détectés (publics du compte) | `41` |
-| Total dépôts du compte (publics et privés) | `43` |
+| Total dépôts détectés (publics du compte) | `45` |
+| Total dépôts du compte (publics et privés) | `47` |
 | Dépôts ciblés uniques | `72` |
-| Dépôts cibles publics présents | `40` |
-| Dépôts cibles absents | `32` |
+| Dépôts cibles publics présents | `44` |
+| Dépôts cibles absents | `28` |
 | Catégories de classement couvertes | `3` (Autre, Logiciel, Utilitaires) |
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
 | Copies de contenu dans `sources-ouvertes` | `16 / 16` (13 guides de catégories + Boxshelf + pays-du-monde + politique) |
-| Statut | `40 dépôts cibles publics vérifiés; 32 absents au relevé du 2026-12-18; création arrêtée après le refus de limite secondaire sur emulation-multi` |
+| Statut | `44 dépôts cibles publics vérifiés; 28 absents au relevé du 2026-12-18; créations reprises après une tentative contrôlée réussie` |
 
 ## 👔 Tous les métiers — Dépôt central
 
@@ -546,7 +546,7 @@ Liste canonique des 46 dépôts non métiers. `configuration` et `pays-du-monde`
 |---------|--------|------------------|-------------|-------------|
 | Arcade | `emulation-arcade` | Utilitaires | Ressources et outils de gestion pour les systèmes d’arcade. | ✅ Public vérifié — guide sourcé, licence MIT et branche main confirmés |
 | Atari | `emulation-atari` | Utilitaires | Ressources et outils de gestion pour les systèmes Atari. | ✅ Public vérifié — guide sourcé, licence MIT et branche main confirmés |
-| Multi-systèmes | `emulation-multi` | Logiciel | Interface de gestion à concevoir pour des bibliothèques multi-systèmes. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Multi-systèmes | [emulation-multi](https://github.com/secouworld/emulation-multi) | Logiciel | Interface de gestion à concevoir pour des bibliothèques multi-systèmes. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`eb87044`) |
 | NeoGeo | `emulation-neogeo` | Utilitaires | Ressources et outils de gestion pour les systèmes NeoGeo. | ✅ Public vérifié — guide sourcé, licence MIT et branche main confirmés |
 | Nintendo | `emulation-nintendo` | Utilitaires | Ressources et outils de gestion pour les systèmes Nintendo. | ✅ Public vérifié — guide sourcé, licence MIT et branche main confirmés |
 | PlayStation | `emulation-playstation` | Utilitaires | Ressources et outils de gestion pour les systèmes PlayStation. | ✅ Public vérifié — guide sourcé, licence MIT et branche main confirmés |
@@ -557,13 +557,13 @@ Liste canonique des 46 dépôts non métiers. `configuration` et `pays-du-monde`
 
 | Domaine | Dépôt | Catégorie finale | Description | État GitHub |
 |---------|--------|------------------|-------------|-------------|
-| Documentation & Autre | `documentation-autre` | Autre | Documentation et ressources générales pour les projets informatiques. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Documentation & Autre | [documentation-autre](https://github.com/secouworld/documentation-autre) | Autre | Documentation et ressources générales pour les projets informatiques. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`4565bd9`) |
 | Hardware & Électronique | `hardware-electronique` | Utilitaires | Outils pratiques et ressources pour le matériel et l’électronique. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | IA & Machine Learning | `ia-machine-learning` | Logiciel | Projets et ressources logicielles autour de l’IA et de l’apprentissage automatique. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Mobile & Applications | `mobile-applications` | Logiciel | Projets d’applications mobiles et ressources associées. | ⏳ Absent — non présent au relevé du 2026-12-17 |
-| Multimédia & Graphisme | `multimedia-graphisme` | Logiciel | Projets logiciels pour la création multimédia et graphique. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Multimédia & Graphisme | [multimedia-graphisme](https://github.com/secouworld/multimedia-graphisme) | Logiciel | Projets logiciels pour la création multimédia et graphique. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`c0d0406`) |
 | Sécurité & Réseau | `securite-reseau` | Utilitaires | Outils défensifs et documentation pour la sécurité et les réseaux. | ⏳ Absent — non présent au relevé du 2026-12-17 |
-| Système & OS | `systeme-os` | Utilitaires | Outils utilitaires pour l’administration et l’observation des systèmes. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Système & OS | [systeme-os](https://github.com/secouworld/systeme-os) | Utilitaires | Outils utilitaires pour l’administration et l’observation des systèmes. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`b1e373a`) |
 
 ### 🧩 Noms consolidés — 15 entrées
 
@@ -615,7 +615,7 @@ Classements opérationnels non spécifiés par l’utilisateur : `commerce-crypt
 
 ## 📦 Dépôts détaillés (tableau)
 
-Inventaire canonique de 72 noms uniques, trié alphabétiquement au sein de chaque catégorie. Au relevé du 2026-12-18, 40 dépôts cibles sont publics et 32 absents; les statuts détaillés distinguent les créations vérifiées, les dépôts préexistants et les contenus locaux.
+Inventaire canonique de 72 noms uniques, trié alphabétiquement au sein de chaque catégorie. Au relevé du 2026-12-18, 44 dépôts cibles sont publics et 28 absents; les statuts détaillés distinguent les créations vérifiées, les dépôts préexistants et les contenus locaux.
 
 Choix éditoriaux non attribués à l’utilisateur : `commerce-crypto` est classé Logiciel, avec une plateforme de consultation comme livrable principal; `espace-occultisme` est classé Autre, comme collection documentaire et de ressources.
 
@@ -642,16 +642,16 @@ Le tableau ci-dessus résume les 12 grandes rubriques; le manifeste détaillé a
 
 ### Guides de ressources — état vérifié
 
-Les 68 dépôts ordinaires disposent chacun d’un `RESSOURCES.md` utile, suivi par Git et commité localement. Chaque guide cite un ou plusieurs projets officiels, leur licence détectée, la source de vérification et les limites d’usage. Vérification au 2026-12-18 : **36 guides poussés et confirmés sur GitHub; 32 guides conservés localement**, car leurs dépôts cibles sont absents. Les 68 guides ont été contrôlés pour la présence d’URL de source et d’information de licence. Aucune catégorie n’est considérée remplie par un simple README ou un squelette.
+Les 68 dépôts ordinaires disposent chacun d’un `RESSOURCES.md` utile, suivi par Git et commité localement. Chaque guide cite un ou plusieurs projets officiels, leur licence détectée, la source de vérification et les limites d’usage. Vérification au 2026-12-18 : **40 guides poussés et confirmés sur GitHub; 28 guides conservés localement**, car leurs dépôts cibles sont absents. Les 68 guides ont été contrôlés pour la présence d’URL de source et d’information de licence. Aucune catégorie n’est considérée remplie par un simple README ou un squelette.
 
-Guides publiés (36) : `administration-publique`, `aeronautique-espace`, `agriculture-peche-foret`, `artisanat-metiers-art`, `btp-construction`, `commerce-vente`, `configuration`, `education-enseignement`, `emulateurs`, `emulation-arcade`, `emulation-atari`, `emulation-neogeo`, `emulation-nintendo`, `emulation-playstation`, `emulation-sega`, `emulation-xbox`, `energie-environnement`, `finance-compta`, `hotellerie-restauration-tourisme`, `immobilier`, `industrie-manufacturing`, `informatique-numerique`, `ingenierie-architecture`, `justice-droit`, `maritime-fluvial`, `marketing-publicite`, `media-communication-arts`, `outils-scripts`, `recherche-science`, `religion-spiritualite`, `rh-recrutement`, `sante-medical`, `securite-defense`, `services-personne-social`, `sport-loisir`, `transport-logistique`.
+Guides publiés (40) : `administration-publique`, `aeronautique-espace`, `agriculture-peche-foret`, `artisanat-metiers-art`, `btp-construction`, `commerce-vente`, `configuration`, `documentation-autre`, `education-enseignement`, `emulateurs`, `emulation-arcade`, `emulation-atari`, `emulation-multi`, `emulation-neogeo`, `emulation-nintendo`, `emulation-playstation`, `emulation-sega`, `emulation-xbox`, `energie-environnement`, `finance-compta`, `hotellerie-restauration-tourisme`, `immobilier`, `industrie-manufacturing`, `informatique-numerique`, `ingenierie-architecture`, `justice-droit`, `maritime-fluvial`, `marketing-publicite`, `media-communication-arts`, `multimedia-graphisme`, `outils-scripts`, `recherche-science`, `religion-spiritualite`, `rh-recrutement`, `sante-medical`, `securite-defense`, `services-personne-social`, `sport-loisir`, `systeme-os`, `transport-logistique`.
 
 | # | Projet | Catégorie | Secteur | Description | Statut GitHub | État local |
 |---:|--------|-----------|---------|-------------|---------------|------------|
 | 1 | `autre-divers` | Autre | Nouvelles catégories consolidées — Autre | Ressources diverses qui ne relèvent d’aucune catégorie dédiée. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 2 | `categorie-conseille` | Autre | Nouvelles catégories — Conseillé | Guides et sélections de ressources et de produits recommandés. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 3 | [configuration](https://github.com/secouworld/configuration) | Autre | Nouvelles catégories consolidées — Configuration | Ressources documentaires et modèles de configuration système. | Public vérifié — exemple Git documenté, RESSOURCES.md, licence MIT; branche main | Dernier commit poussé le 2026-12-18 (`3622a84`) |
-| 4 | `documentation-autre` | Autre | Informatique — Documentation & Autre | Documentation et ressources générales pour les projets informatiques. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 4 | [documentation-autre](https://github.com/secouworld/documentation-autre) | Autre | Informatique — Documentation & Autre | Documentation et ressources générales pour les projets informatiques. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`4565bd9`) |
 | 5 | `espace-occultisme` | Autre | Nouvelles catégories consolidées — Espace & Occultisme | Ressources documentaires de référence sur l’astronomie et les thèmes ésotériques. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 6 | `occulte-esoterisme` | Autre | Nouvelles catégories — Occulte | Ressources documentaires sur l’ésotérisme et les pratiques associées. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 7 | [pays-du-monde](https://github.com/secouworld/pays-du-monde) | Autre | Nouvelles catégories consolidées — Pays du monde | Ressources documentaires de référence sur les pays du monde. | Public vérifié — fiches administratives France, Royaume-Uni et États-Unis; licence MIT présente | Dernier commit poussé le 2026-12-17 (`e495133`); contenu existant préservé |
@@ -666,7 +666,7 @@ Guides publiés (36) : `administration-publique`, `aeronautique-espace`, `agricu
 | 16 | `commerce-electronique` | Logiciel | Nouvelles catégories — Commerce | Espace de projets pour le commerce en ligne et les marketplaces. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 17 | [commerce-vente](https://github.com/secouworld/commerce-vente) | Logiciel | Métiers — Commerce & Vente | Outils numériques destinés aux équipes de vente et aux commerces. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
 | 18 | [education-enseignement](https://github.com/secouworld/education-enseignement) | Logiciel | Métiers — Éducation & Enseignement | Ressources et idées d’outils numériques pour l’enseignement. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
-| 19 | `emulation-multi` | Logiciel | Consoles — Multi-systèmes | Interface de gestion à concevoir pour des bibliothèques multi-systèmes. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 19 | [emulation-multi](https://github.com/secouworld/emulation-multi) | Logiciel | Consoles — Multi-systèmes | Interface de gestion à concevoir pour des bibliothèques multi-systèmes. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`eb87044`) |
 | 20 | `espace-astronomie` | Logiciel | Nouvelles catégories — Espace | Projets logiciels dédiés à l’astronomie et à l’observation spatiale. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 21 | `films-videos` | Logiciel | Nouvelles catégories consolidées — Films & Vidéos | Application à concevoir pour organiser un catalogue de films et de vidéos. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 22 | `films-videotheque` | Logiciel | Nouvelles catégories — Films | Application à concevoir pour cataloguer une vidéothèque personnelle. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
@@ -683,7 +683,7 @@ Guides publiés (36) : `administration-publique`, `aeronautique-espace`, `agricu
 | 33 | [marketing-publicite](https://github.com/secouworld/marketing-publicite) | Logiciel | Métiers — Marketing & Publicité | Outils numériques pour planifier et mesurer les actions marketing. | Public vérifié — dépôt créé; README et LICENSE présents | Commit initial poussé le 2026-12-17 |
 | 34 | [media-communication-arts](https://github.com/secouworld/media-communication-arts) | Logiciel | Métiers — Média, Communication & Arts | Outils à concevoir pour les médias, la communication et les arts. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
 | 35 | `mobile-applications` | Logiciel | Informatique — Mobile & Applications | Projets d’applications mobiles et ressources associées. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
-| 36 | `multimedia-graphisme` | Logiciel | Informatique — Multimédia & Graphisme | Projets logiciels pour la création multimédia et graphique. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 36 | [multimedia-graphisme](https://github.com/secouworld/multimedia-graphisme) | Logiciel | Informatique — Multimédia & Graphisme | Projets logiciels pour la création multimédia et graphique. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`c0d0406`) |
 | 37 | `musique-audiotheque` | Logiciel | Nouvelles catégories — Musique | Projets logiciels pour organiser des bibliothèques musicales. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 38 | [politique](https://github.com/secouworld/politique) | Logiciel | Bibliothèque historique — Politique | Chronologie sourcée des présidents et dirigeants par pays et période, avec titres exacts, dates et lacunes explicites. | Public vérifié — 25 entrées France et 80 périodes de Premiers ministres britanniques; corpus partiel | Dernier commit poussé le 2026-12-17 (`e459456`); 54 biographies officielles uniques vérifiées HTTP 200 |
 | 39 | `radio-webradio` | Logiciel | Nouvelles catégories — Radio | Projet logiciel pour organiser une webradio et ses programmes. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
@@ -718,10 +718,10 @@ Guides publiés (36) : `administration-publique`, `aeronautique-espace`, `agricu
 | 68 | `recherche-veille` | Utilitaires | Nouvelles catégories consolidées — Recherche & Veille | Outils utilitaires de recherche documentaire et de veille. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 69 | [religion-spiritualite](https://github.com/secouworld/religion-spiritualite) | Utilitaires | Métiers — Religion & Spiritualité | Outils pratiques de gestion pour les communautés religieuses. | Public vérifié — dépôt créé; README et LICENSE présents | Commit initial poussé le 2026-12-17 |
 | 70 | `securite-reseau` | Utilitaires | Informatique — Sécurité & Réseau | Outils défensifs et documentation pour la sécurité et les réseaux. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
-| 71 | `systeme-os` | Utilitaires | Informatique — Système & OS | Outils utilitaires pour l’administration et l’observation des systèmes. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 71 | [systeme-os](https://github.com/secouworld/systeme-os) | Utilitaires | Informatique — Système & OS | Outils utilitaires pour l’administration et l’observation des systèmes. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`b1e373a`) |
 | 72 | `telechargement` | Utilitaires | Nouvelles catégories consolidées — Téléchargement | Outils de gestion de téléchargements légitimes et de fichiers. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 
-> Relevé du 2026-12-18 : 40 des 72 dépôts cibles sont publics et 32 absents. Dix dépôts manquants ont été créés et leurs branches `main` poussées puis vérifiées. Une tentative contrôlée ultérieure de création de `emulation-multi` a de nouveau été refusée par la limite secondaire GitHub; le nom reste absent, aucun dépôt ni push n’a résulté et aucune autre tentative n’est lancée tant que le blocage persiste.
+> Relevé du 2026-12-18 : 44 des 72 dépôts cibles sont publics et 28 absents. Quatorze dépôts cibles ont été créés et leurs branches `main` poussées puis vérifiées. Après un premier refus de limite secondaire, `emulation-multi` a été créé lors d’une tentative contrôlée ultérieure; quatre dépôts supplémentaires ont ensuite été créés en lot prudent.
 ## 💻 Scripts de synchronisation et création de dépôts
 
 Les trois scripts et leur manifeste TSV sont dans le même dossier que ce fichier. Le chemin local par défaut est `$HOME/Projets` et reste configurable; aucun script n’écrit dans `.copilot/repos`.
@@ -810,8 +810,10 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-17` | Enrichissement des 68 catégories et disponibilité Boxshelf | 68 guides, `web-site` | `✅ 68/68 guides suivis et commitées localement; 26 pushes de guides vérifiés sur les branches publiques, 42 restent locaux pour des dépôts absents. Commit `d425b4f` poussé; [GitHub Pages](https://secouworld.github.io/web-site/) HTTP 200 avec 71 slugs, 85 références, 72 statuts (30 publics/42 absents); 12 modales et 77 emplacements vérifiés dans le navigateur.` |
 | `2026-12-17` | Vérification des copies de contenu consolidées | `sources-ouvertes` | ✅ 16/16 dossiers contiennent du contenu; 13 guides de catégories validés. `03-configuration` est classé Autre, ses exemples sont signalés comme illustratifs et sa licence MIT correspond au fichier du dépôt local. Copies Boxshelf, pays-du-monde et politique vérifiées : 71 slugs/72 statuts, 25 entrées françaises et 80 périodes britanniques, fiches administratives FR/GB/US. |
 | `2026-12-18` | Créations publiques en lots et synchronisation des ressources | 10 dépôts | ✅ `configuration`, `outils-scripts`, `emulateurs`, `emulation-arcade`, `emulation-atari`, `emulation-neogeo`, `emulation-nintendo`, `emulation-playstation`, `emulation-sega` et `emulation-xbox` créés publics; commits initiaux et branche `main` vérifiés. `configuration` a aussi reçu le commit documentaire `3622a84`. Inventaire actualisé : 40/72 cibles publiques, 32 absentes; arrêt au refus de limite secondaire sur `emulation-multi`. |
-| `2026-12-18` | Contrôle d’une nouvelle création | `emulation-multi` | `⛔ Une tentative unique, après vérification du quota API standard, a de nouveau été refusée par la limite secondaire GitHub. Aucun dépôt ni push créé; inventaire live vérifié : 40/72 cibles publiques, 32 absentes. Aucune autre tentative tant que le blocage persiste.` |
+| `2026-12-18` | Contrôle d’une nouvelle création | `emulation-multi` | `⛔ Une première tentative contrôlée a été refusée par la limite secondaire GitHub; le dépôt est resté absent et aucun push n’a eu lieu à ce moment.` |
+| `2026-12-18` | Reprise des créations en lot prudent | 4 dépôts | ✅ `emulation-multi` (`eb87044`), `documentation-autre` (`4565bd9`), `systeme-os` (`b1e373a`) et `multimedia-graphisme` (`c0d0406`) créés publics; branches main, README, LICENSE MIT et RESSOURCES.md vérifiés. Inventaire : 44/72 publics, 28 absents. |
 | `2026-12-18` | Publication et vérification de la carte Boxshelf | `web-site` | ✅ Commit `a8ddad9` poussé; le build GitHub Pages est `built`, l’URL répond HTTP 200 et le JavaScript servi contient les compteurs vérifiés : 40 dépôts publics et 32 absents sur 72. |
+| `2026-12-18` | Actualisation de la carte après les nouvelles créations | `web-site` | ✅ Commit `31e194f` poussé; GitHub Pages répond HTTP 200 et le JavaScript servi vérifie 72 statuts, dont 44 dépôts publics et 28 absents. La copie `sources-ouvertes/02-web-site/open-source-projects.js` est identique. |
 
 ## ⚙️ Comment utiliser ce fichier
 
