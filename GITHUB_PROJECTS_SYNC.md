@@ -38,7 +38,7 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
-| Copies de contenu dans `sources-ouvertes` | `22 / 22` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme + tele-guide + tele-radio) |
+| Copies de contenu dans `sources-ouvertes` | `23 / 23` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme + tele-guide + tele-radio + livres-bibliotheque) |
 | Statut | `72 dépôts cibles publics vérifiés; aucun dépôt cible absent au relevé du 2026-12-18` |
 
 ## 👔 Tous les métiers — Dépôt central
@@ -832,6 +832,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Vérificateur de brouillon WebVTT hors ligne | `videos-platforme` | ✅ Commit `6fba8aab7f1b7d48ee59bb531c3c60277d75d050` publié et SHA distant confirmé; outil local de contrôle de minutage, texte et chevauchements, serveur de prévisualisation lié à `127.0.0.1`, guide des limites et quatre tests Node réussis. Copie miroir ajoutée sous `sources-ouvertes/20-videos-platforme`. |
 | `2026-12-18` | Organisateur de grille TV hors ligne | `tele-guide` | ✅ Commit `618596c78002c3901d045192f26893c2c2ccc4db` publié et SHA distant confirmé; saisie manuelle, tri chronologique, export CSV avec neutralisation des formules, aperçu local lié à `127.0.0.1` et quatre tests Node réussis. Aucune grille de programmes n’est fournie. Copie miroir ajoutée sous `sources-ouvertes/21-tele-guide`. |
 | `2026-12-18` | Liste hors ligne Télé, Radio et Podcasts | `tele-radio` | ✅ Commit `cebe7a90656d03096650e495c77acae8ee322344` publié et SHA distant confirmé; liste locale avec filtre accent-insensible, statuts, liens HTTPS explicites et export CSV protégé contre les formules, aperçu lié à `127.0.0.1` et quatre tests Node réussis. Aucun programme, flux ou média n’est fourni. Copie miroir ajoutée sous `sources-ouvertes/22-tele-radio`. |
+| `2026-12-18` | Catalogue personnel de livres hors ligne | `livres-bibliotheque` | ✅ Commit `e2f8f20adf1e5c934e07c51e65290cd0b525f14d` publié et SHA distant confirmé; références manuelles, recherche accent-insensible, validation ISBN-10/13, statuts de lecture et export CSV avec neutralisation des formules; aperçu local lié à `127.0.0.1`, quatre tests réussis. Aucun livre ou fichier protégé n’est inclus. Copie miroir ajoutée sous `sources-ouvertes/23-livres-bibliotheque`. |
 
 ## ⚙️ Comment utiliser ce fichier
 
