@@ -38,7 +38,7 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
-| Copies de contenu dans `sources-ouvertes` | `26 / 26` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme + tele-guide + tele-radio + livres-bibliotheque + musique-audiotheque + agriculture-peche-foret + btp-construction) |
+| Copies de contenu dans `sources-ouvertes` | `71 / 71 dépôts-catégories uniques` (75 dossiers locaux au total; 4 dossiers hérités/doublons conservés; dépôt personnel `Secouba-diedhiou` non copié) |
 | Statut | `72 dépôts cibles publics vérifiés; aucun dépôt cible absent au relevé du 2026-12-18` |
 
 ## 👔 Tous les métiers — Dépôt central
@@ -836,6 +836,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Checklist locale de lot audio | `musique-audiotheque` | ✅ Commit `0474b02892eead913298c452a1bc004a5f6ba17e` publié et SHA distant confirmé; inventaire temporaire des noms/extensions/tailles de fichiers choisis, confirmations manuelles de sauvegarde et de droits, export CSV, aperçu local lié à `127.0.0.1` et trois tests réussis. Aucun contenu audio n’est lu, modifié ou téléversé. Copie miroir ajoutée sous `sources-ouvertes/24-musique-audiotheque`. |
 | `2026-12-18` | Journal local de parcelles | `agriculture-peche-foret` | ✅ Commit `a3925bbd59a53584fb61b5b9552c2f82a46c5853` publié et SHA distant confirmé; observations/travaux saisis manuellement, tri des dates, export CSV protégé contre les formules, aperçu lié à `127.0.0.1` et quatre tests réussis. Pas de conseil agronomique ni de données sensibles incluses. Copie miroir ajoutée sous `sources-ouvertes/25-agriculture-peche-foret`. |
 | `2026-12-18` | Estimateur local de surface peinte | `btp-construction` | ✅ Commit `1da87fc59092f84a2e8f430e8fbec23cf4b7188a` publié et SHA distant confirmé; calcule surfaces brute/nette et volume théorique à partir des hypothèses saisies, aperçu local lié à `127.0.0.1` et trois tests réussis. Limité aux surfaces planes, pas de calcul structurel, devis ou sécurité. Copie miroir ajoutée sous `sources-ouvertes/26-btp-construction`. |
+| `2026-12-18` | Miroir local de toutes les catégories | `sources-ouvertes` | ✅ Les 49 catégories sans dossier miroir ont reçu les ressources existantes (`RESSOURCES.md`, tutoriels, documentation et données pertinentes) sans compter les README/squelettes comme contenu. Le manifeste confirme 71/71 catégories uniques représentées; 75 dossiers existent car quatre anciens alias/doublons ont été préservés. `Secouba-diedhiou` est un site personnel hors catégorie et n’a pas été copié. |
 
 ## ⚙️ Comment utiliser ce fichier
 
