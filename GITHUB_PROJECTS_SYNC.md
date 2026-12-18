@@ -848,6 +848,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Méthode de recherche documentaire | `recherche-veille` | ✅ Commit `ff5b909` publié : guide de veille manuelle, modèle CSV vide, référence Zotero avec licence et limites; miroir local complété sans remplacer son README distinct. |
 | `2026-12-18` | Guides d'émulation | 6 dépôts | ✅ Guides publiés et miroirs synchronisés : RetroArch (`6dfba95`), arcade/MAME (`8bba7ab`), Neo Geo (`7156837`), Nintendo (`a549da8`), Sega (`6010297`) et Xbox (`c998c1a`). Licences, générations, limites et droits des contenus distingués; aucun jeu ni BIOS fourni. La page de téléchargement Dolphin a renvoyé HTTP 403 au contrôle automatisé. |
 | `2026-12-18` | Empreintes et sécurité numérique | `outils-scripts`, `securite-reseau` | ✅ Outil Python local de calcul et comparaison SHA-256 publié (`4bb581c`), tests de comparaison, erreur et fichier inchangé réussis; guide défensif sourcé publié (`0363014`). Miroirs locaux complétés sans remplacer le README distinct d'outils-scripts. Un résultat SHA-256 identique ne garantit ni authenticité ni innocuité. |
+| `2026-12-18` | Repères financiers et liens croisés | `crypto-etf`, `outils-scripts` | ✅ Guide pédagogique crypto-actifs et ETF publié (`e2b93ec`), sources AMF consultées et miroir complété; aucun outil de suivi financier ni conseil d'investissement. Le guide SHA-256 renvoie aussi à la variante PowerShell existante (`f0b1508`). |
 
 ## ⚙️ Comment utiliser ce fichier
 
