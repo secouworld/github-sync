@@ -38,7 +38,7 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
-| Copies de contenu dans `sources-ouvertes` | `18 / 18` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + pays-du-monde + politique) |
+| Copies de contenu dans `sources-ouvertes` | `19 / 19` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique) |
 | Statut | `72 dépôts cibles publics vérifiés; aucun dépôt cible absent au relevé du 2026-12-18` |
 
 ## 👔 Tous les métiers — Dépôt central
@@ -580,7 +580,7 @@ Liste canonique des 46 dépôts non métiers. `configuration` et `pays-du-monde`
 | Outils / Scripts | `outils-scripts` | Utilitaires | Collection de petits outils et scripts réutilisables. | ✅ Public vérifié — guide sourcé chezmoi/MIT et licence publiée |
 | Pays du monde | [pays-du-monde](https://github.com/secouworld/pays-du-monde) | Autre | Ressources documentaires de référence sur les pays du monde. | ✅ Public vérifié — fiches France, Royaume-Uni (8 procédures) et États-Unis (8 entrées partielles) publiées |
 | Recherche & Veille | [recherche-veille](https://github.com/secouworld/recherche-veille) | Utilitaires | Outils utilitaires de recherche documentaire et de veille. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`7de1b4d`) |
-| Réseaux sociaux | [reseaux-sociaux](https://github.com/secouworld/reseaux-sociaux) | Logiciel | Outils de gestion et d’analyse des réseaux sociaux. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`a49c5a4`) |
+| Réseaux sociaux | [reseaux-sociaux](https://github.com/secouworld/reseaux-sociaux) | Logiciel | Outils de gestion et d’analyse des réseaux sociaux. | ✅ Public vérifié — calendrier éditorial local et export CSV, aucun accès réseau; cinq tests réussis (`ed18901`) |
 | Télé & Radio | [tele-radio](https://github.com/secouworld/tele-radio) | Logiciel | Application à concevoir pour consulter programmes télévisés, radios et podcasts. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`a8c1f06`) |
 | Téléchargement | [telechargement](https://github.com/secouworld/telechargement) | Utilitaires | Outils de gestion de téléchargements légitimes et de fichiers. | ✅ Public vérifié — guide Winget et script de vérification SHA-256 (`ff4ac77`) |
 | Web / Site | [web-site](https://github.com/secouworld/web-site) | Logiciel | Portail Boxshelf interactif avec références open source documentées par catégorie. | ✅ [GitHub Pages](https://secouworld.github.io/web-site/) en ligne; recherche accent-insensible et 77 liens de recherche textuelle Alibaba, séparés des références open source; aucun résultat Alibaba n’est affirmé comme vérifié |
@@ -688,7 +688,7 @@ Guides publiés (68) : `administration-publique`, `aeronautique-espace`, `agricu
 | 38 | [politique](https://github.com/secouworld/politique) | Logiciel | Bibliothèque historique — Politique | Chronologie sourcée des présidents et dirigeants par pays et période, avec titres exacts, dates et lacunes explicites. | Public vérifié — 25 entrées France et 80 périodes de Premiers ministres britanniques; filtres et export CSV des résultats visibles avec URL des sources | Export CSV filtré, encodé UTF-8 et échappé pour tableur poussé sur `main` le 2026-12-18 (`f862753`) |
 | 39 | [radio-webradio](https://github.com/secouworld/radio-webradio) | Logiciel | Nouvelles catégories — Radio | Projet logiciel pour organiser une webradio et ses programmes. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`843887f`) |
 | 40 | [recherche-science](https://github.com/secouworld/recherche-science) | Logiciel | Métiers — Recherche & Science | Outils numériques pour organiser les activités de recherche scientifique. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
-| 41 | [reseaux-sociaux](https://github.com/secouworld/reseaux-sociaux) | Logiciel | Nouvelles catégories consolidées — Réseaux sociaux | Outils de gestion et d’analyse des réseaux sociaux. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`a49c5a4`) |
+| 41 | [reseaux-sociaux](https://github.com/secouworld/reseaux-sociaux) | Logiciel | Nouvelles catégories consolidées — Réseaux sociaux | Outils de gestion et d’analyse des réseaux sociaux. | Public vérifié — calendrier éditorial hors ligne, brouillons triés et export CSV; cinq tests réussis | Enrichissement poussé sur `main` le 2026-12-18 (`ed18901`) |
 | 42 | [rh-recrutement](https://github.com/secouworld/rh-recrutement) | Logiciel | Métiers — RH & Recrutement | Outils à concevoir pour les ressources humaines et le recrutement. | Public vérifié — dépôt créé; README et LICENSE MIT présents | Commit initial poussé le 2026-12-17 |
 | 43 | [sante-medical](https://github.com/secouworld/sante-medical) | Logiciel | Métiers — Santé & Médical | Outils numériques à concevoir pour les professionnels de santé. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
 | 44 | [Secouba-diedhiou](https://github.com/secouworld/Secouba-diedhiou) | Logiciel | Site personnel existant | Dépôt public préexistant; conserver le contenu et ne générer ni pousser de squelette. | Public vérifié — dépôt préexistant; contenu GitHub préservé | Clone local propre; aucun fichier modifié ni poussé |
@@ -828,6 +828,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 
 | `2026-12-18` | Modèle de site statique réutilisable | `sites-web` | ✅ Commit `f2f94d3` publié : mini-site responsive hors ligne, recherche locale accent-insensible, notice de confidentialité, instructions locales gratuites et liens vers les documentations officielles. Trois tests Node réussis; aucune dépendance ajoutée. |
 | `2026-12-18` | Conducteur de webradio réutilisable | `radio-webradio` | ✅ Commit `c64b58a` publié : planificateur hors ligne, heures de séquence calculées même au passage de minuit, export CSV, serveur de prévisualisation lié à `127.0.0.1` et guide des coûts/droits de diffusion. Quatre tests Node passent; aucun audio fourni. |
+| `2026-12-18` | Calendrier éditorial réutilisable | `reseaux-sociaux` | ✅ Commit `ed18901` publié : brouillons triés par date, décompte Unicode indicatif et export CSV local. Aucune publication, connexion réseau ou sauvegarde; cinq tests Node passent. |
 
 ## ⚙️ Comment utiliser ce fichier
 
