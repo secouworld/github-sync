@@ -29,17 +29,17 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 |-------|--------|
 | Propriétaire | `@secouworld` |
 | Dernière mise à jour | `2026-12-18` |
-| Total dépôts détectés (publics du compte) | `54` |
-| Total dépôts du compte (publics et privés) | `56` |
+| Total dépôts détectés (publics du compte) | `57` |
+| Total dépôts du compte (publics et privés) | `59` |
 | Dépôts ciblés uniques | `72` |
-| Dépôts cibles publics présents | `53` |
-| Dépôts cibles absents | `19` |
+| Dépôts cibles publics présents | `56` |
+| Dépôts cibles absents | `16` |
 | Catégories de classement couvertes | `3` (Autre, Logiciel, Utilitaires) |
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
 | Copies de contenu dans `sources-ouvertes` | `16 / 16` (13 guides de catégories + Boxshelf + pays-du-monde + politique) |
-| Statut | `53 dépôts cibles publics vérifiés; 19 absents au relevé du 2026-12-18; créations poursuivies en lots contrôlés` |
+| Statut | `56 dépôts cibles publics vérifiés; 16 absents au relevé du 2026-12-18; créations poursuivies en lots contrôlés` |
 
 ## 👔 Tous les métiers — Dépôt central
 
@@ -582,7 +582,7 @@ Liste canonique des 46 dépôts non métiers. `configuration` et `pays-du-monde`
 | Recherche & Veille | `recherche-veille` | Utilitaires | Outils utilitaires de recherche documentaire et de veille. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Réseaux sociaux | `reseaux-sociaux` | Logiciel | Outils de gestion et d’analyse des réseaux sociaux. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Télé & Radio | `tele-radio` | Logiciel | Application à concevoir pour consulter programmes télévisés, radios et podcasts. | ⏳ Absent — non présent au relevé du 2026-12-17 |
-| Téléchargement | `telechargement` | Utilitaires | Outils de gestion de téléchargements légitimes et de fichiers. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Téléchargement | [telechargement](https://github.com/secouworld/telechargement) | Utilitaires | Outils de gestion de téléchargements légitimes et de fichiers. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`2da37fe`) |
 | Web / Site | [web-site](https://github.com/secouworld/web-site) | Logiciel | Portail Boxshelf interactif avec références open source documentées par catégorie. | ✅ [GitHub Pages](https://secouworld.github.io/web-site/) en ligne; 71 catégories distinctes, références au clic et état de disponibilité des dépôts |
 
 ### 🔎 Variantes détaillées — 14 entrées
@@ -595,14 +595,14 @@ Liste canonique des 46 dépôts non métiers. `configuration` et `pays-du-monde`
 | Commerce | [commerce-electronique](https://github.com/secouworld/commerce-electronique) | Logiciel | Espace de projets pour le commerce en ligne et les marketplaces. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`52594af`) |
 | Crypto & ETF | [crypto-etf](https://github.com/secouworld/crypto-etf) | Utilitaires | Outils de suivi informatif des crypto-actifs et ETF. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`49b8aa2`) |
 | Espace | `espace-astronomie` | Logiciel | Projets logiciels dédiés à l’astronomie et à l’observation spatiale. | ⏳ Absent — non présent au relevé du 2026-12-17 |
-| Films | `films-videotheque` | Logiciel | Application à concevoir pour cataloguer une vidéothèque personnelle. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Films | [films-videotheque](https://github.com/secouworld/films-videotheque) | Logiciel | Application à concevoir pour cataloguer une vidéothèque personnelle. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`d0001e3`) |
 | Livres | `livres-bibliotheque` | Logiciel | Application à concevoir pour gérer une bibliothèque numérique. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Musique | `musique-audiotheque` | Logiciel | Projets logiciels pour organiser des bibliothèques musicales. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Occulte | `occulte-esoterisme` | Autre | Ressources documentaires sur l’ésotérisme et les pratiques associées. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Radio | `radio-webradio` | Logiciel | Projet logiciel pour organiser une webradio et ses programmes. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Sites web | `sites-web` | Logiciel | Projets logiciels pour la création et la gestion de sites web. | ⏳ Absent — non présent au relevé du 2026-12-17 |
 | Télé | `tele-guide` | Logiciel | Projet logiciel de guide des programmes et contenus télévisés. | ⏳ Absent — non présent au relevé du 2026-12-17 |
-| Vidéos | `videos-platforme` | Logiciel | Projets logiciels autour de la création et de la gestion vidéo. | ⏳ Absent — non présent au relevé du 2026-12-17 |
+| Vidéos | [videos-platforme](https://github.com/secouworld/videos-platforme) | Logiciel | Projets logiciels autour de la création et de la gestion vidéo. | ✅ Public vérifié — guide sourcé, licence MIT et branche main (`de16cc2`) |
 
 ### 🌍 Bibliothèque politique et dépôt préexistant
 
@@ -642,9 +642,9 @@ Le tableau ci-dessus résume les 12 grandes rubriques; le manifeste détaillé a
 
 ### Guides de ressources — état vérifié
 
-Les 68 dépôts ordinaires disposent chacun d’un `RESSOURCES.md` utile, suivi par Git et commité localement. Chaque guide cite un ou plusieurs projets officiels, leur licence détectée, la source de vérification et les limites d’usage. Vérification au 2026-12-18 : **49 guides poussés et confirmés sur GitHub; 19 guides conservés localement**, car leurs dépôts cibles sont absents. Les 68 guides ont été contrôlés pour la présence d’URL de source et d’information de licence. Aucune catégorie n’est considérée remplie par un simple README ou un squelette.
+Les 68 dépôts ordinaires disposent chacun d’un `RESSOURCES.md` utile, suivi par Git et commité localement. Chaque guide cite un ou plusieurs projets officiels, leur licence détectée, la source de vérification et les limites d’usage. Vérification au 2026-12-18 : **52 guides poussés et confirmés sur GitHub; 16 guides conservés localement**, car leurs dépôts cibles sont absents. Les 68 guides ont été contrôlés pour la présence d’URL de source et d’information de licence. Aucune catégorie n’est considérée remplie par un simple README ou un squelette.
 
-Guides publiés (49) : `administration-publique`, `aeronautique-espace`, `agriculture-peche-foret`, `artisanat-metiers-art`, `autre-divers`, `btp-construction`, `categorie-conseille`, `commerce-crypto`, `commerce-electronique`, `commerce-vente`, `configuration`, `crypto-etf`, `documentation-autre`, `education-enseignement`, `emulateurs`, `emulation-arcade`, `emulation-atari`, `emulation-multi`, `emulation-neogeo`, `emulation-nintendo`, `emulation-playstation`, `emulation-sega`, `emulation-xbox`, `energie-environnement`, `finance-compta`, `hardware-electronique`, `hotellerie-restauration-tourisme`, `ia-machine-learning`, `immobilier`, `industrie-manufacturing`, `informatique-numerique`, `ingenierie-architecture`, `justice-droit`, `maritime-fluvial`, `marketing-publicite`, `media-communication-arts`, `mobile-applications`, `multimedia-graphisme`, `outils-scripts`, `recherche-science`, `religion-spiritualite`, `rh-recrutement`, `sante-medical`, `securite-defense`, `securite-reseau`, `services-personne-social`, `sport-loisir`, `systeme-os`, `transport-logistique`.
+Guides publiés (52) : `administration-publique`, `aeronautique-espace`, `agriculture-peche-foret`, `artisanat-metiers-art`, `autre-divers`, `btp-construction`, `categorie-conseille`, `commerce-crypto`, `commerce-electronique`, `commerce-vente`, `configuration`, `crypto-etf`, `documentation-autre`, `education-enseignement`, `emulateurs`, `emulation-arcade`, `emulation-atari`, `emulation-multi`, `emulation-neogeo`, `emulation-nintendo`, `emulation-playstation`, `emulation-sega`, `emulation-xbox`, `energie-environnement`, `films-videotheque`, `finance-compta`, `hardware-electronique`, `hotellerie-restauration-tourisme`, `ia-machine-learning`, `immobilier`, `industrie-manufacturing`, `informatique-numerique`, `ingenierie-architecture`, `justice-droit`, `maritime-fluvial`, `marketing-publicite`, `media-communication-arts`, `mobile-applications`, `multimedia-graphisme`, `outils-scripts`, `recherche-science`, `religion-spiritualite`, `rh-recrutement`, `sante-medical`, `securite-defense`, `securite-reseau`, `services-personne-social`, `sport-loisir`, `systeme-os`, `telechargement`, `transport-logistique`, `videos-platforme`.
 
 | # | Projet | Catégorie | Secteur | Description | Statut GitHub | État local |
 |---:|--------|-----------|---------|-------------|---------------|------------|
@@ -669,7 +669,7 @@ Guides publiés (49) : `administration-publique`, `aeronautique-espace`, `agricu
 | 19 | [emulation-multi](https://github.com/secouworld/emulation-multi) | Logiciel | Consoles — Multi-systèmes | Interface de gestion à concevoir pour des bibliothèques multi-systèmes. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`eb87044`) |
 | 20 | `espace-astronomie` | Logiciel | Nouvelles catégories — Espace | Projets logiciels dédiés à l’astronomie et à l’observation spatiale. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 21 | `films-videos` | Logiciel | Nouvelles catégories consolidées — Films & Vidéos | Application à concevoir pour organiser un catalogue de films et de vidéos. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
-| 22 | `films-videotheque` | Logiciel | Nouvelles catégories — Films | Application à concevoir pour cataloguer une vidéothèque personnelle. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 22 | [films-videotheque](https://github.com/secouworld/films-videotheque) | Logiciel | Nouvelles catégories — Films | Application à concevoir pour cataloguer une vidéothèque personnelle. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`d0001e3`) |
 | 23 | [finance-compta](https://github.com/secouworld/finance-compta) | Logiciel | Métiers — Finance & Comptabilité | Outils à concevoir pour la gestion financière et comptable. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
 | 24 | [hotellerie-restauration-tourisme](https://github.com/secouworld/hotellerie-restauration-tourisme) | Logiciel | Métiers — Hôtellerie, Restauration & Tourisme | Outils numériques pour l’accueil, la restauration et le tourisme. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
 | 25 | [ia-machine-learning](https://github.com/secouworld/ia-machine-learning) | Logiciel | Informatique — IA & Machine Learning | Projets et ressources logicielles autour de l’IA et de l’apprentissage automatique. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`3ed8872`) |
@@ -699,7 +699,7 @@ Guides publiés (49) : `administration-publique`, `aeronautique-espace`, `agricu
 | 49 | `tele-guide` | Logiciel | Nouvelles catégories — Télé | Projet logiciel de guide des programmes et contenus télévisés. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 50 | `tele-radio` | Logiciel | Nouvelles catégories consolidées — Télé & Radio | Application à concevoir pour consulter programmes télévisés, radios et podcasts. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
 | 51 | [transport-logistique](https://github.com/secouworld/transport-logistique) | Logiciel | Métiers — Transport & Logistique | Outils numériques pour coordonner transport, livraisons et stocks. | Public vérifié — README, LICENSE MIT et squelette publiés | Synchronisé par fast-forward le 2026-12-17 |
-| 52 | `videos-platforme` | Logiciel | Nouvelles catégories — Vidéos | Projets logiciels autour de la création et de la gestion vidéo. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 52 | [videos-platforme](https://github.com/secouworld/videos-platforme) | Logiciel | Nouvelles catégories — Vidéos | Projets logiciels autour de la création et de la gestion vidéo. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`de16cc2`) |
 | 53 | [web-site](https://github.com/secouworld/web-site) | Logiciel | Nouvelles catégories consolidées — Web / Site | Portail Boxshelf interactif avec références open source documentées par catégorie. | Public vérifié — commit `d425b4f` publié; GitHub Pages sert 71 catégories distinctes avec références vérifiées au clic | Copie locale `sources-ouvertes/02-web-site` synchronisée; aucun fichier source supprimé |
 | 54 | [artisanat-metiers-art](https://github.com/secouworld/artisanat-metiers-art) | Utilitaires | Métiers — Artisanat & Métiers d’art | Outils simples de gestion pour ateliers et métiers d’art. | Public vérifié — dépôt créé; README et LICENSE présents | Commit initial poussé le 2026-12-17 |
 | 55 | [crypto-etf](https://github.com/secouworld/crypto-etf) | Utilitaires | Nouvelles catégories — Crypto & ETF | Outils de suivi informatif des crypto-actifs et ETF. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`49b8aa2`) |
@@ -719,9 +719,9 @@ Guides publiés (49) : `administration-publique`, `aeronautique-espace`, `agricu
 | 69 | [religion-spiritualite](https://github.com/secouworld/religion-spiritualite) | Utilitaires | Métiers — Religion & Spiritualité | Outils pratiques de gestion pour les communautés religieuses. | Public vérifié — dépôt créé; README et LICENSE présents | Commit initial poussé le 2026-12-17 |
 | 70 | [securite-reseau](https://github.com/secouworld/securite-reseau) | Utilitaires | Informatique — Sécurité & Réseau | Outils défensifs et documentation pour la sécurité et les réseaux. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`5c82972`) |
 | 71 | [systeme-os](https://github.com/secouworld/systeme-os) | Utilitaires | Informatique — Système & OS | Outils utilitaires pour l’administration et l’observation des systèmes. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`b1e373a`) |
-| 72 | `telechargement` | Utilitaires | Nouvelles catégories consolidées — Téléchargement | Outils de gestion de téléchargements légitimes et de fichiers. | Absent — non présent au relevé du 2026-12-17 | Commit local préparé; aucun push |
+| 72 | [telechargement](https://github.com/secouworld/telechargement) | Utilitaires | Nouvelles catégories consolidées — Téléchargement | Outils de gestion de téléchargements légitimes et de fichiers. | Public vérifié — guide sourcé, licence MIT et branche main | Commit initial poussé le 2026-12-18 (`2da37fe`) |
 
-> Relevé du 2026-12-18 : 53 des 72 dépôts cibles sont publics et 19 absents. Vingt-trois dépôts cibles ont été créés et leurs branches `main` poussées puis vérifiées. Après un premier refus de limite secondaire, la création a repris en lots prudents.
+> Relevé du 2026-12-18 : 56 des 72 dépôts cibles sont publics et 16 absents. Vingt-six dépôts cibles ont été créés et leurs branches `main` poussées puis vérifiées. Après un premier refus de limite secondaire, la création a repris en lots prudents.
 ## 💻 Scripts de synchronisation et création de dépôts
 
 Les trois scripts principaux et leur manifeste TSV sont dans le même dossier que ce fichier. Le script supplémentaire `sources-ouvertes\PUSH-TOUT.ps1` est fourni à l’emplacement demandé. Le chemin local par défaut est `$HOME/Projets` et reste configurable; aucun script n’écrit dans `.copilot/repos`.
@@ -820,7 +820,8 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Créations des dépôts demandés et exécution sûre de PUSH-TOUT | 3 dépôts | ✅ `autre-divers` (`78bbea5`), `categorie-conseille` (`ac58bb9`) et `commerce-crypto` (`57151d3`) créés publics; branches main, licences MIT et ressources sourcées vérifiées. Inventaire : 50/72 publics, 22 absents. |
 | `2026-12-18` | Actualisation de la carte Boxshelf | `web-site` | ✅ Commit `3a4f01b` poussé; GitHub Pages HTTP 200 sert les 72 statuts actualisés : 50 dépôts publics et 22 absents. La copie locale du JavaScript est identique. |
 | `2026-12-18` | Création et synchronisation du lot suivant | 3 dépôts | ✅ `hardware-electronique` (`9e204d7`), `commerce-electronique` (`52594af`) et `crypto-etf` (`49b8aa2`) créés publics; `PUSH-TOUT.ps1` a poussé et vérifié README, LICENSE MIT et RESSOURCES.md. Inventaire : 53/72 publics, 19 absents. |
-| `2026-12-18` | Actualisation de la carte Boxshelf | `web-site` | ✅ Commit `da1b8f3` poussé; GitHub Pages répond HTTP 200 et sert 53 dépôts publics et 19 absents sur 72. La copie locale du JavaScript est identique. |
+| `2026-12-18` | Création et synchronisation du lot suivant | 3 dépôts | ✅ `telechargement` (`2da37fe`), `films-videotheque` (`d0001e3`) et `videos-platforme` (`de16cc2`) créés publics; `PUSH-TOUT.ps1` a vérifié les branches main et les fichiers README, LICENSE MIT et RESSOURCES.md. Inventaire : 56/72 publics, 16 absents. |
+| `2026-12-18` | Actualisation de la carte Boxshelf | `web-site` | ✅ Commit `8d6ed52` poussé; GitHub Pages répond HTTP 200 et sert 56 dépôts publics et 16 absents sur 72. La copie locale du JavaScript est identique. |
 
 ## ⚙️ Comment utiliser ce fichier
 
