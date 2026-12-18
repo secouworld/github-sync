@@ -38,7 +38,7 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
-| Copies de contenu dans `sources-ouvertes` | `19 / 19` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique) |
+| Copies de contenu dans `sources-ouvertes` | `20 / 20` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme) |
 | Statut | `72 dépôts cibles publics vérifiés; aucun dépôt cible absent au relevé du 2026-12-18` |
 
 ## 👔 Tous les métiers — Dépôt central
@@ -829,6 +829,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Modèle de site statique réutilisable | `sites-web` | ✅ Commit `f2f94d3` publié : mini-site responsive hors ligne, recherche locale accent-insensible, notice de confidentialité, instructions locales gratuites et liens vers les documentations officielles. Trois tests Node réussis; aucune dépendance ajoutée. |
 | `2026-12-18` | Conducteur de webradio réutilisable | `radio-webradio` | ✅ Commit `c64b58a` publié : planificateur hors ligne, heures de séquence calculées même au passage de minuit, export CSV, serveur de prévisualisation lié à `127.0.0.1` et guide des coûts/droits de diffusion. Quatre tests Node passent; aucun audio fourni. |
 | `2026-12-18` | Calendrier éditorial réutilisable | `reseaux-sociaux` | ✅ Commit `ed18901` publié : brouillons triés par date, décompte Unicode indicatif et export CSV local. Aucune publication, connexion réseau ou sauvegarde; cinq tests Node passent. |
+| `2026-12-18` | Vérificateur de brouillon WebVTT hors ligne | `videos-platforme` | ✅ Commit `6fba8aab7f1b7d48ee59bb531c3c60277d75d050` publié et SHA distant confirmé; outil local de contrôle de minutage, texte et chevauchements, serveur de prévisualisation lié à `127.0.0.1`, guide des limites et quatre tests Node réussis. Copie miroir ajoutée sous `sources-ouvertes/20-videos-platforme`. |
 
 ## ⚙️ Comment utiliser ce fichier
 
