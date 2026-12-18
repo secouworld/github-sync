@@ -38,7 +38,7 @@ Uniquement du markdown, du code et des prompts. Aucun fichier volumineux.
 | Groupes de la liste canonique | `5` (15 consolidés, 26 métiers, 8 consoles, 7 domaines/documentation, 14 variantes) + `Secouba-diedhiou` + `politique` |
 | Répartition par classement | `Autre: 7; Logiciel: 46; Utilitaires: 19` |
 | Structures locales disponibles (préparées ou préexistantes) | `72 / 72` |
-| Copies de contenu dans `sources-ouvertes` | `23 / 23` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme + tele-guide + tele-radio + livres-bibliotheque) |
+| Copies de contenu dans `sources-ouvertes` | `24 / 24` (13 guides de catégories + Boxshelf + sites-web + radio-webradio + reseaux-sociaux + pays-du-monde + politique + videos-platforme + tele-guide + tele-radio + livres-bibliotheque + musique-audiotheque) |
 | Statut | `72 dépôts cibles publics vérifiés; aucun dépôt cible absent au relevé du 2026-12-18` |
 
 ## 👔 Tous les métiers — Dépôt central
@@ -833,6 +833,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Organisateur de grille TV hors ligne | `tele-guide` | ✅ Commit `618596c78002c3901d045192f26893c2c2ccc4db` publié et SHA distant confirmé; saisie manuelle, tri chronologique, export CSV avec neutralisation des formules, aperçu local lié à `127.0.0.1` et quatre tests Node réussis. Aucune grille de programmes n’est fournie. Copie miroir ajoutée sous `sources-ouvertes/21-tele-guide`. |
 | `2026-12-18` | Liste hors ligne Télé, Radio et Podcasts | `tele-radio` | ✅ Commit `cebe7a90656d03096650e495c77acae8ee322344` publié et SHA distant confirmé; liste locale avec filtre accent-insensible, statuts, liens HTTPS explicites et export CSV protégé contre les formules, aperçu lié à `127.0.0.1` et quatre tests Node réussis. Aucun programme, flux ou média n’est fourni. Copie miroir ajoutée sous `sources-ouvertes/22-tele-radio`. |
 | `2026-12-18` | Catalogue personnel de livres hors ligne | `livres-bibliotheque` | ✅ Commit `e2f8f20adf1e5c934e07c51e65290cd0b525f14d` publié et SHA distant confirmé; références manuelles, recherche accent-insensible, validation ISBN-10/13, statuts de lecture et export CSV avec neutralisation des formules; aperçu local lié à `127.0.0.1`, quatre tests réussis. Aucun livre ou fichier protégé n’est inclus. Copie miroir ajoutée sous `sources-ouvertes/23-livres-bibliotheque`. |
+| `2026-12-18` | Checklist locale de lot audio | `musique-audiotheque` | ✅ Commit `0474b02892eead913298c452a1bc004a5f6ba17e` publié et SHA distant confirmé; inventaire temporaire des noms/extensions/tailles de fichiers choisis, confirmations manuelles de sauvegarde et de droits, export CSV, aperçu local lié à `127.0.0.1` et trois tests réussis. Aucun contenu audio n’est lu, modifié ou téléversé. Copie miroir ajoutée sous `sources-ouvertes/24-musique-audiotheque`. |
 
 ## ⚙️ Comment utiliser ce fichier
 
