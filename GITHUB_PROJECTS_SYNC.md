@@ -851,6 +851,7 @@ Audit du fichier GITHUB_PROJECTS_SYNC.md :
 | `2026-12-18` | Repères financiers et liens croisés | `crypto-etf`, `outils-scripts` | ✅ Guide pédagogique crypto-actifs et ETF publié (`e2b93ec`), sources AMF consultées et miroir complété; aucun outil de suivi financier ni conseil d'investissement. Le guide SHA-256 renvoie aussi à la variante PowerShell existante (`f0b1508`). |
 | `2026-12-18` | Guides pour quatre catégories minimales | `systeme-os`, `artisanat-metiers-art`, `maritime-fluvial`, `religion-spiritualite` | ✅ Guides et miroirs publiés : découverte prudente de Debian (`fd32cd0`), préparation d'un projet d'atelier avec fiche vierge (`d8a319e`), repères pour une sortie en mer (`a0940a1`) et recherche documentaire respectueuse de la vie privée (`7511426`). Les outils annoncés restent prévus; la navigation fluviale n'est pas couverte. |
 | `2026-12-18` | Amorce administrative suisse | `pays-du-monde` | ✅ Commit `3cdf9d7` publié : fiche et données JSON sourcées pour la commande d'actes d'état civil en Suisse, avec miroir local. Couverture très partielle : les autres démarches suisses ne sont pas documentées. |
+| `2026-12-18` | Sources suisses complémentaires | `pays-du-monde` | ✅ Commit `f8fe777` publié : orientations sourcées auprès du SEM pour l'entrée, le travail et l'asile, avec miroir local et quatre entrées JSON distinctes vérifiées. La couverture reste partielle et ne détermine pas les droits individuels. |
 
 ## ⚙️ Comment utiliser ce fichier
 
