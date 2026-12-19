@@ -1,0 +1,341 @@
+[
+ {
+  "name": "Back Git Up",
+  "slug": "back-git-up-backups-for-github",
+  "publisher": "Back Git Up",
+  "publisher_login": "backgitup",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Protect your code from malicious actors and accidental deletion",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Premium",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Premium Plus",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Select",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Super Early Adopter",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 55,
+  "url": "https://github.com/marketplace/back-git-up-backups-for-github"
+ },
+ {
+  "name": "Backup Github (Backrightup)",
+  "slug": "backup-github-backrightup",
+  "publisher": "Backrightup",
+  "publisher_login": "Backrightup",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Automatic backups & restores of repos/metadata. Multiple storage/regions including Azure/AWS or your own. Free plan available",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Backrightup Backup/Restore. Best backup/restore granularity, pricing and customer support of all providers.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 281,
+  "url": "https://github.com/marketplace/backup-github-backrightup"
+ },
+ {
+  "name": "BackupLABS (GitHub Backup & Restore)",
+  "slug": "backuplabs",
+  "publisher": "BackupLABS",
+  "publisher_login": "BackupLABS",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Backup/Restore: Repos & Gists (automated, on-demand & downloadable). Includes comprehensive metadata & simple pricing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro:  Free Trial. Enjoy automated backups including on-demand with the latest security. Protect and restore your repositories and gists with full confidence.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 321,
+  "url": "https://github.com/marketplace/backuplabs"
+ },
+ {
+  "name": "GitPal.io",
+  "slug": "gitpal-io",
+  "publisher": "David Broadhurst",
+  "publisher_login": "dbroadhurst",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Safe and Secure way to create a Git backup script",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "gitpal.io. Safe and Secure way to create a Git backup script",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/gitpal-io"
+ },
+ {
+  "name": "GitProtect Github Backup & Recovery",
+  "slug": "gitprotect-io",
+  "publisher": "Xopero Software",
+  "publisher_login": "xoperosoftware",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "World's most tech-savvy GitHub backup, recovery, restore, migration & config management trusted by Fortune 500",
+  "pricing": "Gratuit + payant (dès 50 $/mois)",
+  "plans": [
+   {
+    "name": "GitProtect.io Backup FREE — Cloud Pro - up to 10 repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Enterprise Trial - 201+ repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Cloud Pro - up to 40 repositories",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   },
+   {
+    "name": "Cloud Pro - up to 90 repositories",
+    "price": "$90",
+    "monthlyPriceInCents": 9000,
+    "isPaid": true
+   },
+   {
+    "name": "Cloud Pro - up to 200 repositories",
+    "price": "$200",
+    "monthlyPriceInCents": 20000,
+    "isPaid": true
+   }
+  ],
+  "installations": 3117,
+  "url": "https://github.com/marketplace/gitprotect-io"
+ },
+ {
+  "name": "GitReplica",
+  "slug": "gitreplica",
+  "publisher": "GitReplica ",
+  "publisher_login": "gitreplica",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Replicates and backs up your Git repositories in real time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Private non-commercial or open source. For private non-commercial projects and open source contributors.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/gitreplica"
+ },
+ {
+  "name": "ProBackup for GitHub",
+  "slug": "probackup-for-github",
+  "publisher": "ProBackup",
+  "publisher_login": "pro-backup",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Daily backups and restores of your repositories and issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro - Free Trial. Backup & secure your GitHub with ProBackup. Protect your team against data loss & service interruptions.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 186,
+  "url": "https://github.com/marketplace/probackup-for-github"
+ },
+ {
+  "name": "SimpleBackups for GitHub",
+  "slug": "simplebackups-for-github",
+  "publisher": "UnionLAB",
+  "publisher_login": "UnionLab",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "User-friendly, secure backup solution for GitHub repositories, gists, projects, with easy restoration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. One Backup Job Offered",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 269,
+  "url": "https://github.com/marketplace/simplebackups-for-github"
+ },
+ {
+  "name": "Yield Tech Hub",
+  "slug": "yield-tech-hub",
+  "publisher": "yield-tech",
+  "publisher_login": "Yield-Tech-Hub",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Backup Utilities",
+   "slug": "backup-utilities"
+  },
+  "description": "Effortlessly upload, store, and manage your digital media, ensuring your content is always accessible and protected",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Best for new users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/yield-tech-hub"
+ }
+]
