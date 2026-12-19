@@ -1,0 +1,68 @@
+[
+ {
+  "name": "Google Cloud Build",
+  "slug": "google-cloud-build",
+  "publisher": "Google Cloud Build",
+  "publisher_login": "GoogleCloudBuild",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Container CI",
+   "slug": "container-ci"
+  },
+  "description": "Build, test, & deploy in a fast, consistent, and secure manner",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pay-as-you-go. Cloud Build charges per build minute above a free tier.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 443341,
+  "url": "https://github.com/marketplace/google-cloud-build"
+ },
+ {
+  "name": "Jetify Cloud",
+  "slug": "devbox-cloud",
+  "publisher": "Jetify",
+  "publisher_login": "jetify-com",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Container CI",
+   "slug": "container-ci"
+  },
+  "description": "Spin up a cloud development environment on the edge in seconds. Deploy to Jetify Cloud with 1-click",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 304,
+  "url": "https://github.com/marketplace/devbox-cloud"
+ }
+]
