@@ -132,6 +132,45 @@
   "url": "https://github.com/marketplace/bside-app"
  },
  {
+  "name": "cee.studio",
+  "slug": "cee-studio",
+  "publisher": "Stensal",
+  "publisher_login": "Stensal",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Debug C/C++ Memory Errors In Minutes, Not In Hours",
+  "pricing": "Gratuit + payant (dès 42 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Cee-SDK",
+    "price": "$42",
+    "monthlyPriceInCents": 4200,
+    "isPaid": true
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cee-studio"
+ },
+ {
   "name": "gitpod.io",
   "slug": "gitpod-io",
   "publisher": "Ona",
