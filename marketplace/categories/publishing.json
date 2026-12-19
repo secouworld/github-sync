@@ -190,7 +190,7 @@
     "isPaid": false
    }
   ],
-  "installations": 89034,
+  "installations": 89046,
   "url": "https://github.com/marketplace/gitbook-com"
  },
  {
@@ -291,6 +291,53 @@
   ],
   "installations": 24,
   "url": "https://github.com/marketplace/package-v"
+ },
+ {
+  "name": "Pageclip",
+  "slug": "pageclip",
+  "publisher": "Pageclip",
+  "publisher_login": "Pageclip",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Save information from your website via forms or front-end JavaScript",
+  "pricing": "Gratuit + payant (dès 9 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Basic",
+    "price": "$9",
+    "monthlyPriceInCents": 900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   },
+   {
+    "name": "Agency",
+    "price": "$49",
+    "monthlyPriceInCents": 4900,
+    "isPaid": true
+   }
+  ],
+  "installations": 4676,
+  "url": "https://github.com/marketplace/pageclip"
  },
  {
   "name": "Pages CMS",
@@ -543,6 +590,51 @@
   ],
   "installations": 0,
   "url": "https://github.com/marketplace/harvest-for-github"
+ },
+ {
+  "name": "Stastic",
+  "slug": "stastic-website-editor",
+  "publisher": "internet-de-france",
+  "publisher_login": "internet-de-france",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Website editor on top of Github pages",
+  "pricing": "Gratuit + payant (dès 1 $/mois)",
+  "plans": [
+   {
+    "name": "1 website free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Open source enthousiast",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Supporter",
+    "price": "$1",
+    "monthlyPriceInCents": 100,
+    "isPaid": true
+   }
+  ],
+  "installations": 83,
+  "url": "https://github.com/marketplace/stastic-website-editor"
  },
  {
   "name": "Swift Package Registry",
