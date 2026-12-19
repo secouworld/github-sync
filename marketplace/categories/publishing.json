@@ -1,0 +1,675 @@
+[
+ {
+  "name": "appbnr-bot",
+  "slug": "appbnr-bot",
+  "publisher": "Appbnr",
+  "publisher_login": "appbnr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Enable your apps hosted in Appbnr accessing your content hosted in your GitHub repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free tier to enable your Appbnr apps accessing your GitHub hosted content",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/appbnr-bot"
+ },
+ {
+  "name": "Archbee",
+  "slug": "archbee",
+  "publisher": "Archbee",
+  "publisher_login": "Archbee",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Archbee enables your team to easily build beautiful product documentation sites, internal wikis, knowledge bases, API refs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 699,
+  "url": "https://github.com/marketplace/archbee"
+ },
+ {
+  "name": "Clevera — AI Video & Documentation",
+  "slug": "clevera-ai-video-documentation",
+  "publisher": "Clevera.ai",
+  "publisher_login": "clevera-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Turn screen recordings into narrated videos and step-by-step Notion docs with AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Clevera requires a separate subscription. Paid plans are managed outside GitHub.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/clevera-ai-video-documentation"
+ },
+ {
+  "name": "Crafter Marketplace",
+  "slug": "crafter-marketplace",
+  "publisher": "CrafterCMS",
+  "publisher_login": "craftercms",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "List your CrafterCMS Extensions on the Crafter Marketplace",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 188,
+  "url": "https://github.com/marketplace/crafter-marketplace"
+ },
+ {
+  "name": "Git2Docs",
+  "slug": "git2docs",
+  "publisher": "Git2Docs",
+  "publisher_login": "git2docs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Turn your repository into a complete documentation site — automatically, on every release",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. Free Trial for 30 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/git2docs"
+ },
+ {
+  "name": "GitBook",
+  "slug": "gitbook-com",
+  "publisher": "GitBook",
+  "publisher_login": "GitbookIO",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Sync your markdown files and transform them into beautiful docs with one click",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 89034,
+  "url": "https://github.com/marketplace/gitbook-com"
+ },
+ {
+  "name": "LaunchBrightly",
+  "slug": "launchbrightly",
+  "publisher": "LaunchBrightly",
+  "publisher_login": "launchbrightly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Automate and continuously update product screenshots across your Docs-as-Code workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For teams that need automation of product screenshot capture and screenshot styling",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/launchbrightly"
+ },
+ {
+  "name": "Linux Hint BD",
+  "slug": "linux-hint-bd",
+  "publisher": "Linux Hint BD",
+  "publisher_login": "Linux-Hint-BD",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "The Linux Hint BD IT Services organization delivers innovative,",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Linux Hint bD. The Linux Hint BD IT Services organization delivers innovative, high-quality support and services to our customers through empowered and highly skilled teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/linux-hint-bd"
+ },
+ {
+  "name": "Package V",
+  "slug": "package-v",
+  "publisher": "Package v",
+  "publisher_login": "Package-v",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Automate the npm package versioning and publishing in github registry",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open source. This plan aplies for public repositories and people that provide contributions to the Open source community.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/package-v"
+ },
+ {
+  "name": "Pages CMS",
+  "slug": "pages-cms",
+  "publisher": "Pages CMS",
+  "publisher_login": "pages-cms",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Open-source, Git-based CMS for static sites. Edit content in GitHub and invite editors by email for free",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 100% free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38076,
+  "url": "https://github.com/marketplace/pages-cms"
+ },
+ {
+  "name": "Pages Proxy",
+  "slug": "pages-proxy",
+  "publisher": "Shaker Gilbert",
+  "publisher_login": "shakerg",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Automate GitHub Pages DNS with Cloudflare",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This GitHub App is FREE",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 69,
+  "url": "https://github.com/marketplace/pages-proxy"
+ },
+ {
+  "name": "Plug in Git for Shopify",
+  "slug": "plug-in-git-for-shopify",
+  "publisher": "Pemberton Rank",
+  "publisher_login": "pemberton-rank",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Two-way Shopify <> GitHub sync",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. To celebrate launching we're free for a limited time",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 566,
+  "url": "https://github.com/marketplace/plug-in-git-for-shopify"
+ },
+ {
+  "name": "Priv Page",
+  "slug": "priv-page",
+  "publisher": "PrivPage",
+  "publisher_login": "Priv-Page",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Private GitHub pages behind authentication",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Pages behind authentication",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 243,
+  "url": "https://github.com/marketplace/priv-page"
+ },
+ {
+  "name": "Samlook Crypto ",
+  "slug": "samlook-crypto",
+  "publisher": "Samuelowoode",
+  "publisher_login": "Samuelowoode",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Samlook full Stark dev",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial . Ending soon",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 68,
+  "url": "https://github.com/marketplace/samlook-crypto"
+ },
+ {
+  "name": "SearchFIT.ai",
+  "slug": "searchfit-ai",
+  "publisher": "Search Fit",
+  "publisher_login": "searchfit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "#1 Automated AI Search Engine Optimization Platform for ChatGPT, Perplexity, Gemini, Grok, Claude and Google",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Publish AI-optimised content to GitHub as Pull Requests — free with your SearchFIT account.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/searchfit-ai"
+ },
+ {
+  "name": "specgit - Edit GitHub docs directly in your browser with real-time collaboration rooms and Obsidian support",
+  "slug": "specgit-edit-github-docs-directly-in-your-browser-with-real-time-collaboration-rooms-and-obsidian-support",
+  "publisher": "FnFirst",
+  "publisher_login": "fnfirst",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Feels like a modern doc tool, running directly on real GitHub repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Run one real project with your whole team, free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/specgit-edit-github-docs-directly-in-your-browser-with-real-time-collaboration-rooms-and-obsidian-support"
+ },
+ {
+  "name": "Stamp",
+  "slug": "harvest-for-github",
+  "publisher": "generalsoftware",
+  "publisher_login": "generalsoftware",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Automated release notes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public open-source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/harvest-for-github"
+ },
+ {
+  "name": "Swift Package Registry",
+  "slug": "swift-package-registry",
+  "publisher": "twodayslate",
+  "publisher_login": "twodayslate",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "A Published List of Swift Packages",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 498,
+  "url": "https://github.com/marketplace/swift-package-registry"
+ },
+ {
+  "name": "Truegit App",
+  "slug": "truegit-app",
+  "publisher": "Suraj Keshri",
+  "publisher_login": "quant-daddy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "A Publishing Platform powered by Git",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 114,
+  "url": "https://github.com/marketplace/truegit-app"
+ },
+ {
+  "name": "Updates",
+  "slug": "updates-dev",
+  "publisher": "updates.dev",
+  "publisher_login": "updates-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "Automate Versioning, Streamline Approvals, Tailor Changelogs and elevate your team's performance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Waitlist. Free while we onboard early users. Pricing comes later.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/updates-dev"
+ },
+ {
+  "name": "utterances",
+  "slug": "utterances",
+  "publisher": "utterances",
+  "publisher_login": "utterance",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Publishing",
+   "slug": "publishing"
+  },
+  "description": "A lightweight comments widget using GitHub issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Utterances is free and always will be!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27216,
+  "url": "https://github.com/marketplace/utterances"
+ }
+]
