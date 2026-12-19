@@ -78,6 +78,51 @@
   "url": "https://github.com/marketplace/appcircle-mobile-ci-cd"
  },
  {
+  "name": "AppVeyor",
+  "slug": "appveyor",
+  "publisher": "AppVeyor Systems Inc.",
+  "publisher_login": "appveyor",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Cloud service for building, testing and deploying Windows apps",
+  "pricing": "Gratuit + payant (dès 29 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Basic",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$59",
+    "monthlyPriceInCents": 5900,
+    "isPaid": true
+   }
+  ],
+  "installations": 6154,
+  "url": "https://github.com/marketplace/appveyor"
+ },
+ {
   "name": "Argos Visual Testing",
   "slug": "argos-ci",
   "publisher": "Argos",
@@ -2900,6 +2945,51 @@
   "url": "https://github.com/marketplace/the-plumber-app"
  },
  {
+  "name": "Travis CI",
+  "slug": "travis-ci",
+  "publisher": "Travis CI",
+  "publisher_login": "travis-ci",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Test and deploy with confidence",
+  "pricing": "Payant (dès 69 $/mois)",
+  "plans": [
+   {
+    "name": "ONE",
+    "price": "$69",
+    "monthlyPriceInCents": 6900,
+    "isPaid": true
+   },
+   {
+    "name": "THREE",
+    "price": "$199",
+    "monthlyPriceInCents": 19900,
+    "isPaid": true
+   },
+   {
+    "name": "SIX",
+    "price": "$349",
+    "monthlyPriceInCents": 34900,
+    "isPaid": true
+   }
+  ],
+  "installations": 386711,
+  "url": "https://github.com/marketplace/travis-ci"
+ },
+ {
   "name": "TruPositive AI",
   "slug": "trupositive-ai",
   "publisher": "trupositive.ai",
@@ -3059,6 +3149,45 @@
   ],
   "installations": 47,
   "url": "https://github.com/marketplace/weaverse"
+ },
+ {
+  "name": "webapp.io",
+  "slug": "layer-ci",
+  "publisher": "webapp.io",
+  "publisher_login": "webappio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Full-stack review environments and end-to-end tests embedded into every pull request",
+  "pricing": "Gratuit + payant (dès 42 $/mois)",
+  "plans": [
+   {
+    "name": "Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Standard",
+    "price": "$42",
+    "monthlyPriceInCents": 4200,
+    "isPaid": true
+   }
+  ],
+  "installations": 7960,
+  "url": "https://github.com/marketplace/layer-ci"
  },
  {
   "name": "Workflow Generator GitHub Actions",

@@ -1,11 +1,12 @@
 # SecouWorld Marketplace — Continuous integration
 
-93 applications dont Continuous integration est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+96 applications dont Continuous integration est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
 | AccessLint | AccessLint | Find accessibility issues in your pull requests | Gratuit + payant (dès 19 $/mois) | [Page officielle](https://github.com/marketplace/accesslint) |
 | Appcircle Mobile CI/CD | Appcircle.io | Appcircle is a mobile CI/CD platform that provides a fully automated environment to manage mobile app lifecycle end-to-end | Gratuit | [Page officielle](https://github.com/marketplace/appcircle-mobile-ci-cd) |
+| AppVeyor | AppVeyor Systems Inc. | Cloud service for building, testing and deploying Windows apps | Gratuit + payant (dès 29 $/mois) | [Page officielle](https://github.com/marketplace/appveyor) |
 | Argos Visual Testing | Argos | Stop visual regressions, not releases | Payant (dès 100 $/mois) | [Page officielle](https://github.com/marketplace/argos-ci) |
 | Aviator | Aviator | Automates merge workflows for Github | Gratuit | [Page officielle](https://github.com/marketplace/mergequeue) |
 | AWS Connector for Europe (Milan) | AWS CodeConnections | Enables AWS services to get notified on repository events, and download source code to build, test and deploy | Gratuit | [Page officielle](https://github.com/marketplace/aws-connector-for-europe-milan) |
@@ -90,10 +91,12 @@
 | Swimm Documentation | Swimm | Keep code docs up to date with every PR | Gratuit | [Page officielle](https://github.com/marketplace/swimm-io) |
 | Test KC | ChandraKanth | Test | Gratuit | [Page officielle](https://github.com/marketplace/azure-oidc-test) |
 | The Plumber App | theplumber.dev | AI-powered CI failure diagnosis. When your pipeline breaks, The Plumber analyzes and provides the fix | Gratuit | [Page officielle](https://github.com/marketplace/the-plumber-app) |
+| Travis CI | Travis CI | Test and deploy with confidence | Payant (dès 69 $/mois) | [Page officielle](https://github.com/marketplace/travis-ci) |
 | TruPositive AI | trupositive.ai | Explain cloud cost spikes at the Git commit level | Gratuit | [Page officielle](https://github.com/marketplace/trupositive-ai) |
 | UnfoldCI | UnfoldAI-Labs | AI-powered flaky test detection, analysis, and auto-fix insights for GitHub Actions. Make your CI fast, stable, and reliable | Gratuit | [Page officielle](https://github.com/marketplace/unfoldci) |
 | VisWiz.io | VisWiz.io | Visual Regression Testing as a Service | Gratuit | [Page officielle](https://github.com/marketplace/viswiz-io) |
 | Watnwy | Watnwy | Connect your Watnwy Tech radar with your codebase | Gratuit | [Page officielle](https://github.com/marketplace/watnwy) |
 | Weaverse | Weaverse | Take your Shopify storefronts to the next level with Weaverse for Github - the first Hydrogen-driven website builder | Gratuit | [Page officielle](https://github.com/marketplace/weaverse) |
+| webapp.io | webapp.io | Full-stack review environments and end-to-end tests embedded into every pull request | Gratuit + payant (dès 42 $/mois) | [Page officielle](https://github.com/marketplace/layer-ci) |
 | Workflow Generator GitHub Actions | Álvaro García Pizarro | Generate GitHub Actions Workflows in seconds for your project | Gratuit | [Page officielle](https://github.com/marketplace/gawg-workflow-generator) |
 | Zekt - Workflow Orchestration | zekt-dev-org | Secure cross-organization GitHub orchestration | Gratuit | [Page officielle](https://github.com/marketplace/zekt-workflow-orchestration) |
