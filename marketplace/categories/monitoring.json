@@ -466,6 +466,83 @@
   "url": "https://github.com/marketplace/gitspo"
  },
  {
+  "name": "Honeybadger.io",
+  "slug": "honeybadger-io",
+  "publisher": "Honeybadger",
+  "publisher_login": "honeybadger-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "The web developer's secret weapon",
+  "pricing": "Gratuit + payant (dès 39 $/mois)",
+  "plans": [
+   {
+    "name": "Basic",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Team 150k",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   },
+   {
+    "name": "Team 600k",
+    "price": "$108",
+    "monthlyPriceInCents": 10800,
+    "isPaid": true
+   },
+   {
+    "name": "Business 150k",
+    "price": "$120",
+    "monthlyPriceInCents": 12000,
+    "isPaid": true
+   },
+   {
+    "name": "Team 1.8M",
+    "price": "$297",
+    "monthlyPriceInCents": 29700,
+    "isPaid": true
+   },
+   {
+    "name": "Business 600k",
+    "price": "$324",
+    "monthlyPriceInCents": 32400,
+    "isPaid": true
+   },
+   {
+    "name": "Team 3.6M",
+    "price": "$594",
+    "monthlyPriceInCents": 59400,
+    "isPaid": true
+   },
+   {
+    "name": "Business 1.8M",
+    "price": "$813",
+    "monthlyPriceInCents": 81300,
+    "isPaid": true
+   },
+   {
+    "name": "Business 3.6M",
+    "price": "$1,347",
+    "monthlyPriceInCents": 134700,
+    "isPaid": true
+   }
+  ],
+  "installations": 1517,
+  "url": "https://github.com/marketplace/honeybadger-io"
+ },
+ {
   "name": "Honeycomb.io",
   "slug": "honeycomb-io",
   "publisher": "Honeycomb",
@@ -559,6 +636,41 @@
   ],
   "installations": 1,
   "url": "https://github.com/marketplace/logr-info"
+ },
+ {
+  "name": "LogRocket",
+  "slug": "logrocket",
+  "publisher": "LogRocket",
+  "publisher_login": "LogRocket",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Record videos of user sessions with enhanced logging information",
+  "pricing": "Gratuit + payant (dès 99 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Starter",
+    "price": "$99",
+    "monthlyPriceInCents": 9900,
+    "isPaid": true
+   }
+  ],
+  "installations": 7768,
+  "url": "https://github.com/marketplace/logrocket"
  },
  {
   "name": "Lumbergh Cloud",
