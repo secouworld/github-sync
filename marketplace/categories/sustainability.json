@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Copilot License Monitor",
+  "slug": "copilot-license-monitor",
+  "publisher": "JadeDoanArt",
+  "publisher_login": "JadeDoanArt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Sustainability",
+    "slug": "sustainability"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Sustainability",
+   "slug": "sustainability"
+  },
+  "description": "Copilot GitHub License Monitoring with Auto-Saving",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/copilot-license-monitor"
+ }
+]
