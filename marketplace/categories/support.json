@@ -1,0 +1,481 @@
+[
+ {
+  "name": "Atomicwork Inc",
+  "slug": "atomicwork-inc",
+  "publisher": "Atomicwork Inc",
+  "publisher_login": "atomicworkhq",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Automate user provisioning and issue management directly from Atomicwork",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Professional. Automate user provisioning and issue management directly from Atomicwork",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/atomicwork-inc"
+ },
+ {
+  "name": "Cobrowse.io",
+  "slug": "cobrowse-io",
+  "publisher": "Cobrowse.io",
+  "publisher_login": "cobrowseio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Cobrowse for Android, iOS and Web",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. See https://cobrowse.io/pricing for plan details",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 146,
+  "url": "https://github.com/marketplace/cobrowse-io"
+ },
+ {
+  "name": "CodeSpread",
+  "slug": "codespread-prod",
+  "publisher": "CodeSpread",
+  "publisher_login": "CodeSpread-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "pairs clients and their ideal developer: based on the buyer’s needs and the developer’s Github activity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free SignUp to explore CodeSpread. Plan - Free Access to developers and clients to explore CodeSpread capabilities",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/codespread-prod"
+ },
+ {
+  "name": "Cottage Freelancing",
+  "slug": "cottage-freelancing",
+  "publisher": "Hunter Hodnett",
+  "publisher_login": "hunterchristian",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Gig economy for React/Typescript engineers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Transaction based. Cottage charges 10% of every transaction",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/cottage-freelancing"
+ },
+ {
+  "name": "Doria Helpdesk",
+  "slug": "doria-helpdesk",
+  "publisher": "azatntnyn",
+  "publisher_login": "azatntnyn",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Ticketing system in Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early adopter. This journey is just beginning and we still have lots of things to improve. Our first 15 customers will receive the product and support for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/doria-helpdesk"
+ },
+ {
+  "name": "Fernand for GitHub",
+  "slug": "fernand-for-github",
+  "publisher": "Fernand",
+  "publisher_login": "getfernand",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Create and sync GitHub issues from Fernand, and close the loop when the fix ships",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use Fernand’s GitHub integration for free to create, link, and sync issues directly from your support inbox",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/fernand-for-github"
+ },
+ {
+  "name": "Get Documentation",
+  "slug": "get-documentation",
+  "publisher": "Keith Weaver",
+  "publisher_login": "keithweaver",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Beautiful documentation for free. Hosted on Github in markdown",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Our starting plan for brand new projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/get-documentation"
+ },
+ {
+  "name": "HubDesk",
+  "slug": "hubdesk",
+  "publisher": "HubDesk",
+  "publisher_login": "HubDesk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Create Github Issues from Emails.  Respond to them with a Comment",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "HubDesk Unlimited Free. Free unlimited inboxes and emails",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 252,
+  "url": "https://github.com/marketplace/hubdesk"
+ },
+ {
+  "name": "Issues for Help Scout",
+  "slug": "issues-for-help-scout",
+  "publisher": "Joe Wegner",
+  "publisher_login": "josephwegner",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Track Github Issues directly from Help Scout",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Team. One price for your entire team",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/issues-for-help-scout"
+ },
+ {
+  "name": "Jitbit HelpDesk",
+  "slug": "jitbit-helpdesk",
+  "publisher": "Jitbit (the company behind \"Jitbit Helpdesk\" software)",
+  "publisher_login": "jitbit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Helpdesk ticketing system",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free service for existing Jitbit customers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/jitbit-helpdesk"
+ },
+ {
+  "name": "LiveTechHelper",
+  "slug": "livetechhelper-lth",
+  "publisher": "LiveTechHelper",
+  "publisher_login": "livetechhelper",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Monetizes OSS contributions by allowing you to provide paid 1-to-1 support for any repo you contribute to in 3 clicks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Forever Free. Always free to create an account, play around and see if you like it.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/livetechhelper-lth"
+ },
+ {
+  "name": "MIKHMON V3",
+  "slug": "dailylepedia",
+  "publisher": "PT. Dailylepedia Grup Sejahtera",
+  "publisher_login": "Dailylepedia-Grup",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Mikhmon is a web-based application to make it easier to manage MikroTik hotspots, without using a radius server",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Reseller. Free trial within 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/dailylepedia"
+ },
+ {
+  "name": "Scitor - CustomerOps",
+  "slug": "scitor-customerops",
+  "publisher": "Scitor - CustomerOps",
+  "publisher_login": "scitorapp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Customer support powered by GitHub — emails become Issues, reply with /send",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free - 100 emails. For small support desks; receive and send emails with a max of 100",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/scitor-customerops"
+ },
+ {
+  "name": "SupportBee",
+  "slug": "supportbee",
+  "publisher": "SupportBee",
+  "publisher_login": "SupportBee",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Create Github issues from customer support emails in SupportBee",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for SupportBee customers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/supportbee"
+ },
+ {
+  "name": "Xeno App",
+  "slug": "xeno-app",
+  "publisher": "Rémi Delhaye",
+  "publisher_login": "rdlh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Support",
+    "slug": "support"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Support",
+   "slug": "support"
+  },
+  "description": "Xeno is an online tool designed to help attract, convert, and keep customers through the power of live response",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Xeno ♥ GitHub. Xeno is an online tool designed to help attract, convert, and keep customers through the power of live response.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/xeno-app"
+ }
+]
