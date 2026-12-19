@@ -1,0 +1,1013 @@
+[
+ {
+  "name": "@fmsports",
+  "slug": "fmsports",
+  "publisher": "FM SPORTS ORGANIZATION",
+  "publisher_login": "FM-SPORTS-ORGANIZATION",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "FM Sports Organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FM Sports Organization. Development program support d",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/fmsports"
+ },
+ {
+  "name": "agba-merger",
+  "slug": "agba-merger",
+  "publisher": "Caleb!",
+  "publisher_login": "kaf-lamed-beyt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "A bot that helps you merge any Pull request in your projects on a scheduled date",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/agba-merger"
+ },
+ {
+  "name": "auto-add-label",
+  "slug": "auto-add-label",
+  "publisher": "levy",
+  "publisher_login": "levy9527",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Automatically add label for pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plans. No need money💰, everyone can use it free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 244,
+  "url": "https://github.com/marketplace/auto-add-label"
+ },
+ {
+  "name": "auto-package-badges",
+  "slug": "auto-package-badges",
+  "publisher": "Rohan R",
+  "publisher_login": "rotsl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Automatically scans packages, generates badges, and updates your README.md",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Apps. OpenSource",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/auto-package-badges"
+ },
+ {
+  "name": "BountyHub App",
+  "slug": "bountyhub-app",
+  "publisher": "BountyHub",
+  "publisher_login": "Bounty-Hub",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "BountyHub is a platform where developers can put bounties on their Github issues or earn money by solving them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free forever. Bountyhub makes earnings from bounties, there are no charges for repository owners.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 361,
+  "url": "https://github.com/marketplace/bountyhub-app"
+ },
+ {
+  "name": "Byte Bot App",
+  "slug": "byte-bot-app",
+  "publisher": "Jacob Coffee",
+  "publisher_login": "JacobCoffee",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Byte is the Discord and GitHub app for serving in open source communities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "The Free Plan. It's like expensive, but the opposite.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/byte-bot-app"
+ },
+ {
+  "name": "CLA Bot by fiveonefour",
+  "slug": "cla-bot-by-fiveonefour",
+  "publisher": "Fiveonefour",
+  "publisher_login": "514-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Enforce Contributor License Agreements on every PR. SHA-256 versioned, bot-aware, merge-queue native. Open source",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/cla-bot-by-fiveonefour"
+ },
+ {
+  "name": "cla-bot  - CLA automation",
+  "slug": "cla-bot-cla-automation",
+  "publisher": "Colin Eberhardt",
+  "publisher_login": "ColinEberhardt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "cla-bot is a bot that automates Contributor Licence Agreements (CLAs), automatically checking every commit and PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. cla-bot is free for anyone too use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 718,
+  "url": "https://github.com/marketplace/cla-bot-cla-automation"
+ },
+ {
+  "name": "GitGinie",
+  "slug": "gitginie",
+  "publisher": "Kunj Patel",
+  "publisher_login": "kunjgit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "find your repository a ginie in this cruel world",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. nothing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/gitginie"
+ },
+ {
+  "name": "Gitwork-oss",
+  "slug": "gitwork-oss",
+  "publisher": "Gitwork",
+  "publisher_login": "gitwork-oss",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Hire developers ranked by GitHub output",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer. Free plan for builders. Claimed card, open source CV, and profile Insights. Claim your GitHub card and publish a verified open source CV at no cost.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 953,
+  "url": "https://github.com/marketplace/gitwork-oss"
+ },
+ {
+  "name": "gitwork.io",
+  "slug": "gitwork-io",
+  "publisher": "GitWork",
+  "publisher_login": "gitwork-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Sustainability",
+    "slug": "sustainability"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Make money on GitHub, turn issues into paid bounties for contributors",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to install and use. GitWork takes a small percentage of each bounty payout.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 131,
+  "url": "https://github.com/marketplace/gitwork-io"
+ },
+ {
+  "name": "HackMD Hub",
+  "slug": "hackmd-hub",
+  "publisher": "HackMD",
+  "publisher_login": "hackmdio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "HackMD lets the community collaborate on your documentation in real-time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "HackMD Basic. Free for personal use and public teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30421,
+  "url": "https://github.com/marketplace/hackmd-hub"
+ },
+ {
+  "name": "INFINI Cloud",
+  "slug": "infini-cloud",
+  "publisher": "INFINI Cloud",
+  "publisher_login": "INFINI-Cloud",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "ONE-STOP SEARCH PLATFORM (Crafted for Elasticsearch/OpenSearch/Easysearch/Pizza)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Start migrate your Elasticsearch for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/infini-cloud"
+ },
+ {
+  "name": "IssueUp",
+  "slug": "issue-up",
+  "publisher": "Anthony Fu",
+  "publisher_login": "antfu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Mirror issues to the upstream repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/issue-up"
+ },
+ {
+  "name": "Kapybro",
+  "slug": "kapybro",
+  "publisher": "Rogue Paws",
+  "publisher_login": "RoguePaws",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Automates repo maintenance — triage, AI labeling, stale issues, rebasing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source Plan. Open Source Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/kapybro"
+ },
+ {
+  "name": "Keyword Labeler",
+  "slug": "keywordlabeler",
+  "publisher": "ZeWaka",
+  "publisher_login": "ZeWaka",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "A GitHub bot to label issues and PRs automatically based on keywords in the title and body",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get on labeling your projects!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 153,
+  "url": "https://github.com/marketplace/keywordlabeler"
+ },
+ {
+  "name": "Knotters Bot",
+  "slug": "knotters-bot",
+  "publisher": "Knotters",
+  "publisher_login": "Knotters",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "The knottersbot to help you grow on Knotters via your GitHub activities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Omnipresent Plan. Free for personal use in public repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/knotters-bot"
+ },
+ {
+  "name": "lancer-extension",
+  "slug": "lancer-extension",
+  "publisher": "Lancer-DAO",
+  "publisher_login": "Lancer-DAO",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "For allowing the lancer extension to merge pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "lancer plan. This is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/lancer-extension"
+ },
+ {
+  "name": "Merge to Earn",
+  "slug": "merge-to-earn",
+  "publisher": "Slice",
+  "publisher_login": "slice-so",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "The reward system for open source development",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 87,
+  "url": "https://github.com/marketplace/merge-to-earn"
+ },
+ {
+  "name": "MergeBase CodeGreen",
+  "slug": "mergebase-codegreen",
+  "publisher": "MergeBase",
+  "publisher_login": "mergebase",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "MergeBase CodeGreen scans your projects for vulnerable components. Track and eliminate vulnerable components",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 3 reviews per day, always free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 66,
+  "url": "https://github.com/marketplace/mergebase-codegreen"
+ },
+ {
+  "name": "Open Collective Bot",
+  "slug": "open-collective-bot",
+  "publisher": "Open Collective",
+  "publisher_login": "opencollective",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "A perfect companion for your Open Collective",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 173,
+  "url": "https://github.com/marketplace/open-collective-bot"
+ },
+ {
+  "name": "OSSIntel",
+  "slug": "ossintel",
+  "publisher": "OSSIntel",
+  "publisher_login": "ossintel",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "AI-powered open source intelligence for GitHub repositories, maintainers, organizations, and contributors",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-powered open source intelligence for developers, maintainers, and organizations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/ossintel"
+ },
+ {
+  "name": "Pika",
+  "slug": "pika-ci-cd",
+  "publisher": "Astro",
+  "publisher_login": "withastro",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Build Better NPM Packages",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "OPEN SOURCE",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "HOBBY",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "PRO",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 142,
+  "url": "https://github.com/marketplace/pika-ci-cd"
+ },
+ {
+  "name": "Pydantic Hooky",
+  "slug": "pydantic-hooky",
+  "publisher": "Pydantic",
+  "publisher_login": "pydantic",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Productivity tools for popular open source repos, used by pydantic",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Does free need a description?",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/pydantic-hooky"
+ },
+ {
+  "name": "Releases Tracker",
+  "slug": "releases-tracker",
+  "publisher": "Kirill Groshkov",
+  "publisher_login": "kirillgroshkov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Keep track of new releases",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 391,
+  "url": "https://github.com/marketplace/releases-tracker"
+ },
+ {
+  "name": "Reposignal App",
+  "slug": "reposignal-app",
+  "publisher": "Kushal Agrawal",
+  "publisher_login": "Kushalrock",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Issue-first discovery for open source. Surface meaningful work with calm, maintainer-controlled context",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Reposignal. Reposignal helps contributors discover meaningful open-source work by surfacing issues first — not popularity.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/reposignal-app"
+ },
+ {
+  "name": "Repository Guard",
+  "slug": "repository-guard",
+  "publisher": "Kailash Choudhary",
+  "publisher_login": "kailashchoudhary11",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Repo Guard is a web service that integrates with GitHub repositories to automatically manage duplicate issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Can be used by anyone for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/repository-guard"
+ },
+ {
+  "name": "RH Internal Backstage Scaffolder",
+  "slug": "rh-internal-backstage-scaffolder",
+  "publisher": "AppDev Platform",
+  "publisher_login": "appdev-platform",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "GitHub Application for Backstage Software Templates with Red Hat Internal Backstage Instances (AppDev Platform)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for Organizational Users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/rh-internal-backstage-scaffolder"
+ },
+ {
+  "name": "scanoss.app",
+  "slug": "scanoss-app",
+  "publisher": "SCANOSS ",
+  "publisher_login": "scanoss",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "SCANOSS detects undeclared OSS components in your commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Open Source Projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 83,
+  "url": "https://github.com/marketplace/scanoss-app"
+ },
+ {
+  "name": "slashkudos",
+  "slug": "slashkudos",
+  "publisher": "slashkudos",
+  "publisher_login": "slashkudos",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "Build team morale by giving kudos to your teammates directly from issues, pull requests and discussions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. slashkudos is free for everyone!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/slashkudos"
+ },
+ {
+  "name": "Vaunt.Dev",
+  "slug": "vaunt-dev",
+  "publisher": "Vaunt.dev",
+  "publisher_login": "VauntDev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Open Source management",
+   "slug": "open-source-management"
+  },
+  "description": "A Developer Relations Platform",
+  "pricing": "Gratuit + payant (dès 15 $/mois)",
+  "plans": [
+   {
+    "name": "Free ",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Grow",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   },
+   {
+    "name": "Scale",
+    "price": "$299",
+    "monthlyPriceInCents": 29900,
+    "isPaid": true
+   }
+  ],
+  "installations": 443,
+  "url": "https://github.com/marketplace/vaunt-dev"
+ }
+]
