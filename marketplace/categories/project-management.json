@@ -1,0 +1,4441 @@
+[
+ {
+  "name": " Azure Boards OAuth",
+  "slug": "azure-boards-oauth",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connects Azure Boards with GitHub to plan, track, and discuss work across your teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Integrates GitHub and Azure DevOps Boards",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 37816,
+  "url": "https://github.com/marketplace/azure-boards-oauth"
+ },
+ {
+  "name": "0pdd.com",
+  "slug": "0pdd-com",
+  "publisher": "Yegor Bugayenko",
+  "publisher_login": "yegor256",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Turns TODO puzzles in your source code into GitHub issues and monitors them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for everybody. It's free, and always will be (sponsored by Zerocracy)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/0pdd-com"
+ },
+ {
+  "name": "Acticly",
+  "slug": "acticly",
+  "publisher": "Acticly",
+  "publisher_login": "acticly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Engineering Productivity Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Acticly Professional Plan. Engineering Productivity Platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/acticly"
+ },
+ {
+  "name": "Agent-Block",
+  "slug": "agent-block",
+  "publisher": "Elliot Scully",
+  "publisher_login": "ElliotScully",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Human verification for GitHub issues and PRs using OAuth, CAPTCHA, labels, and maintainer-controlled policies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Tis Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/agent-block"
+ },
+ {
+  "name": "Alloy - AI Prototyping",
+  "slug": "alloy-ai-prototyping",
+  "publisher": "minh",
+  "publisher_login": "minhthanhdang",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Create prototypes directly from Github Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Base plan. Integrate Alloy into your workflow! Create prototypes for Github Issues.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/alloy-ai-prototyping"
+ },
+ {
+  "name": "Analytics & Insights tool",
+  "slug": "gitlights-analytics",
+  "publisher": "Gitlights",
+  "publisher_login": "gitlights-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Analyze commits, PRs, reviews, comments...  with Gitlights! It redefines the analysis of Github activity powered by AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. This plan has all Gitlights features for a top-notch experience! - 15 days free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 106,
+  "url": "https://github.com/marketplace/gitlights-analytics"
+ },
+ {
+  "name": "Arca App",
+  "slug": "arca-app",
+  "publisher": "GRE Development Ltd.",
+  "publisher_login": "gre-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Sync GitHub Issues with Arca tasks bidirectionally, and auto-close tasks from commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Integration for all Arca Plans",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/arca-app"
+ },
+ {
+  "name": "Asana App for GitHub",
+  "slug": "asana-app-for-github",
+  "publisher": "Asana",
+  "publisher_login": "Asana",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "The GitHub for Asana integration makes it easy to sync the status of work between technical and non-technical teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Asana Premium, Business, and Enterprise plans.. This integration is available to all users on Asana Premium, Business, and Enterprise plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17896,
+  "url": "https://github.com/marketplace/asana-app-for-github"
+ },
+ {
+  "name": "Atlassian",
+  "slug": "jira-software-github",
+  "publisher": "Atlassian",
+  "publisher_login": "atlassian",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "GitHub for Atlassian unifies data, automates workflows, and syncs development across GitHub, Jira, and your Atlassian apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Your ultimate productivity pair",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 412114,
+  "url": "https://github.com/marketplace/jira-software-github"
+ },
+ {
+  "name": "Aude for GitHub",
+  "slug": "aude-for-github",
+  "publisher": "Aude.ai",
+  "publisher_login": "aude-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Add GitHub to Aude’s Engineering Management Insights to understand code contributions and collaboration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. The Aude for GitHub App is free to add to your repository but requires a subscription to Aude.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/aude-for-github"
+ },
+ {
+  "name": "Auto Badge",
+  "slug": "auto-badge",
+  "publisher": "A-1 Motion & Design, Inc",
+  "publisher_login": "a1motion",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically label your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 206,
+  "url": "https://github.com/marketplace/auto-badge"
+ },
+ {
+  "name": "AutoMaintainer-bot",
+  "slug": "automaintainer-bot",
+  "publisher": "Jean-Gaël",
+  "publisher_login": "Alwil17",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Extracts TODOs from commits and creates GitHub issues automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Access. Automated TODO tracking and labeling for your repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/automaintainer-bot"
+ },
+ {
+  "name": "Avaza Project Management",
+  "slug": "avaza-project-management",
+  "publisher": "Avaza Limited",
+  "publisher_login": "AvazaLimited",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Avaza is an all-in-one platform for project management, time tracking and invoicing, designed to streamline business workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 60,
+  "url": "https://github.com/marketplace/avaza-project-management"
+ },
+ {
+  "name": "Azure Boards",
+  "slug": "azure-boards",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connects Azure Boards with GitHub to plan, track, and discuss work across your teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 140398,
+  "url": "https://github.com/marketplace/azure-boards"
+ },
+ {
+  "name": "Bar Ticket",
+  "slug": "bar-ticket",
+  "publisher": "Night District",
+  "publisher_login": "Night-District",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "a macOS menu bar app that converts TODO comments into GitHub issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early Bird Plan. Bar Ticket is free for a limited time for all users.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/bar-ticket"
+ },
+ {
+  "name": "BetterBugs for GitHub",
+  "slug": "betterbugs-for-github",
+  "publisher": "BetterBugs",
+  "publisher_login": "dev-betterbugs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "With BetterBugs and GitHub integration, you can raise issues directly to your GitHub repo with comprehensive bug reports",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use BetterBugs, free forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1084,
+  "url": "https://github.com/marketplace/betterbugs-for-github"
+ },
+ {
+  "name": "Bidirectional GitHub and Jira Integration",
+  "slug": "bidirectional-github-and-jira-integration",
+  "publisher": "OpsHub, Inc.",
+  "publisher_login": "OpsHub-App",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Two-way, rich data synchronization for issues, commits and pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Sync Jira & GitHub Bi-directionally. Try OpsHub for 30 days, absolutely free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/bidirectional-github-and-jira-integration"
+ },
+ {
+  "name": "blitz - community-driven backlog",
+  "slug": "blitz-public-roadmap",
+  "publisher": "Pavel Kaluhin",
+  "publisher_login": "alldayalone",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "involve users in product planning and crowdfund top ideas",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. just free :)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/blitz-public-roadmap"
+ },
+ {
+  "name": "Board Genius Sync",
+  "slug": "board-genius-sync",
+  "publisher": "Board Genius",
+  "publisher_login": "BoardGenius",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Sync Github issues to Trello, Jira, Gitlab, Asana and more",
+  "pricing": "Payant (dès 6 $/mois)",
+  "plans": [
+   {
+    "name": "Starter",
+    "price": "$6",
+    "monthlyPriceInCents": 600,
+    "isPaid": true
+   },
+   {
+    "name": "Plus",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$51",
+    "monthlyPriceInCents": 5100,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$131",
+    "monthlyPriceInCents": 13100,
+    "isPaid": true
+   }
+  ],
+  "installations": 392,
+  "url": "https://github.com/marketplace/board-genius-sync"
+ },
+ {
+  "name": "Boring Cyborg",
+  "slug": "boring-cyborg-add-labels-to-prs-based-on-filepaths",
+  "publisher": "Kaxil Naik",
+  "publisher_login": "kaxil",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A Github bot to automatically label PRs, issues and perform all the boring operations that you don't want to do",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 348,
+  "url": "https://github.com/marketplace/boring-cyborg-add-labels-to-prs-based-on-filepaths"
+ },
+ {
+  "name": "Bountic App",
+  "slug": "bountic-app",
+  "publisher": "Dash Skndash",
+  "publisher_login": "skndash96",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Turn GitHub Issues into Instant USDC Bounties",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/bountic-app"
+ },
+ {
+  "name": "Catana TODO management",
+  "slug": "catana-todo-management",
+  "publisher": "Catana",
+  "publisher_login": "CatanaCorp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "The simplest way to manage developer annotations (TODO, FIXME...)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Manage TODOs in all your opensource projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/catana-todo-management"
+ },
+ {
+  "name": "ClickUp",
+  "slug": "clickup",
+  "publisher": "ClickUp",
+  "publisher_login": "clickup",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "The productivity platform that provides a fundamentally new way to work",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Link GitHub and ClickUp for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 85357,
+  "url": "https://github.com/marketplace/clickup"
+ },
+ {
+  "name": "close-label",
+  "slug": "close-label",
+  "publisher": "Bruno Logerfo",
+  "publisher_login": "Logerfo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Applies a specific label to an issue closed through a pull request targeting the default branch in the same repository",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for everyone. close-label is completely free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 86,
+  "url": "https://github.com/marketplace/close-label"
+ },
+ {
+  "name": "Closot GitHub Integration",
+  "slug": "closot-github-integration",
+  "publisher": "closot-app",
+  "publisher_login": "closot-app",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Preview and sync GitHub pull requests and issues inside your Closot pages and databases",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Bring GitHub pull requests into your Closot pages and databases.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/closot-github-integration"
+ },
+ {
+  "name": "CloudSynth Inbox",
+  "slug": "cloudsynth-inbox",
+  "publisher": "CloudSynth",
+  "publisher_login": "cloudsynth",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Be agile across all your tools with Inbox, brings all your team's favorite tools together into one easy to organize dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro . Take your work to the next level.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 58,
+  "url": "https://github.com/marketplace/cloudsynth-inbox"
+ },
+ {
+  "name": "Code Notification",
+  "slug": "muzammilnewapp",
+  "publisher": "muzammilgull123",
+  "publisher_login": "muzammilgull123",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "This app fetches your repos, enables push event webhooks, sends email and Slack notifications, and integrates with other tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "pushevent. push event",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/muzammilnewapp"
+ },
+ {
+  "name": "CodeClocker for GitHub",
+  "slug": "codeclocker-for-github",
+  "publisher": "AndrewPasika",
+  "publisher_login": "AndrewPasika",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "AI-generated timesheets from GitHub commits and PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub commits, branches, and pull requests to generate AI timesheets and Team Pulse summaries in CodeClocker.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/codeclocker-for-github"
+ },
+ {
+  "name": "CodersGuild.Net",
+  "slug": "codersguild-net",
+  "publisher": "Yao",
+  "publisher_login": "SelamaAshalanore",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Publish your projects' issues on CodersGuild.Net, let more brains work with you",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all features, at all time",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/codersguild-net"
+ },
+ {
+  "name": "Codo: TODO",
+  "slug": "codo-todo",
+  "publisher": "Codo",
+  "publisher_login": "codo-todo",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Code your to-do list",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early access. Go forth and // TODO",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/codo-todo"
+ },
+ {
+  "name": "ControlFreak for Github by GitBoost",
+  "slug": "gitbooster-integrate-github-jira",
+  "publisher": "GitBoost",
+  "publisher_login": "git-booster",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "ControlFreak brings centralized policy enforcement to repository workflows, improving governance and reducing review overhead",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. ControlFreak for Github is completely free and fully functional",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/gitbooster-integrate-github-jira"
+ },
+ {
+  "name": "createstructure",
+  "slug": "createstructure",
+  "publisher": "createstructure",
+  "publisher_login": "createstructure",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "createstructure is a service to make it easier and faster the setup for any IT project",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. This is the free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/createstructure"
+ },
+ {
+  "name": "Data Migration&Import",
+  "slug": "data-migration-import",
+  "publisher": "Relokia",
+  "publisher_login": "Relokia-LLC",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Migrates your projects and tasks from or to GitHub automatedly",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Estimate. Pricing is defined by amount of records, minimal fee - 60$",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/data-migration-import"
+ },
+ {
+  "name": "Daylee AI",
+  "slug": "daylee-work",
+  "publisher": "KEPPLER",
+  "publisher_login": "keppler-tech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "AI Standup Assistant",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Daylee GitHub application is free. Use Daylee for GitHub and bring structure to your team’s async updates—at no cost.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/daylee-work"
+ },
+ {
+  "name": "devActivity App",
+  "slug": "devactivity-app",
+  "publisher": "devActivity",
+  "publisher_login": "devactivity-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "AI-powered contributions analytics app featuring Performance Reviews, Retrospective Insights, Gamification, and much more",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Premium",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   }
+  ],
+  "installations": 471,
+  "url": "https://github.com/marketplace/devactivity-app"
+ },
+ {
+  "name": "DevHub",
+  "slug": "devhub-app",
+  "publisher": "DevHub",
+  "publisher_login": "devhubapp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Desktop & Mobile apps to keep an eye on Repo Activities, Issues & Notifications (like TweetDeck)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10102,
+  "url": "https://github.com/marketplace/devhub-app"
+ },
+ {
+  "name": "Dijin Memory",
+  "slug": "dijin-memory",
+  "publisher": "Isa Guducu",
+  "publisher_login": "isaguducu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Proof-bound memory layer for what your team decides in GitHub — recall it from ChatGPT, Claude, anywhere with cited evidence",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free during the public preview. Install Dijin Memory on any repository to capture issue + PR + commit metadata into your owner-signed Memory Layer, and recall it from ChatGPT, Claude, Cursor, or dijin.co/recall with a signed EvidencePack on every answer.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 37,
+  "url": "https://github.com/marketplace/dijin-memory"
+ },
+ {
+  "name": "Ducalis.io: Prioritization, Estimation Poker, User Feedback",
+  "slug": "ducalis-io-prioritization-estimation-poker-user-feedback",
+  "publisher": "Ducalis.io APP",
+  "publisher_login": "ducalis-app",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Ducalis.io",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect Ducalis to your Github account for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/ducalis-io-prioritization-estimation-poker-user-feedback"
+ },
+ {
+  "name": "EvolveDev.io",
+  "slug": "evolvedev-io",
+  "publisher": "Saas Foundry",
+  "publisher_login": "sfndry",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Evolvedev tracks dev metrics & unlocks insights. Optimize workflows, boost efficiency. Free beta, No credit card",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. Early adopter plan. Currently the product is in beta.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/evolvedev-io"
+ },
+ {
+  "name": "Feature Bot",
+  "slug": "feature-bot",
+  "publisher": "FEATURE",
+  "publisher_login": "feature-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Give elegant incentives to developers to contribute to your projects by giving a crypto reward for each task completed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. Use Feature for Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 144,
+  "url": "https://github.com/marketplace/feature-bot"
+ },
+ {
+  "name": "Feature1.ai",
+  "slug": "feature1-ai",
+  "publisher": "Feature1.ai",
+  "publisher_login": "feature1-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "The PM operating system: strategy → acceptance criteria → MCP prompts for your devs → adoption you can prove",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Plan to connect repos to youir feature1 account.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/feature1-ai"
+ },
+ {
+  "name": "Featurebase for GitHub",
+  "slug": "featurebase-for-github",
+  "publisher": "Featurebase",
+  "publisher_login": "featurebaseapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Capture and convert customer feedback into actionable GitHub Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Link Featurebase with GitHub for Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 419,
+  "url": "https://github.com/marketplace/featurebase-for-github"
+ },
+ {
+  "name": "Feedbackchimp",
+  "slug": "feedbackchimp",
+  "publisher": "FeedbackChimp",
+  "publisher_login": "feedbackchimp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Transform customer feedback into actionable GitHub Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Link Feedbackchimp with GitHub for Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/feedbackchimp"
+ },
+ {
+  "name": "Flyle Integration",
+  "slug": "flyle-integration",
+  "publisher": "Flyle",
+  "publisher_login": "flyle-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "This GitHub Apps is an application designed to integrate GitHub Issue with Flyle, a product management tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All functions are available.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/flyle-integration"
+ },
+ {
+  "name": "git-greetings",
+  "slug": "git-greetings",
+  "publisher": "Kumar Ashish Ranjan",
+  "publisher_login": "dev-AshishRanjan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A Basic Github App for Greetings.  It gives stats on every opened Issues and PRs.  It also manages the labels of the repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/git-greetings"
+ },
+ {
+  "name": "GitDailies",
+  "slug": "gitdailies",
+  "publisher": "GitDailies",
+  "publisher_login": "GitDailies",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "PR & DORA metrics, amazing alerts, daily activity summaries, MCP server",
+  "pricing": "Payant (dès 59 $/mois)",
+  "plans": [
+   {
+    "name": "Pro",
+    "price": "$59",
+    "monthlyPriceInCents": 5900,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$149",
+    "monthlyPriceInCents": 14900,
+    "isPaid": true
+   },
+   {
+    "name": "Max",
+    "price": "$349",
+    "monthlyPriceInCents": 34900,
+    "isPaid": true
+   }
+  ],
+  "installations": 313,
+  "url": "https://github.com/marketplace/gitdailies"
+ },
+ {
+  "name": "Gitinerary",
+  "slug": "gitinerary",
+  "publisher": "Bernard Builds",
+  "publisher_login": "bernard-builds",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Tracks your team progress by using Git history",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Timeline reports for any given day",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 92,
+  "url": "https://github.com/marketplace/gitinerary"
+ },
+ {
+  "name": "GitView ",
+  "slug": "gitview-insights",
+  "publisher": "Jon Bauer",
+  "publisher_login": "bauerjon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Git analytics. Alternative to GitPrime, Pluralsight Flow, Code Climate Velocity, Waydev, Git Prime, LinearB, Gitclear",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Get all features laid out in description",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 367,
+  "url": "https://github.com/marketplace/gitview-insights"
+ },
+ {
+  "name": "GoodDay Work",
+  "slug": "goodday-work",
+  "publisher": "GoodDayWork",
+  "publisher_login": "GoodDayWork",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "GoodDay is a modern work management and productivity platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever for up to 15 users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 434,
+  "url": "https://github.com/marketplace/goodday-work"
+ },
+ {
+  "name": "Graftr",
+  "slug": "graftr",
+  "publisher": "Guilherme Latrova",
+  "publisher_login": "guilatrova",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Loads all your PRs pending to review as todos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Integrates with Graftr at no additional cost :)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/graftr"
+ },
+ {
+  "name": "Ibis Flow Story Studio",
+  "slug": "ibis-flow-story-studio",
+  "publisher": "Ibis Flow",
+  "publisher_login": "Ibis-Flow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Use Ibis Flow to transform your ideas into robust stories and then prioritise and estimate them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "14 day free trial. 14 day free trial, no credit card required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/ibis-flow-story-studio"
+ },
+ {
+  "name": "iPe.center",
+  "slug": "ipe-center",
+  "publisher": "Chris Hrybacz",
+  "publisher_login": "zygtech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "iPenix Operating System",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Support Access. Free access to Social Network of support to OS.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/ipe-center"
+ },
+ {
+  "name": "issit-app",
+  "slug": "issit-app",
+  "publisher": "Plaid, Inc.",
+  "publisher_login": "plaidev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Slackのスレッドをもとに、GitHub issueを作成",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 無料",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 443,
+  "url": "https://github.com/marketplace/issit-app"
+ },
+ {
+  "name": "issue-assigner",
+  "slug": "issue-assigner",
+  "publisher": "Varun Kolanu",
+  "publisher_login": "Varun-Kolanu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A bot for managing issue assignments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/issue-assigner"
+ },
+ {
+  "name": "Issue-Label Bot",
+  "slug": "issue-label-bot",
+  "publisher": "ML Apps",
+  "publisher_login": "machine-learning-apps",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically label GitHub Issues with machine learning",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone, only works on public repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3109,
+  "url": "https://github.com/marketplace/issue-label-bot"
+ },
+ {
+  "name": "Jet Admin",
+  "slug": "jet-admin",
+  "publisher": "Jet Admin",
+  "publisher_login": "jet-admin",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "No-Code Web App Builder",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Build Free Apps",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/jet-admin"
+ },
+ {
+  "name": "jile-github",
+  "slug": "jile-github",
+  "publisher": "Jile",
+  "publisher_login": "tcs-jile",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect GitHub with Jile",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Trace source code in GitHub from user stories in Jile",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/jile-github"
+ },
+ {
+  "name": "Jira Integration for Github",
+  "slug": "jira-integration-for-github",
+  "publisher": "bitband-developer",
+  "publisher_login": "bitband-developer",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Jira Integration for Github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 627,
+  "url": "https://github.com/marketplace/jira-integration-for-github"
+ },
+ {
+  "name": "Jira Ticket Bot",
+  "slug": "jira-ticket-bot",
+  "publisher": "Joel",
+  "publisher_login": "hjoelh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Free tool to ensure Jira Ticket Links are commented on Pull Requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 105,
+  "url": "https://github.com/marketplace/jira-ticket-bot"
+ },
+ {
+  "name": "Jive by SkyMoon",
+  "slug": "jive-by-skymoon",
+  "publisher": "SkyMoon Technologies",
+  "publisher_login": "SkyMoonTechnologies",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Step-based workflow governance for pull requests—readiness gates, step ordering, and optional GitHub Checks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Evaluate delivery readiness and publish PR checks from your step graph.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/jive-by-skymoon"
+ },
+ {
+  "name": "Join Buzz",
+  "slug": "join-buzz",
+  "publisher": "Join Buzz",
+  "publisher_login": "joinbuzz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Your GitHub notifications on your menu bar",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Notifications for all of your organization's repositories for all members of your organization. Available for free on macOS and Windows. Multi-repo and cross-org support, Calendar events, Keyboard shortcuts, Slack integration, and many more.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 301,
+  "url": "https://github.com/marketplace/join-buzz"
+ },
+ {
+  "name": "KATA by DreamTeam",
+  "slug": "kata-by-dreamteam",
+  "publisher": "DreamTeam",
+  "publisher_login": "DreamTeamOS",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically connects your GitHub activity to your KATA Projects and Teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. KATA's GitHub app is free with your existing KATA plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/kata-by-dreamteam"
+ },
+ {
+  "name": "KiteSuite",
+  "slug": "kitesuite",
+  "publisher": "Kitesuite",
+  "publisher_login": "admin-kitesuite",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Master Your Projects with Our Innovative Project Management Software",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For Github integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/kitesuite"
+ },
+ {
+  "name": "Klara♥ for GitHub Projects",
+  "slug": "klara-for-github-projects",
+  "publisher": "Byte Ventures",
+  "publisher_login": "Byte-Ventures",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Visualize GitHub Project items in an Eisenhower urgent/important matrix on Klara.do",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Klara for GitHub Projects requires a Klara Basic subscription. The GitHub app is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/klara-for-github-projects"
+ },
+ {
+  "name": "Knope Bot",
+  "slug": "knope-bot",
+  "publisher": "Knope",
+  "publisher_login": "knope-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automates releases using changesets and conventional commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Knope Bot is completely free until costs exceed sponsors",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 55,
+  "url": "https://github.com/marketplace/knope-bot"
+ },
+ {
+  "name": "Lazy Hand",
+  "slug": "lazy-hand",
+  "publisher": "Ankur Harna",
+  "publisher_login": "ankur17",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A complete developer friendly, fully functional sidekick for all your frequent pull request management actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Glider. App for every repo",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/lazy-hand"
+ },
+ {
+  "name": "Linear",
+  "slug": "linear",
+  "publisher": "Linear",
+  "publisher_login": "linear",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automate your pull request and commit workflows and keep issues synced both ways",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Linear. This integration is available to all users on Linear plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 361366,
+  "url": "https://github.com/marketplace/linear"
+ },
+ {
+  "name": "Linkwright for Jira",
+  "slug": "linkwright-for-jira",
+  "publisher": "saadlagz",
+  "publisher_login": "saadlagz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "GitHub commits, branches, pull requests and deployments on Jira Cloud issues, with a sync status you can trust",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The GitHub App is free. The Jira app is free for up to 10 users; larger teams subscribe through the Atlassian Marketplace",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/linkwright-for-jira"
+ },
+ {
+  "name": "LoopIQ Compliance",
+  "slug": "loopiq-compliance",
+  "publisher": "LoopIQ",
+  "publisher_login": "FusionOnePlatform",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automate metrics collection from application security providers and certify releases in LoopIQ",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub and LoopIQ for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/loopiq-compliance"
+ },
+ {
+  "name": "LoopSignal ",
+  "slug": "loopsignal",
+  "publisher": "Fatih İlhan",
+  "publisher_login": "seralifatih",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Collect user feedback on public boards, auto-create GitHub Issues, and notify users when you ship their requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. 14 days free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/loopsignal"
+ },
+ {
+  "name": "Mediumroast for GitHub",
+  "slug": "mediumroast-for-github",
+  "publisher": "mediumroast.io",
+  "publisher_login": "mediumroast",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "AI assisted product planning for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Interaction repository. Build robust product plans with attribution to competitive and customer interactions everyone can see, use, and reference.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/mediumroast-for-github"
+ },
+ {
+  "name": "Mento Book",
+  "slug": "mento-book",
+  "publisher": "Alexis Laporte",
+  "publisher_login": "AlexisLaporte",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Your GitHub docs as a branded portal and a MCP integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early. Full access to Mento — unlimited projects, members, and MCP integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/mento-book"
+ },
+ {
+  "name": "MiddlewareHQ",
+  "slug": "middlewarehq",
+  "publisher": "Middleware",
+  "publisher_login": "middlewarehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Middleware is a product for engineering leaders to prevent delivery delays and people burnouts",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. Free trial for a month with limited features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/middlewarehq"
+ },
+ {
+  "name": "Mokuren chrome extension",
+  "slug": "mokuren-chrome-extension",
+  "publisher": "tinp-lab",
+  "publisher_login": "tinp-lab",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "It's time to stop filling up your browser tab with GitHub issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All features are available.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/mokuren-chrome-extension"
+ },
+ {
+  "name": "monday.com + GitHub",
+  "slug": "monday-com-github",
+  "publisher": "monday.com",
+  "publisher_login": "mondaycom",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "GitHub for monday.com empowers teams to extend their level of automation to address both updates and actions taken in GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub and monday.com for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28567,
+  "url": "https://github.com/marketplace/monday-com-github"
+ },
+ {
+  "name": "Mosaic AI Integration",
+  "slug": "mosaic-ai-integration",
+  "publisher": "Mosaic",
+  "publisher_login": "LifeCoded",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Mosaic is the AI-Powered workforce management software that is radically changing how companies are operated",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free with Mosaic AI integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/mosaic-ai-integration"
+ },
+ {
+  "name": "MyRepoBot for Discord",
+  "slug": "myrepobot-for-discord",
+  "publisher": "Redwerk",
+  "publisher_login": "redwerk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect Github to Discord, configure notifications, and keep up with your repositories updates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free access to the app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 841,
+  "url": "https://github.com/marketplace/myrepobot-for-discord"
+ },
+ {
+  "name": "Neatro Retrospectives",
+  "slug": "neatro-retrospectives",
+  "publisher": "Neatro",
+  "publisher_login": "neatroapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Neatro is the online Agile retrospective platform designed to help teams improve continuously",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Neatro with unlimited features for free for 30 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/neatro-retrospectives"
+ },
+ {
+  "name": "new.space integration",
+  "slug": "new-space-integration",
+  "publisher": "Shareup",
+  "publisher_login": "shareup",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "See all the details for your pull requests and issues in your spaces",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Create unlimited spaces which do not expire",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/new-space-integration"
+ },
+ {
+  "name": "ngram-ai",
+  "slug": "ngram-ai",
+  "publisher": "ngram",
+  "publisher_login": "ngramdata",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Narrated explainer videos Release Notes, PRs, Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install the app and ask for videos with a mention",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/ngram-ai"
+ },
+ {
+  "name": "Nifty",
+  "slug": "nifty-pm",
+  "publisher": "Nifty",
+  "publisher_login": "creative360",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect engineering work with the rest of your team",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub and Nifty for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 414,
+  "url": "https://github.com/marketplace/nifty-pm"
+ },
+ {
+  "name": "Octobox",
+  "slug": "octobox",
+  "publisher": "Octobox",
+  "publisher_login": "octobox",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Spend less time managing your GitHub notifications",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal Projects",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "Organization projects",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   }
+  ],
+  "installations": 6060,
+  "url": "https://github.com/marketplace/octobox"
+ },
+ {
+  "name": "ONES.com + Github",
+  "slug": "ones-com-github",
+  "publisher": "BangWork",
+  "publisher_login": "BangWork",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Effortlessly track development progress with real-time code linking and shorten delivery time through automation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with ONES.com Business and Enterprise plans. This integration is available to all users on ONES.com Business and Enterprise plans",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/ones-com-github"
+ },
+ {
+  "name": "Orwell app",
+  "slug": "orwell-app",
+  "publisher": "Lift",
+  "publisher_login": "studiolift",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Quickly see how busy your team are, showing issues and PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Free access to Orwell",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/orwell-app"
+ },
+ {
+  "name": "Parabol Retrospectives",
+  "slug": "parabol-retrospectives",
+  "publisher": "Parabol",
+  "publisher_login": "ParabolInc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Improve team performance–open source, free for life",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Personal. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 529,
+  "url": "https://github.com/marketplace/parabol-retrospectives"
+ },
+ {
+  "name": "pingcode-software-github",
+  "slug": "worktile-software-github",
+  "publisher": "luodongjia",
+  "publisher_login": "luodongjia",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect your code with your Agile management in PingCode",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. GitHub+PingCode",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1162,
+  "url": "https://github.com/marketplace/worktile-software-github"
+ },
+ {
+  "name": "Planyway for GitHub",
+  "slug": "planyway-for-github",
+  "publisher": "Planyway",
+  "publisher_login": "RsoftwareLLP",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Intuitive visual tool for project management: resource planning, advanced roadmaps and calendar for Github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is completely free during our beta phase",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 151,
+  "url": "https://github.com/marketplace/planyway-for-github"
+ },
+ {
+  "name": "Postman",
+  "slug": "postman-connector",
+  "publisher": "service-flows-gh",
+  "publisher_login": "service-flows-gh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect GitHub to Postman Flows to automate repository, issue, and pull request workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/postman-connector"
+ },
+ {
+  "name": "ProdPad",
+  "slug": "prodpad",
+  "publisher": "CreateShift Ltd",
+  "publisher_login": "createshift",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Enables teams to align on product decisions in ProdPad while syncing issues and comments to GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with ProdPad. Available to all users on current ProdPad plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/prodpad"
+ },
+ {
+  "name": "Product Env",
+  "slug": "product-env",
+  "publisher": "Product Env",
+  "publisher_login": "Product-env",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Platform allowing users to save their secrets online",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. 0$ per organization",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/product-env"
+ },
+ {
+  "name": "Productmotion Github",
+  "slug": "productmotion-github",
+  "publisher": "productmotion-accounts",
+  "publisher_login": "productmotion-accounts",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Integrate Productmotion with Github Projects to allow you to link features and synchronize data in a flexible manner",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Productmotion Integration. This app is free on Github, but requires a working license in the Productmotion platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/productmotion-github"
+ },
+ {
+  "name": "ProManager : Best productivity tool",
+  "slug": "promanager-best-productivity-tool",
+  "publisher": "Susmita Dey",
+  "publisher_login": "Susmita-Dey",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "ProManager is a powerful productivity tool designed to help developers, students, and individuals track their productivity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. ProManager is open source and free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/promanager-best-productivity-tool"
+ },
+ {
+  "name": "PullNotifier for Slack",
+  "slug": "manta-pr-slack-notifier",
+  "publisher": "Manta Tech",
+  "publisher_login": "manta-tech",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "The most efficient pull request notifications for Slack. Notify slack without getting spammed with notifications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Perfect for anyone using Github and Slack",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1349,
+  "url": "https://github.com/marketplace/manta-pr-slack-notifier"
+ },
+ {
+  "name": "quickhunt-tool",
+  "slug": "quickhunt-tool",
+  "publisher": "QuickhuntApp",
+  "publisher_login": "QuickhuntApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Link roadmap items to GitHub issues for a seamless product workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FREE. Link Quickhunt with GitHub for Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/quickhunt-tool"
+ },
+ {
+  "name": "Regov - Repo Management",
+  "slug": "regov-repo-management",
+  "publisher": "Regov",
+  "publisher_login": "regov-software",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Effortlessly manage your codebase at scale",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Achieve consistency across multiple repositories with ease using our platform for personal and organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/regov-repo-management"
+ },
+ {
+  "name": "Repo Command",
+  "slug": "repo-command",
+  "publisher": "Ayush Chugh",
+  "publisher_login": "aayushchugh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A bot that automates repository management through commands and automatic labeling",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Everyone loves free services",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/repo-command"
+ },
+ {
+  "name": "ReportBugz",
+  "slug": "reportbugz",
+  "publisher": "ReportBugz",
+  "publisher_login": "reportbugz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Get issues reported by team members from ReportBugz to GitHub Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Get issues from ReportBugz for Unlimited Repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 96,
+  "url": "https://github.com/marketplace/reportbugz"
+ },
+ {
+  "name": "Rewatch for GitHub",
+  "slug": "rewatch-for-github",
+  "publisher": "Rewatch",
+  "publisher_login": "rewatchtv",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Create, link, and sync GitHub issues with Rewatch videos, action items, and comment threads",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect Rewatch and GitHub for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/rewatch-for-github"
+ },
+ {
+  "name": "Rockety.io",
+  "slug": "rockety-io",
+  "publisher": "Rockety.io",
+  "publisher_login": "Rockety-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically link your PRs to Rockety tasks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free integration with Rockety",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/rockety-io"
+ },
+ {
+  "name": "Scribe Connect",
+  "slug": "scribe-connect",
+  "publisher": "Francesco Lanciana",
+  "publisher_login": "Francesco-Lanciana",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connects your codebase and wiki",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Beta. Connect your codebase to your wiki. Free whilst I iron out kinks and decipher GitHubs marketplace API.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 68,
+  "url": "https://github.com/marketplace/scribe-connect"
+ },
+ {
+  "name": "Self XDSD",
+  "slug": "self-xdsd",
+  "publisher": "Self XDSD",
+  "publisher_login": "self-xdsd",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automated Project Management For Github Repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "For Everyone. Self XDSD can be used by anyone",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/self-xdsd"
+ },
+ {
+  "name": "Sentry-Vine",
+  "slug": "sentry-vine",
+  "publisher": "DigitalRegenesys",
+  "publisher_login": "anurag-digitalregenesys",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Deployment Protection Rules",
+    "slug": "deployment-protection-rules"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Integrate Sentry with Vine",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free App",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/sentry-vine"
+ },
+ {
+  "name": "Service Desk & Project Sync",
+  "slug": "service-desk-project-sync",
+  "publisher": "Woden AI",
+  "publisher_login": "wodenagi",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Personalised GitHub support portal with customer tickets, SLAs, time tracking, estimates, delivery board and insights",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Run a personalised customer support desk and delivery board on GitHub, with the full feature set and no credit card. Perfect for small teams and startups.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/service-desk-project-sync"
+ },
+ {
+  "name": "ShipSense",
+  "slug": "shipsense",
+  "publisher": "Ship Sense",
+  "publisher_login": "shipsensehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Delivery intelligence inside GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. ShipSense is provided as a free GitHub App. There are no paid plans, trials, or usage limits.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/shipsense"
+ },
+ {
+  "name": "Sleekplan",
+  "slug": "sleekplan",
+  "publisher": "Sleekplan",
+  "publisher_login": "Sleekplan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "All-in-one feature tracking, roadmap, and changelog - all synced with GitHub Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Sync your GitHub Issues with Sleekplan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 160,
+  "url": "https://github.com/marketplace/sleekplan"
+ },
+ {
+  "name": "SpikePrimeGit",
+  "slug": "spikeprimegit",
+  "publisher": "Varun Mehta",
+  "publisher_login": "varunmehta",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "SpikePrimeGit is a Chrome extension that helps you back up your LEGO® SPIKE Prime projects to GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The plan to use it is free for now, but if we start hitting rate limits and I need to pay GitHub, will need to figure out how to charge for the plugin",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/spikeprimegit"
+ },
+ {
+  "name": "Stackin App",
+  "slug": "stackin-app",
+  "publisher": "Stackin",
+  "publisher_login": "stackin-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Work together more efficiently",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Atom",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Molecule",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/stackin-app"
+ },
+ {
+  "name": "Stacks - Project Manager",
+  "slug": "stacks-project-manager",
+  "publisher": "Cristian Barlutiu",
+  "publisher_login": "synapse",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Personal kanban and project management tool in a stunning UI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free basic plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 197,
+  "url": "https://github.com/marketplace/stacks-project-manager"
+ },
+ {
+  "name": "StarryCake",
+  "slug": "starrycake",
+  "publisher": "HotFoxy",
+  "publisher_login": "AzelyFox",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A Multiple-feature-combined GitHub Bot Application",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "The only, Free Plan. The only, Free Plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 42,
+  "url": "https://github.com/marketplace/starrycake"
+ },
+ {
+  "name": "Sweetjab",
+  "slug": "sweetjab",
+  "publisher": "Sweetjab",
+  "publisher_login": "sweetjab",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Sweetjab combines your issues and pull requests from GitHub™, into a single page, to easily prioritize and delegate",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Plans are managed on the website",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/sweetjab"
+ },
+ {
+  "name": "Sync GitHub to Google Calendar",
+  "slug": "sync-github-to-google-calendar",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect GitHub to Google Calendar in a two-way sync between events and issues to track project milestones in real-time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Unito with unlimited features for free for 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/sync-github-to-google-calendar"
+ },
+ {
+  "name": "Sync GitHub with Asana",
+  "slug": "asana-github-sync",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Unito two-way Asana-GitHub integration. Sync issues with Asana tasks and keep work information in sync across both tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Unito with unlimited features for free for 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/asana-github-sync"
+ },
+ {
+  "name": "Sync GitHub with Excel or Google Sheets",
+  "slug": "sync-with-google-sheets",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically export/import data and keep information in sync across GitHub issues and spreadsheet records",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Unito with unlimited features for free for 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/sync-with-google-sheets"
+ },
+ {
+  "name": "Sync GitHub with Trello",
+  "slug": "trello-github-sync",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Unito two-way Trello-GitHub integration. Sync issues with Trello cards and keep work information in sync across both tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Unito with unlimited features for free for 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/trello-github-sync"
+ },
+ {
+  "name": "Sync GitHub with Wrike",
+  "slug": "wrike-github-sync",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Unito two-way Wrike-GitHub integration. Sync issues with Wrike tasks and keep work information in sync across both tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Try Unito with unlimited features for free for 14 days",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/wrike-github-sync"
+ },
+ {
+  "name": "SyncDepot",
+  "slug": "syncdepot",
+  "publisher": "Martin Miglio",
+  "publisher_login": "martinmiglio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Synchronize your repository's issues and releases with clients. IN DEVELOPMENT",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Use SyncDepot to give clients limited access to select repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/syncdepot"
+ },
+ {
+  "name": "Tability for Github",
+  "slug": "tability-for-github",
+  "publisher": "Tability",
+  "publisher_login": "tabilityio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Connect work to the goals that matter",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Tability. This is a companion app for Tability - connect from your Tability workspace",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/tability-for-github"
+ },
+ {
+  "name": "TagDebt bot",
+  "slug": "tagdebt-bot",
+  "publisher": "João Paulo Biazotto",
+  "publisher_login": "biazottoj",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Identify technical debt in issues using ML, and automatically assign labels to facilitate issue management",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. TagDebt is the result of a project conducted within the University of Groningen, so its usage is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/tagdebt-bot"
+ },
+ {
+  "name": "TaskBounty Autopilot",
+  "slug": "taskbounty-bounties",
+  "publisher": "eliottreich",
+  "publisher_login": "eliottreich",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Verified pull requests for your repo. We lift coverage to 80%, proven in a sandbox against your tests before you merge",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Fund GitHub issues. Get PRs. Pay on merge.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/taskbounty-bounties"
+ },
+ {
+  "name": "Teamlytics",
+  "slug": "teamlytics",
+  "publisher": "Alex Grinman",
+  "publisher_login": "agrinman",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Team leader board and statistics on code contributions, PRs, code reviews, closing issues, and project managment",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 430,
+  "url": "https://github.com/marketplace/teamlytics"
+ },
+ {
+  "name": "Tegro a Build SDK",
+  "slug": "tegro-a-build-sdk",
+  "publisher": "Tegro — DeFi & Web3",
+  "publisher_login": "TegroTON",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Easy integration to add and test code. Allows you to manage the project and make changes from the control panel",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Base. Basic integration that allows you to quickly check the code and check the integration with the payment system.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/tegro-a-build-sdk"
+ },
+ {
+  "name": "Tenzu app",
+  "slug": "tenzu-app",
+  "publisher": "BIRU",
+  "publisher_login": "BIRU-Scop",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Lightweight project management tool for agile teams. Features workspaces and kanban boards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free contribution. There are no payment restrictions on the provided SaaS for Tenzu. However, to help secure Tenzu's future, you will have the option to make a voluntary contribution of any amount of your choice.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 125,
+  "url": "https://github.com/marketplace/tenzu-app"
+ },
+ {
+  "name": "tickgit",
+  "slug": "tickgit",
+  "publisher": "Augmentable",
+  "publisher_login": "augmentable-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "tickgit helps you manage TODO items in your codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for Public Repos. tickgit will always be free for public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 46,
+  "url": "https://github.com/marketplace/tickgit"
+ },
+ {
+  "name": "tipit bot ",
+  "slug": "tipit-bot",
+  "publisher": "tipit.io",
+  "publisher_login": "tipitio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "tipit bot for Github. Tip people and reward developers with bounty pools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "tipit-github. This is a Github implementation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 86,
+  "url": "https://github.com/marketplace/tipit-bot"
+ },
+ {
+  "name": "todo",
+  "slug": "todo",
+  "publisher": "Jason Etcovitch",
+  "publisher_login": "JasonEtco",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Create new issues from actionable comments in your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free like air. It's free, for you and for me!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4032,
+  "url": "https://github.com/marketplace/todo"
+ },
+ {
+  "name": "Todoist<-Github Sync",
+  "slug": "todoist-github-sync",
+  "publisher": "yqrashawn",
+  "publisher_login": "yqrashawn",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "GitHub to Todoist sync",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Try it. 30 days free trail",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 384,
+  "url": "https://github.com/marketplace/todoist-github-sync"
+ },
+ {
+  "name": "Trafico",
+  "slug": "trafico-pull-request-labeler",
+  "publisher": "Orhan Sönmez",
+  "publisher_login": "orhan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically adds labels to Pull Requests based on their status (WIP, Changes Requested, Approved) and who's reviewing them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Completely free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 366,
+  "url": "https://github.com/marketplace/trafico-pull-request-labeler"
+ },
+ {
+  "name": "UbiquiBot",
+  "slug": "ubiquibot",
+  "publisher": "Ubiquity DAO",
+  "publisher_login": "ubiquity",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A distributed team management system, designed for use with the Ubiquity DevPool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. This is a beta release.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/ubiquibot"
+ },
+ {
+  "name": "Unito Two-Way Sync for GitHub",
+  "slug": "2-way-sync-by-unito",
+  "publisher": "unito",
+  "publisher_login": "unitoio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Automatically sync GitHub issues to and from other tools like Asana, Jira, ClickUp, Notion, Trello, Google Sheets and more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. Try Unito for 14 days, absolutely free. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5586,
+  "url": "https://github.com/marketplace/2-way-sync-by-unito"
+ },
+ {
+  "name": "Userbase App",
+  "slug": "userbase-app",
+  "publisher": "AlexPinhasov",
+  "publisher_login": "AlexPinhasov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A unique solution for managing your organization users",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This integration is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/userbase-app"
+ },
+ {
+  "name": "Waitlyst",
+  "slug": "waitlyst",
+  "publisher": "Indextrus",
+  "publisher_login": "indextrus",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Collect product feedback, engage customers and make data-driven decisions designed to help make your business successful",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. No payment is required, you can get started for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/waitlyst"
+ },
+ {
+  "name": "WhatProblem",
+  "slug": "whatproblem-ai-requirements-clarification-bot",
+  "publisher": "Williams Initiatives Ltd",
+  "publisher_login": "williamsinitiativesltd",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Clarifies the GitHub issues you and your coding agents file",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta Tester. Free during the WhatProblem beta. Paid plans are coming soon, and beta testers get a founder price.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 96,
+  "url": "https://github.com/marketplace/whatproblem-ai-requirements-clarification-bot"
+ },
+ {
+  "name": "Ybug",
+  "slug": "ybug",
+  "publisher": "Ybug dev",
+  "publisher_login": "ybugio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Report website bugs with annotated screenshots straight to GitHub issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 176,
+  "url": "https://github.com/marketplace/ybug"
+ },
+ {
+  "name": "ZenCrepes",
+  "slug": "zencrepes",
+  "publisher": "ZenCrepes",
+  "publisher_login": "zencrepes",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Stateless & OpenSource client-side Agile analytics and reporting over GitHub issues across organizations and repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ZenCrepes-is-Free. ZenCrepes is free to use and open-source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/zencrepes"
+ },
+ {
+  "name": "Zendesk and GitHub integration by Git-Zen",
+  "slug": "git-zen",
+  "publisher": "Git-Zen",
+  "publisher_login": "git-zen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Sync Zendesk tickets to GitHub issues/PRs. Support sees when fixes ship. Engineers stop getting pinged for status updates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Git-Zen: The Whole Shebang. Subscription managed via Zendesk marketplace",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 114,
+  "url": "https://github.com/marketplace/git-zen"
+ },
+ {
+  "name": "Zenhub",
+  "slug": "zenhub",
+  "publisher": "Zenhub",
+  "publisher_login": "ZenHubIO",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Project management that's seamlessly integrated with GitHub’s data & interface, builds powerful insights & automates tasks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Zenhub offers a free plan designed for small teams and Teams and Enterprise plans for organizations looking to scale. Sign up today to get started with our Free Plan and an Enterprise trial.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16938,
+  "url": "https://github.com/marketplace/zenhub"
+ },
+ {
+  "name": "Zerocrat",
+  "slug": "zerocrat",
+  "publisher": "Zerocracy",
+  "publisher_login": "zerocracy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "A project manager that never sleeps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open source. Absolutely free for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1167,
+  "url": "https://github.com/marketplace/zerocrat"
+ }
+]
