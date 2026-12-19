@@ -1,0 +1,97 @@
+[
+ {
+  "name": "LaunchDarkly agent",
+  "slug": "launchdarkly-agent",
+  "publisher": "LaunchDarkly",
+  "publisher_login": "launchdarkly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Agent apps",
+   "slug": "agent-apps"
+  },
+  "description": "GitHub Agent HQ & Copilot CLI plugin to create/manage LaunchDarkly feature flags and AI Configs from PRs, issues, discussions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. A free GitHub Agent plugin that creates and manages LaunchDarkly feature flags and AI Configs directly from pull requests, issues, and discussions.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 84,
+  "url": "https://github.com/marketplace/launchdarkly-agent"
+ },
+ {
+  "name": "Pointwise Estimation",
+  "slug": "pointwise-estimation",
+  "publisher": "Ark&Whale",
+  "publisher_login": "ark-whale-applications",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Agent apps",
+   "slug": "agent-apps"
+  },
+  "description": "Estimate GitHub issues as a team, then compare results with a clear, advisory review from GitHub Copilot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Free Tier - One Repository, Infinite collaborators",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/pointwise-estimation"
+ },
+ {
+  "name": "ShipWright Agent",
+  "slug": "shipwright-agent",
+  "publisher": "anurag singh",
+  "publisher_login": "anurag6569201",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Agent apps",
+   "slug": "agent-apps"
+  },
+  "description": "Auditable release recommendations for pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free pull request release reviews with evidence-backed merge recommendations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/shipwright-agent"
+ }
+]
