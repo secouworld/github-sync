@@ -1,0 +1,1882 @@
+[
+ {
+  "name": "alpha-team-hng-bot",
+  "slug": "alpha-team-hng-bot",
+  "publisher": "Adesoji Awobajo",
+  "publisher_login": "sodiadrhain",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Bot app listens for specific GitHub events, verifies their authenticity, and triggers Docker-based deployments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/alpha-team-hng-bot"
+ },
+ {
+  "name": "Altostra",
+  "slug": "altostra",
+  "publisher": "Altostra, Inc",
+  "publisher_login": "altostra",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "No-code infrastructure platform for developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited projects, environments and deployments",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 615,
+  "url": "https://github.com/marketplace/altostra"
+ },
+ {
+  "name": "Brainboard",
+  "slug": "brainboard",
+  "publisher": "Brainboard",
+  "publisher_login": "brainboard",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Brainboard is a tool that allows you to visually design, deploy and manage infrastructures on any cloud, collaboratively",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 0$",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1737,
+  "url": "https://github.com/marketplace/brainboard"
+ },
+ {
+  "name": "Cloud 66 Deployments",
+  "slug": "cloud-66-deployments",
+  "publisher": "Cloud 66",
+  "publisher_login": "cloud66",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy your code to your own servers on any cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pay as you go. Pay as you go",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7784,
+  "url": "https://github.com/marketplace/cloud-66-deployments"
+ },
+ {
+  "name": "Cloud 66 for Rails ",
+  "slug": "cloud-66-for-rails",
+  "publisher": "Cloud 66",
+  "publisher_login": "cloud66",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Build, deploy, and maintain your Rails apps on any cloud or server",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Rails Pricing. Pay-as-you-go",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cloud-66-for-rails"
+ },
+ {
+  "name": "Cloudzilla Launcher",
+  "slug": "cloudzilla-launcher",
+  "publisher": "Cloudzilla",
+  "publisher_login": "CloudzillaBot",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Fast track your applications to the Internet",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all Cloudzilla users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1096,
+  "url": "https://github.com/marketplace/cloudzilla-launcher"
+ },
+ {
+  "name": "Codefresh",
+  "slug": "codefresh",
+  "publisher": "Codefresh",
+  "publisher_login": "codefresh-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "A modern container-based CI/CD platform, easily assemble and run pipelines with high performance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Currently in maintenance. For free signup please visit codefresh.io. Will be back soon",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3117,
+  "url": "https://github.com/marketplace/codefresh"
+ },
+ {
+  "name": "CPods - SaaS Solution Delivery Environment For Incubation",
+  "slug": "cpods-saas-solution-delivery-environment-for-incubation",
+  "publisher": "KiranGudipati",
+  "publisher_login": "KiranGudipati",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "SaaS Solution Delivery Environment For Incubation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan - CPods. Free Plan for deployment Services",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cpods-saas-solution-delivery-environment-for-incubation"
+ },
+ {
+  "name": "Cube Cloud Integration",
+  "slug": "cube-cloud-integration",
+  "publisher": "Cube Dev, Inc.",
+  "publisher_login": "cubedevinc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Managed Cloud for Cube applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Start for free. Great for exploring Cube and working on personal projects. You can upgrade to Starter or Premium plans later, as your needs grow",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cube-cloud-integration"
+ },
+ {
+  "name": "Custom Notebook Image Build Bot",
+  "slug": "custom-notebook-image-build-bot",
+  "publisher": "Thoth Station",
+  "publisher_login": "thoth-station",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "This bot helps you to create container images for you Jupyter Notebooks on Open Data Hub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free for Open Source. This plan provides our bot's service for free for any Open Source project",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/custom-notebook-image-build-bot"
+ },
+ {
+  "name": "D2X Launchpad",
+  "slug": "d2x-launchpad",
+  "publisher": "MuseLab D2X",
+  "publisher_login": "muselab-d2x",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Create repositories fully configured for Well-Architected Salesforce development preconfigured for Actions and Codespaces",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. MuseLab is proud to provide D2X Launchpad free of charge to the Salesforce community",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/d2x-launchpad"
+ },
+ {
+  "name": "Dash by Resizes",
+  "slug": "dash-by-resizes",
+  "publisher": "resizes",
+  "publisher_login": "resizes",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "A self-service platform for software development teams that accelerates deployment by simplifying cloud infrastructure",
+  "pricing": "Gratuit + payant (dès 18 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$18",
+    "monthlyPriceInCents": 1800,
+    "isPaid": true
+   }
+  ],
+  "installations": 125,
+  "url": "https://github.com/marketplace/dash-by-resizes"
+ },
+ {
+  "name": "Deliverybot",
+  "slug": "deliverybot",
+  "publisher": "Deliverybot",
+  "publisher_login": "deliverybot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy your code using GitHub API's. Automatic deployments, PR deployments and integrations for any service",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Everything Deliverybot does, for public and private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1012,
+  "url": "https://github.com/marketplace/deliverybot"
+ },
+ {
+  "name": "Deployment.io",
+  "slug": "deployment-io",
+  "publisher": "Deployment.io",
+  "publisher_login": "deployment-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Simple and powerful AI-powered DevOps & SRE assistant that saves time and enhances developer experience",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Easily start deploying apps to your cloud account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 379,
+  "url": "https://github.com/marketplace/deployment-io"
+ },
+ {
+  "name": "DeployWizard",
+  "slug": "deploywizard",
+  "publisher": "Digital Subversion",
+  "publisher_login": "DigitalSVN",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Create preview URLs for your Pull Requests with DeployWizard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "BETA test. Help us test DeployWizard with our free BETA plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 92,
+  "url": "https://github.com/marketplace/deploywizard"
+ },
+ {
+  "name": "Devopness",
+  "slug": "devopness",
+  "publisher": "Devopness",
+  "publisher_login": "devopness",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy your apps and open-source repos to any cloud (AWS, Azure, GCP, DigitalOcean, Hetzner, and more)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Sign up and deploy apps to any cloud",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/devopness"
+ },
+ {
+  "name": "Doppler",
+  "slug": "doppler-secrets-manager",
+  "publisher": "Doppler",
+  "publisher_login": "DopplerHQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Universal Secrets Manager that is the central source of truth for secrets across development, GitHub actions, & production",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8950,
+  "url": "https://github.com/marketplace/doppler-secrets-manager"
+ },
+ {
+  "name": "DPLYR.dev",
+  "slug": "dplyr-dev",
+  "publisher": "DPLYR",
+  "publisher_login": "DPLYR-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "DPLYR is a tool that will help you deploy web apps on cloud servers quickly and efficiently",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. The free plan for developers just starting to try DPLYR",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/dplyr-dev"
+ },
+ {
+  "name": "EnvGrid",
+  "slug": "envgrid",
+  "publisher": "Digital Subversion",
+  "publisher_login": "DigitalSVN",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Automatic preview environments for Laravel",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. Use EnvGrid during our beta for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/envgrid"
+ },
+ {
+  "name": "Faable Deploy",
+  "slug": "faable-cloud",
+  "publisher": "Faable",
+  "publisher_login": "faablecloud",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Push to main, get a live URL. Deploy your apps & APIs in seconds — no config, no DevOps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Deploy your apps & APIs to the cloud in seconds",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 709,
+  "url": "https://github.com/marketplace/faable-cloud"
+ },
+ {
+  "name": "Flagsmith Integration",
+  "slug": "flagsmith-integration",
+  "publisher": "Flagsmith",
+  "publisher_login": "Flagsmith",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "View your Flagsmith Flags inside your GitHub Issues and Pull Request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Flagsmith Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 160,
+  "url": "https://github.com/marketplace/flagsmith-integration"
+ },
+ {
+  "name": "FlexStack",
+  "slug": "flexstack",
+  "publisher": "FlexStack",
+  "publisher_login": "flexstack",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Build, deploy, and iterate on AWS 10x faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Add GitOps to AWS for free with FlexStack",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 152,
+  "url": "https://github.com/marketplace/flexstack"
+ },
+ {
+  "name": "Flightcontrol Platform",
+  "slug": "flightcontrol-platform",
+  "publisher": "Ravion",
+  "publisher_login": "ravionhq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Developer-first AWS infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Deploy your app to your AWS",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3042,
+  "url": "https://github.com/marketplace/flightcontrol-platform"
+ },
+ {
+  "name": "Griptape Cloud",
+  "slug": "griptape-cloud",
+  "publisher": "Griptape",
+  "publisher_login": "griptape-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy your AI python code with Griptape Cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 82,
+  "url": "https://github.com/marketplace/griptape-cloud"
+ },
+ {
+  "name": "Gtiploy",
+  "slug": "gtiploy",
+  "publisher": "gitploy.io",
+  "publisher_login": "gitploy-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Build the deployment system around GitHub in minutes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Cloud Offering. Gtiploy official cloud server",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/gtiploy"
+ },
+ {
+  "name": "harpoon.io",
+  "slug": "harpoon-io",
+  "publisher": "harpoon Corp",
+  "publisher_login": "harpooncorp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "No/Low Code Kubernetes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Provision a Kubernetes cluster and dynamically deploy any software with drag and drop",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 56,
+  "url": "https://github.com/marketplace/harpoon-io"
+ },
+ {
+  "name": "Helipod.app",
+  "slug": "helipod-app",
+  "publisher": "Helipod",
+  "publisher_login": "helipodapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Cloud platform that connects to your GitHub repositories with push-to-deploy, automatic SSL, and custom domains",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pay-as-you-go. Start deploying for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 382,
+  "url": "https://github.com/marketplace/helipod-app"
+ },
+ {
+  "name": "IONOS Deploy Now",
+  "slug": "ionos-deploy-now",
+  "publisher": "IONOS | Deploy Now",
+  "publisher_login": "ionos-deploy-now",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy sites and apps instantly via GitHub Actions to IONOS infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Connect to IONOS Deploy Now. This App will inject GitHub Actions workflows into connected repositories that deploy to IONOS Deploy Now",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10810,
+  "url": "https://github.com/marketplace/ionos-deploy-now"
+ },
+ {
+  "name": "Lang CI [alpha, seeking feedback]",
+  "slug": "treebeard-build",
+  "publisher": "treebeardtech",
+  "publisher_login": "treebeardtech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "AI agent to help you fix GitHub Actions workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Default plan. Free to integrate with Github",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 86,
+  "url": "https://github.com/marketplace/treebeard-build"
+ },
+ {
+  "name": "Matatika Workspaces",
+  "slug": "matatika-workspaces",
+  "publisher": "Matatika",
+  "publisher_login": "Matatika",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Extract data from 500 sources in a modern data project",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/matatika-workspaces"
+ },
+ {
+  "name": "Merge Freeze",
+  "slug": "merge-freeze",
+  "publisher": "Merge Freeze",
+  "publisher_login": "Merge-Freeze",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Better control over pull request merges and deploys",
+  "pricing": "Gratuit + payant (dès 25 $/mois)",
+  "plans": [
+   {
+    "name": "Open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Reactive",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   },
+   {
+    "name": "Proactive",
+    "price": "$40",
+    "monthlyPriceInCents": 4000,
+    "isPaid": true
+   }
+  ],
+  "installations": 1534,
+  "url": "https://github.com/marketplace/merge-freeze"
+ },
+ {
+  "name": "Model Zoo",
+  "slug": "model-zoo",
+  "publisher": "Model Zoo",
+  "publisher_login": "model-zoo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Low code machine learning deployment: deploy your model to an HTTP endpoint with a single line of code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Great for quickly testing out the product.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/model-zoo"
+ },
+ {
+  "name": "noship-app",
+  "slug": "noship-app",
+  "publisher": "NoShipHQ",
+  "publisher_login": "NoShipHQ",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Org-wide code freeze management for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For small teams getting started",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/noship-app"
+ },
+ {
+  "name": "Octopus Deploy",
+  "slug": "octopus-deploy",
+  "publisher": "Octopus Deploy",
+  "publisher_login": "OctopusDeploy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy your software to multi-cloud, hybrid, and on-premises environments with ease",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Cloud. Pricing plans are available for teams at any scale.  Our plans cover enterprise, small teams, personal projects, and everything in between.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1420,
+  "url": "https://github.com/marketplace/octopus-deploy"
+ },
+ {
+  "name": "Octopus Deploy Intelligence Agent",
+  "slug": "octopus-deploy-intelligence-agent",
+  "publisher": "Octopus Deploy",
+  "publisher_login": "OctopusDeploy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Talk to your Octopus instance from GitHub, without switching tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 135,
+  "url": "https://github.com/marketplace/octopus-deploy-intelligence-agent"
+ },
+ {
+  "name": "OpenMods.net App",
+  "slug": "openmods-net-app",
+  "publisher": "AndreaDev3D",
+  "publisher_login": "AndreaDev3D",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "The bridge between your mod's GitHub repo and openmods.net",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "OpenMods.net App. GitHub native mod publishing. Connect your repo, push your code, and OpenMods syncs your releases, metadata, and user can enjoy faster your content.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/openmods-net-app"
+ },
+ {
+  "name": "Opsly",
+  "slug": "opsly",
+  "publisher": "Opsly",
+  "publisher_login": "Opsly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Opsly is a self-service DevOps platform enabling devs without DevOps knowledge to build and deploy apps using DevOps code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Opsly . To use this app, please create an account from our website",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/opsly"
+ },
+ {
+  "name": "OpsMaru",
+  "slug": "upmaru-instellar",
+  "publisher": "Upmaru",
+  "publisher_login": "upmaru",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "GitHub integration for opsmaru.com",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This github app enables easy integration with instellar.app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 88,
+  "url": "https://github.com/marketplace/upmaru-instellar"
+ },
+ {
+  "name": "Overmind Github App",
+  "slug": "overmind-github-app",
+  "publisher": "Overmind",
+  "publisher_login": "overmindtech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Analyzes your organization's deployment behavior to help teams make informed infrastructure change decisions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/overmind-github-app"
+ },
+ {
+  "name": "Pandium",
+  "slug": "pandium",
+  "publisher": "Pandium",
+  "publisher_login": "pandium",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Release and manage your app’s integrations on Pandium",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Standard",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/pandium"
+ },
+ {
+  "name": "pippy app",
+  "slug": "pippy-app",
+  "publisher": "nixmade",
+  "publisher_login": "nixmade",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "create configurable pipelines using github action workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/pippy-app"
+ },
+ {
+  "name": "Progress Logger",
+  "slug": "progress-logger",
+  "publisher": "Koichi Ishida",
+  "publisher_login": "wapa5pow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "List merged pull requests on Slack every morning",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Starter plan for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/progress-logger"
+ },
+ {
+  "name": "PromptShip.dev",
+  "slug": "promptship-dev",
+  "publisher": "Pyde Technologies",
+  "publisher_login": "pydetech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy to production from Claude Code, Cursor, and Codex",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to install. Connect your GitHub repos to PromptShip. Usage is billed separately at promptship.dev.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/promptship-dev"
+ },
+ {
+  "name": "Qovery",
+  "slug": "qovery",
+  "publisher": "Qovery",
+  "publisher_login": "Qovery",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Test and Release Features 4x Faster with On-demand Environments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Start to deploy your apps on your Cloud account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1991,
+  "url": "https://github.com/marketplace/qovery"
+ },
+ {
+  "name": "Render",
+  "slug": "render",
+  "publisher": "Render",
+  "publisher_login": "renderinc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Continuous integration and deploys with Render, the modern cloud for ambitious developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Sign up to auto-deploy web apps for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5642442,
+  "url": "https://github.com/marketplace/render"
+ },
+ {
+  "name": "Repl.deploy",
+  "slug": "repl-deploy",
+  "publisher": "Khushraj Rathod",
+  "publisher_login": "khrj",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Automatically deploy from GitHub to Replit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free :). Repl.deploy is free to use. Have fun :D",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 915,
+  "url": "https://github.com/marketplace/repl-deploy"
+ },
+ {
+  "name": "Runnex.dev",
+  "slug": "runnex-dev",
+  "publisher": "Runnex",
+  "publisher_login": "runnexdev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Managed high-performance runners for Github Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Access to Github Runners that are 2x Faster & 2x Cheaper",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/runnex-dev"
+ },
+ {
+  "name": "Secure Guard",
+  "slug": "oortfy",
+  "publisher": "OORTFY - Leading Edge ",
+  "publisher_login": "oortfy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Enterprise-Grade Container Security Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Oortfy Free. SecureGuard delivers continuous vulnerability scanning, intelligent CVE analysis, and automated fixes with pull requests to your desired branch. Protect your containerized applications with enterprise-level security.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/oortfy"
+ },
+ {
+  "name": "Shopify",
+  "slug": "shopify-online-store",
+  "publisher": "Shopify",
+  "publisher_login": "Shopify",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Build themes and headless faster with Shopify for GitHub. Connect any repository, then push to deploy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 235011,
+  "url": "https://github.com/marketplace/shopify-online-store"
+ },
+ {
+  "name": "skywre",
+  "slug": "skywre",
+  "publisher": "Skyware",
+  "publisher_login": "skywre",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Connect and deploy to the cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All actions included.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/skywre"
+ },
+ {
+  "name": "Sleuth",
+  "slug": "sleuth-deployment-tracking",
+  "publisher": "Sleuth",
+  "publisher_login": "sleuth-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Track and improve engineering efficiency",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 587,
+  "url": "https://github.com/marketplace/sleuth-deployment-tracking"
+ },
+ {
+  "name": "Snapdeploy-app",
+  "slug": "snapdeploy-app",
+  "publisher": "SnapDeploy",
+  "publisher_login": "AAR-Labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Deploy GitHub repos as containers instantly. Zero config, auto-deploy on push",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install SnapDeploy to enable automatic container deployments from your GitHub repositories. Pricing and billing are handled on snapdeploy.dev.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 35,
+  "url": "https://github.com/marketplace/snapdeploy-app"
+ },
+ {
+  "name": "Sparklehub Appcast",
+  "slug": "sparklehub-appcast",
+  "publisher": "Alexander Shishenko",
+  "publisher_login": "GamePad64",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Generate your Sparkle appcasts with GitHub Releases",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for all open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 68,
+  "url": "https://github.com/marketplace/sparklehub-appcast"
+ },
+ {
+  "name": "Stackblaze Deploy",
+  "slug": "stackblaze-deploy",
+  "publisher": "Dean Kamali",
+  "publisher_login": "DeanKamali",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Stackblaze is your blazingly fast path to production",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Get Started with Stackblaze",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/stackblaze-deploy"
+ },
+ {
+  "name": "Stacktape AWS deployments",
+  "slug": "stacktape-aws-deployments",
+  "publisher": "Stacktape",
+  "publisher_login": "stacktape",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "97 % of AWS capabilities, 3% complexity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Production-ready AWS infrastructure in minutes",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 226,
+  "url": "https://github.com/marketplace/stacktape-aws-deployments"
+ },
+ {
+  "name": "Strap",
+  "slug": "strap",
+  "publisher": "Mike McQuaid",
+  "publisher_login": "MikeMcQuaid",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Strap is a script to bootstrap a minimal macOS development system",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 80,
+  "url": "https://github.com/marketplace/strap"
+ },
+ {
+  "name": "TriggerMesh",
+  "slug": "triggermesh",
+  "publisher": "TriggerMesh",
+  "publisher_login": "triggermesh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Serverless Management Platform with Kubernetes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early Adopter Program. Free plan during the EAP phase",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/triggermesh"
+ },
+ {
+  "name": "Uffizzi Cloud",
+  "slug": "uffizzi-cloud",
+  "publisher": "Uffizzi",
+  "publisher_login": "UffizziCloud",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Make everyday a release day.  5x your release frequency with ephemeral preview environments for every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Best for small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2182,
+  "url": "https://github.com/marketplace/uffizzi-cloud"
+ }
+]
