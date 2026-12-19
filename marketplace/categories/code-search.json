@@ -1,0 +1,192 @@
+[
+ {
+  "name": "Code search by Quod AI",
+  "slug": "quod-ai-app",
+  "publisher": "Quod AI",
+  "publisher_login": "QuodAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "Find the code you need faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For single developers and trials",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 468,
+  "url": "https://github.com/marketplace/quod-ai-app"
+ },
+ {
+  "name": "CodeHub-Extension",
+  "slug": "codehub-extension",
+  "publisher": "Febin Bellamy",
+  "publisher_login": "febinbellamy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "CodeHub is an open-source browser extension that automatically pushes your Codewars submissions to GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This extension is free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 490,
+  "url": "https://github.com/marketplace/codehub-extension"
+ },
+ {
+  "name": "committrs.io",
+  "slug": "committrs-io",
+  "publisher": "soonoo",
+  "publisher_login": "soonoo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "committrs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan for open source contributors",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/committrs-io"
+ },
+ {
+  "name": "DevTodoS",
+  "slug": "devtodos",
+  "publisher": "Naveen ",
+  "publisher_login": "naveen8801",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "Never Miss a Todo Comment Again",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/devtodos"
+ },
+ {
+  "name": "Graphify Labs",
+  "slug": "graphify-labs",
+  "publisher": "Graphify Labs",
+  "publisher_login": "Graphify-Labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "Shared Context of Codebase for Agents and Developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Graphify’s free plan gives engineers and AI agents shared codebase context, dependency insights, and graph-aware pull request reviews with incident memory of SDLC.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 81091,
+  "url": "https://github.com/marketplace/graphify-labs"
+ },
+ {
+  "name": "Watermelon for VS Code",
+  "slug": "watermelon-for-vs-code",
+  "publisher": "Watermelon Tools",
+  "publisher_login": "watermelontools",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code search",
+   "slug": "code-search"
+  },
+  "description": "A code archeology toolbox on VS Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Integrate GitHub with VS Code to get the most relevant PR for a given block of code",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/watermelon-for-vs-code"
+ }
+]
