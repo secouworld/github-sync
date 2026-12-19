@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Dependency management
 
-17 applications dont Dependency management est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+18 applications dont Dependency management est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | DepsHub App | DepsHub | Update all your dependencies on autopilot | Gratuit | [Page officielle](https://github.com/marketplace/depshub-app) |
 | InfieldAI | InfieldAI | Data powered dependency upgrades | Gratuit | [Page officielle](https://github.com/marketplace/infieldai) |
 | Licensable | LQM Studio | Out-of-the-box open source licenses compliance reports | Gratuit | [Page officielle](https://github.com/marketplace/licensable) |
+| MyGet | MyGet | Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds | Payant (dès 15 $/mois) | [Page officielle](https://github.com/marketplace/myget) |
 | nemabot | Nema | Keep your engineering data up-to-date with your code | Gratuit | [Page officielle](https://github.com/marketplace/nemabot) |
 | Private Dependency Graph | conformal.link | Resolves dependencies/dependents in your GitHub organization | Gratuit | [Page officielle](https://github.com/marketplace/private-dependency-graph) |
 | QuietMerge | Quietmerge | Auto-merge the safe Terraform dependency PRs. Flag the ones that aren't | Gratuit | [Page officielle](https://github.com/marketplace/quietmerge) |

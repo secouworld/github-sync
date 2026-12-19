@@ -278,6 +278,41 @@
   "url": "https://github.com/marketplace/licensable"
  },
  {
+  "name": "MyGet",
+  "slug": "myget",
+  "publisher": "MyGet",
+  "publisher_login": "MyGet",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds",
+  "pricing": "Payant (dès 15 $/mois)",
+  "plans": [
+   {
+    "name": "Developer",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$40",
+    "monthlyPriceInCents": 4000,
+    "isPaid": true
+   }
+  ],
+  "installations": 384,
+  "url": "https://github.com/marketplace/myget"
+ },
+ {
   "name": "nemabot",
   "slug": "nemabot",
   "publisher": "Nema",
