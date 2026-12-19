@@ -1,0 +1,589 @@
+[
+ {
+  "name": "A Byte of Coding",
+  "slug": "a-byte-of-coding",
+  "publisher": "vonadz",
+  "publisher_login": "vonadz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "A Byte of Coding is a daily programming newsletter that is manually curated",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Subscribe. Subscribe to the newsletter for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 143,
+  "url": "https://github.com/marketplace/a-byte-of-coding"
+ },
+ {
+  "name": "abtcode.com",
+  "slug": "abtcode-com",
+  "publisher": "Spacy",
+  "publisher_login": "dosco",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Blog for Coders",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/abtcode-com"
+ },
+ {
+  "name": "Boot.dev",
+  "slug": "qvault",
+  "publisher": "Boot.dev",
+  "publisher_login": "bootdotdev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Learn to code in the browser",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Account. Signups and integrations are free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/qvault"
+ },
+ {
+  "name": "Chatasist",
+  "slug": "chatasist",
+  "publisher": "Samir Mammadhasanov",
+  "publisher_login": "samirmhsnv",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "AI support workspace that unifies web chat, WhatsApp, email & calls — one inbox, an agent that resolves, built-in CRM",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Included). Connect your GitHub repositories to Chatasist's AI support agent. Free to install — a Chatasist Growth plan or higher is required to activate, managed in your Chatasist account.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/chatasist"
+ },
+ {
+  "name": "Coding Rooms",
+  "slug": "coding-rooms",
+  "publisher": "Coding Rooms",
+  "publisher_login": "codingrooms",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "The first virtual classroom for teaching programming",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Free Tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 74,
+  "url": "https://github.com/marketplace/coding-rooms"
+ },
+ {
+  "name": "compada",
+  "slug": "compada",
+  "publisher": "Compada",
+  "publisher_login": "compada",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "At Compada, everyone is part of your company",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/compada"
+ },
+ {
+  "name": "Decentralized Internet",
+  "slug": "decentralized-internet",
+  "publisher": "Andrew Kamal",
+  "publisher_login": "Mentors4EDU",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "An NPM library of programs to create decentralized web and distributed computing projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer Plan. Get access to the library and all development features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 868,
+  "url": "https://github.com/marketplace/decentralized-internet"
+ },
+ {
+  "name": "GitNews.tech",
+  "slug": "gitnews-tech",
+  "publisher": "Nimit Aggarwal",
+  "publisher_login": "nimit95",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Social News website for developers and Github fans",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/gitnews-tech"
+ },
+ {
+  "name": "HighLoad.fun",
+  "slug": "highload-fun",
+  "publisher": "Highload.Fun",
+  "publisher_login": "Highload-fun",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "A platform for developers competitions in optimizations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. It's free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 842,
+  "url": "https://github.com/marketplace/highload-fun"
+ },
+ {
+  "name": "LeaveMeAloneApp",
+  "slug": "leavemealoneapp",
+  "publisher": "Johannes Schindelin",
+  "publisher_login": "dscho",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "A GitHub App that does not want to be installed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/leavemealoneapp"
+ },
+ {
+  "name": "Next Boilerplate",
+  "slug": "fullstack-next-templates",
+  "publisher": "vngne",
+  "publisher_login": "vngne",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Fullstack Next JS Templates for Joki",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "For personal accounts and organizations. For personal accounts and organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/fullstack-next-templates"
+ },
+ {
+  "name": "PeerGraph",
+  "slug": "peergraph",
+  "publisher": "PeerGraph HQ",
+  "publisher_login": "peer-graph-hq",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Simplest way to run peer feedback in your organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early adopter. This journey is just beginning and we still have lots of things to improve. Our first 25 customers will receive the product and support for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/peergraph"
+ },
+ {
+  "name": "Página de dívidas sobre tecnologia ",
+  "slug": "pagina-de-dividas-sobre-tecnologia",
+  "publisher": "Renan",
+  "publisher_login": "Renan30",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Página de tecnologia",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Plano free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/pagina-de-dividas-sobre-tecnologia"
+ },
+ {
+  "name": "Quotti",
+  "slug": "quotti",
+  "publisher": "Anton Cheng",
+  "publisher_login": "antoncoding",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Kepp yourself motivated for the next commit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer. Enjoy the great quotes!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 106,
+  "url": "https://github.com/marketplace/quotti"
+ },
+ {
+  "name": "ReflectionBot",
+  "slug": "reflectionbot",
+  "publisher": "Reflection-For-Prompts",
+  "publisher_login": "Reflection-For-Prompts",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Engage and advance students learning through prompts sent to them when they push",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 217,
+  "url": "https://github.com/marketplace/reflectionbot"
+ },
+ {
+  "name": "Simplab Integration",
+  "slug": "simplab-integration",
+  "publisher": "Simplab",
+  "publisher_login": "Simplab",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "GitHub App for integration with Simplab infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Common. Common plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/simplab-integration"
+ },
+ {
+  "name": "TIL: Today I Learned",
+  "slug": "til-today-i-learned",
+  "publisher": "Sanket Patel",
+  "publisher_login": "sanketplus",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Today I Learned helps you document things you learn everyday (requires browser extension)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. TIL's GitHub Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 522,
+  "url": "https://github.com/marketplace/til-today-i-learned"
+ },
+ {
+  "name": "Today I learned (TIL)",
+  "slug": "today-i-learned-til",
+  "publisher": "team til.xyz",
+  "publisher_login": "til-xyz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "Capture useful coding tricks from pull request views",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Capture useful coding tricks by mentioning #til in a pull request comment",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 57,
+  "url": "https://github.com/marketplace/today-i-learned-til"
+ },
+ {
+  "name": "Two Mike Apps",
+  "slug": "a-mike-app",
+  "publisher": "Mike Kavouras",
+  "publisher_login": "mikekavouras",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Learning",
+   "slug": "learning"
+  },
+  "description": "This description is so short",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freebie. This is free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/a-mike-app"
+ }
+]
