@@ -1,0 +1,525 @@
+[
+ {
+  "name": "Crowdin",
+  "slug": "crowdin",
+  "publisher": "Crowdin",
+  "publisher_login": "crowdin",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Agile localization for your projects",
+  "pricing": "Gratuit + payant (dès 150 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Bronze",
+    "price": "$150",
+    "monthlyPriceInCents": 15000,
+    "isPaid": true
+   },
+   {
+    "name": "Silver",
+    "price": "$300",
+    "monthlyPriceInCents": 30000,
+    "isPaid": true
+   },
+   {
+    "name": "Platinum",
+    "price": "$450",
+    "monthlyPriceInCents": 45000,
+    "isPaid": true
+   }
+  ],
+  "installations": 35691,
+  "url": "https://github.com/marketplace/crowdin"
+ },
+ {
+  "name": "GitLocalize App",
+  "slug": "gitlocalize-app",
+  "publisher": "GitLocalize",
+  "publisher_login": "gitlocalize",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Continuous Localization for GitHub projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individuals, teams, and communities",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2809,
+  "url": "https://github.com/marketplace/gitlocalize-app"
+ },
+ {
+  "name": "Globalyzer i18n Express",
+  "slug": "globalyzer-express",
+  "publisher": "i18nexpressLingoport",
+  "publisher_login": "i18nexpressLingoport",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Globalyzer is used by many global technology companies to find and fix i18n issues before localization and testing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FREE Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "FREE Organization",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 86,
+  "url": "https://github.com/marketplace/globalyzer-express"
+ },
+ {
+  "name": "lettranslateSync",
+  "slug": "lettranslatesync",
+  "publisher": "Milan Jaritz",
+  "publisher_login": "macmillen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Sync your translations to GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Beta. Sync translations to GitHub repos for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/lettranslatesync"
+ },
+ {
+  "name": "LILT <> GitHub Connector",
+  "slug": "lilt-github-app",
+  "publisher": "LILT",
+  "publisher_login": "lilt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Enterprise-grade translation with AI speed, in your repository",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Lilt Github App. Free integration to connect with LILT Platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/lilt-github-app"
+ },
+ {
+  "name": "Localazy",
+  "slug": "localazy",
+  "publisher": "Localazy",
+  "publisher_login": "localazy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Manage your i18n and localization needs from one place with Localazy ®",
+  "pricing": "Gratuit + payant (dès 39 $/mois)",
+  "plans": [
+   {
+    "name": "Free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Professional",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   }
+  ],
+  "installations": 2086,
+  "url": "https://github.com/marketplace/localazy"
+ },
+ {
+  "name": "LocaleBadger",
+  "slug": "localebadger",
+  "publisher": "Arsawatt",
+  "publisher_login": "arsawatt-software",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "LocaleBadger automates the internationalization (i18n) and localization (l10n) of software repositories: Rails, Gatsby, React",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early adopter. Experience all premium features at no cost. Join now!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/localebadger"
+ },
+ {
+  "name": "Localhero.ai",
+  "slug": "localhero-ai",
+  "publisher": "Localhero.ai",
+  "publisher_login": "localheroai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "On-brand AI translations for every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Add automated translations to one repo. Free to start, no card needed.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/localhero-ai"
+ },
+ {
+  "name": "Localyzer Express",
+  "slug": "localyzer-express",
+  "publisher": "i18nexpressLingoport",
+  "publisher_login": "i18nexpressLingoport",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "(Alpha Version) Lingoport continuous translation/localization for your application resource files (.properties, .resx ...)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. 4000 words per year",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 64,
+  "url": "https://github.com/marketplace/localyzer-express"
+ },
+ {
+  "name": "My Acclaro Translations",
+  "slug": "my-acclaro-translations",
+  "publisher": "Acclaro",
+  "publisher_login": "AcclaroInc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Submit source content for localization to Acclaro and receive translations in GitHub through commits and pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Complimentary. My Acclaro accounts with GitHub connectivity are complimentary for Acclaro clients",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/my-acclaro-translations"
+ },
+ {
+  "name": "POEditor",
+  "slug": "poeditor",
+  "publisher": "POEditor",
+  "publisher_login": "POEditor",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Manage your software localization collaboratively",
+  "pricing": "Gratuit + payant (dès 20 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Start",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   },
+   {
+    "name": "Plus",
+    "price": "$60",
+    "monthlyPriceInCents": 6000,
+    "isPaid": true
+   },
+   {
+    "name": "Premium",
+    "price": "$160",
+    "monthlyPriceInCents": 16000,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$260",
+    "monthlyPriceInCents": 26000,
+    "isPaid": true
+   }
+  ],
+  "installations": 3472,
+  "url": "https://github.com/marketplace/poeditor"
+ },
+ {
+  "name": "Prismy.io",
+  "slug": "prismy-io",
+  "publisher": "Prismy",
+  "publisher_login": "prismy-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Autopilot translations, quality AI, easy edits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Great to start with",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 96,
+  "url": "https://github.com/marketplace/prismy-io"
+ },
+ {
+  "name": "Recontent.app",
+  "slug": "recontent-app",
+  "publisher": "Recontent.app",
+  "publisher_login": "recontentapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Synchronize your product copy & translations between Recontent.app & your repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. The GitHub app to sync your product copy & translations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/recontent-app"
+ },
+ {
+  "name": "SimpleLocalize",
+  "slug": "simplelocalize",
+  "publisher": "SimpleLocalize",
+  "publisher_login": "simplelocalize",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "Automate translations with AI and keep your localization always up to date",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 168,
+  "url": "https://github.com/marketplace/simplelocalize"
+ },
+ {
+  "name": "trnsltr",
+  "slug": "trnsltr",
+  "publisher": "Stefan Buhrmester",
+  "publisher_login": "buhrmi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Localization",
+   "slug": "localization"
+  },
+  "description": "A simple editor to edit your Rails localization files",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/trnsltr"
+ }
+]
