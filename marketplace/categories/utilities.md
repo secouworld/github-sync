@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Utilities
 
-214 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+216 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | getAddress() | getAddress() | Simple APIs for UK addresses | Gratuit | Utilities, API management | [Ouvrir](https://github.com/marketplace/getaddress) |
 | gg CLI | gg | gg is Git with less typing | Gratuit | Utilities | [Ouvrir](https://github.com/marketplace/gg-cli) |
 | GHWeekly | Zhen Zhang | Display weekly Github activities | Gratuit | Utilities | [Ouvrir](https://github.com/marketplace/ghweekly) |
+| Git X-Modules | TMate Software | A better way to manage modular Git projects | Gratuit + payant (dès 39 $/mois) | Utilities, Dependency management | [Ouvrir](https://github.com/marketplace/git-x-modules) |
 | gitenvs.com | gitenvs | gitenvs is a "git" tool to automatically maintain "testing" environment branches | Gratuit | Utilities, Project management | [Ouvrir](https://github.com/marketplace/gitenvs-com) |
 | GitFleet App | gitfleet | Automate any task on Github. Simple, mega-flexible and super-fast | Gratuit | Utilities | [Ouvrir](https://github.com/marketplace/gitfleet-app) |
 | GitHub SmartBoard | Canarys Automations | Ultimate end-to-end and one-stop Dashboard for GitHub | Gratuit | Reporting, Utilities | [Ouvrir](https://github.com/marketplace/dsb-for-github) |
@@ -176,6 +177,7 @@
 | sshpiper | Boshi Lian | ssh with your github identity | Gratuit | Utilities | [Ouvrir](https://github.com/marketplace/sshpiper) |
 | StackAid | StackAid | Fund all your open source dependencies | Gratuit | Dependency management, Utilities | [Ouvrir](https://github.com/marketplace/stackaid) |
 | Star Notifier | Xiaodong DENG | To receive an email notification when there is new Star for your projects | Gratuit | Monitoring, Utilities | [Ouvrir](https://github.com/marketplace/star-notifier) |
+| Stastic | internet-de-france | Website editor on top of Github pages | Gratuit + payant (dès 1 $/mois) | Publishing, Utilities | [Ouvrir](https://github.com/marketplace/stastic-website-editor) |
 | State Backed Machine Visualizer | State Backed | Add PR comments visualizing added or changed XState state machines | Gratuit | Code review, Utilities | [Ouvrir](https://github.com/marketplace/state-backed-machine-visualizer) |
 | Statussync App | Muhideen Mujeeb Adeoye | Sync with Third-party Services | Gratuit | Utilities | [Ouvrir](https://github.com/marketplace/statussync-app) |
 | Sticky Scanner | KamikazeZirou | This app extracts text from sticky images and registers it as issues on GitHub | Gratuit | Utilities, Support | [Ouvrir](https://github.com/marketplace/sticky-scanner) |

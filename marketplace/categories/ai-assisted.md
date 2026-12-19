@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — AI Assisted
 
-352 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+354 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -211,6 +211,7 @@
 | Mento Book | Alexis Laporte | Your GitHub docs as a branded portal and a MCP integration | Gratuit | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/mento-book) |
 | Mermaid Diagram Sync | Mermaid | Automatically synchronizes Mermaid diagrams with code changes | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/mermaid-diagram-sync) |
 | Mesrai App | Mesrai | Mesrai is an intelligent PR Review Pilot that automates code analysis, catches edge cases, and accelerates ship time | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/mesrai-app) |
+| Metabob-app | Metabob | AI-powered code review and analysis tool for Python | Payant (dès 20 $/mois) | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/metabob-app) |
 | Microsoft Copilot app | Microsoft | Turn ideas into working software using natural language. Describe what you need, and Copilot builds it | Gratuit | AI Assisted | [Ouvrir](https://github.com/marketplace/microsoft-copilot-app) |
 | Microsoft Security Context | Microsoft Cloud Security | Microsoft Security Context | Gratuit | AI Assisted | [Ouvrir](https://github.com/marketplace/microsoft-security-context) |
 | MiddlewareHQ | Middleware | Middleware is a product for engineering leaders to prevent delivery delays and people burnouts | Gratuit | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/middlewarehq) |
@@ -316,6 +317,7 @@
 | TagDebt bot | João Paulo Biazotto | Identify technical debt in issues using ML, and automatically assign labels to facilitate issue management | Gratuit | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/tagdebt-bot) |
 | Tagline Agent | Helican HQ | Github-native release management agent | Gratuit | AI Assisted, Publishing | [Ouvrir](https://github.com/marketplace/tagline-agent) |
 | Tana for GitHub | hermanhelling | Talk through a bug, task, or change and Tana files it in GitHub, with context, before the call ends | Gratuit | AI Assisted, Project management | [Ouvrir](https://github.com/marketplace/tana-for-github) |
+| Tara AI | Optimal AI | Collaborate as a team from requirement to release in one platform. Syncs to Github issues & your entire workflow in real-time | Gratuit + payant (dès 8 $/mois) | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/tara-ai) |
 | TasksMind | TasksMind | Customer retention infrastructure for production bugs | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/tasksmind) |
 | team.themoment-ai-harness-sync | themoment-team | Sync AI harness configurations across all your repositories automatically | Gratuit | Utilities, AI Assisted | [Ouvrir](https://github.com/marketplace/team-themoment-ai-harness-sync) |
 | Telegram Sender Extension | Elainenice | Use Telegram Sender extension to connect your  customer on Telegram and grow you business now | Gratuit | AI Assisted, Chat | [Ouvrir](https://github.com/marketplace/telegram-sender-extension) |

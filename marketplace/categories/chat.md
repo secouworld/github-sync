@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Chat
 
-44 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+45 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | MyRepoBot | Redwerk | Connect Github to Telegram, configure notifications, and keep up with your updates | Gratuit | Monitoring, Chat | [Ouvrir](https://github.com/marketplace/myrepobot) |
 | neraton | neraton | The AI engine for your chat and work flows | Gratuit | AI Assisted, Chat | [Ouvrir](https://github.com/marketplace/neraton) |
 | Ossium Bot | Manish Kumar | a community management bot for GitHub repositories, similar in spirit to how Discord bots handle member engagement | Gratuit | Chat | [Ouvrir](https://github.com/marketplace/ossium-bot) |
+| PR Chat | PR Chat | Monitor and discuss your Pull Requests right within Slack | Payant (dès 8 $/mois) | Code review, Chat | [Ouvrir](https://github.com/marketplace/pr-chat) |
 | PRFlow for Slack | PRFlow Labs | One Slack message per pull request, edited in place until it merges | Gratuit | Code review, Chat | [Ouvrir](https://github.com/marketplace/prflow-for-slack) |
 | prisma-blog-comments | Trufa | Chat app for the prisma blog | Gratuit | Chat | [Ouvrir](https://github.com/marketplace/prisma-blog-comments) |
 | Pull Requests Robot | Pull Requests Robot | ChatOps over Github pull requests and issues using slash commands | Gratuit | Code review, Chat | [Ouvrir](https://github.com/marketplace/mergebot-pr) |

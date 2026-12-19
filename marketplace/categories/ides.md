@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — IDEs
 
-23 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+24 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | Altostra | Altostra, Inc | No-code infrastructure platform for developers | Gratuit | Deployment, IDEs | [Ouvrir](https://github.com/marketplace/altostra) |
 | Apico - API Development Platform | Musthaq Ahamad | Get easy and secure access to GitHub APIs to build no-code applications fast | Gratuit | API management, IDEs | [Ouvrir](https://github.com/marketplace/apico-api-development-platform) |
 | BSide | Changwon Choe | Lightweight Github CMS | Gratuit | IDEs, Project management | [Ouvrir](https://github.com/marketplace/bside-app) |
+| cee.studio | Stensal | Debug C/C++ Memory Errors In Minutes, Not In Hours | Gratuit + payant (dès 42 $/mois) | IDEs, Learning | [Ouvrir](https://github.com/marketplace/cee-studio) |
 | Cerveau | Sridhar Ratnakumar | Note-taking based on plain-text Markdown in Git repo | Gratuit | Utilities, IDEs | [Ouvrir](https://github.com/marketplace/cerveau-neuron) |
 | Codeit | Codeit | Mobile code editor connected to Git | Gratuit | Mobile, IDEs | [Ouvrir](https://github.com/marketplace/codeit-codes) |
 | CodeSync Playback | CodeSync | Modernizing code management, we blend playback tech with IDE convenience for a groundbreaking approach to code reviews | Gratuit | Code review, IDEs | [Ouvrir](https://github.com/marketplace/codesync-playback) |

@@ -1,6 +1,6 @@
 {
- "total_announced": 1389,
- "collected": 1389,
+ "total_announced": 1408,
+ "collected": 1408,
  "missing_from_global": [],
  "categories": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "category": "ai-assisted",
-   "annonce": 352,
-   "listees": 349,
-   "connues": 352,
+   "annonce": 354,
+   "listees": 352,
+   "connues": 354,
    "manquantes": []
   },
   {
@@ -33,23 +33,23 @@
   },
   {
    "category": "chat",
-   "annonce": 44,
-   "listees": 44,
-   "connues": 44,
+   "annonce": 45,
+   "listees": 45,
+   "connues": 45,
    "manquantes": []
   },
   {
    "category": "code-quality",
-   "annonce": 185,
-   "listees": 183,
-   "connues": 185,
+   "annonce": 187,
+   "listees": 186,
+   "connues": 187,
    "manquantes": []
   },
   {
    "category": "code-review",
-   "annonce": 287,
-   "listees": 286,
-   "connues": 287,
+   "annonce": 292,
+   "listees": 291,
+   "connues": 292,
    "manquantes": []
   },
   {
@@ -68,30 +68,30 @@
   },
   {
    "category": "container-ci",
-   "annonce": 7,
-   "listees": 7,
-   "connues": 7,
+   "annonce": 8,
+   "listees": 8,
+   "connues": 8,
    "manquantes": []
   },
   {
    "category": "continuous-integration",
-   "annonce": 187,
-   "listees": 187,
-   "connues": 179,
+   "annonce": 192,
+   "listees": 192,
+   "connues": 184,
    "manquantes": []
   },
   {
    "category": "dependency-management",
-   "annonce": 43,
-   "listees": 43,
-   "connues": 43,
+   "annonce": 45,
+   "listees": 45,
+   "connues": 45,
    "manquantes": []
   },
   {
    "category": "deployment",
-   "annonce": 99,
-   "listees": 99,
-   "connues": 99,
+   "annonce": 100,
+   "listees": 100,
+   "connues": 100,
    "manquantes": []
   },
   {
@@ -110,16 +110,16 @@
   },
   {
    "category": "ides",
-   "annonce": 23,
-   "listees": 23,
-   "connues": 23,
+   "annonce": 24,
+   "listees": 24,
+   "connues": 24,
    "manquantes": []
   },
   {
    "category": "learning",
-   "annonce": 31,
-   "listees": 31,
-   "connues": 31,
+   "annonce": 32,
+   "listees": 32,
+   "connues": 32,
    "manquantes": []
   },
   {
@@ -138,16 +138,16 @@
   },
   {
    "category": "mobile-ci",
-   "annonce": 6,
-   "listees": 6,
-   "connues": 6,
+   "annonce": 8,
+   "listees": 8,
+   "connues": 8,
    "manquantes": []
   },
   {
    "category": "monitoring",
-   "annonce": 76,
-   "listees": 76,
-   "connues": 76,
+   "annonce": 78,
+   "listees": 78,
+   "connues": 78,
    "manquantes": []
   },
   {
@@ -159,16 +159,16 @@
   },
   {
    "category": "project-management",
-   "annonce": 230,
-   "listees": 230,
-   "connues": 216,
+   "annonce": 233,
+   "listees": 226,
+   "connues": 219,
    "manquantes": []
   },
   {
    "category": "publishing",
-   "annonce": 35,
-   "listees": 35,
-   "connues": 35,
+   "annonce": 37,
+   "listees": 37,
+   "connues": 37,
    "manquantes": []
   },
   {
@@ -181,15 +181,15 @@
   {
    "category": "security",
    "annonce": 187,
-   "listees": 186,
+   "listees": 187,
    "connues": 179,
    "manquantes": []
   },
   {
    "category": "support",
-   "annonce": 38,
-   "listees": 38,
-   "connues": 38,
+   "annonce": 39,
+   "listees": 39,
+   "connues": 39,
    "manquantes": []
   },
   {
@@ -215,9 +215,9 @@
   },
   {
    "category": "utilities",
-   "annonce": 561,
-   "listees": 553,
-   "connues": 214,
+   "annonce": 565,
+   "listees": 555,
+   "connues": 216,
    "manquantes": []
   }
  ]

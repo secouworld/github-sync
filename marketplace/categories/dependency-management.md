@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Dependency management
 
-43 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+45 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | DepsHub App | DepsHub | Update all your dependencies on autopilot | Gratuit | Dependency management, AI Assisted | [Ouvrir](https://github.com/marketplace/depshub-app) |
 | Dpulls | Dpulls | Mark a pull request as depending on another | Gratuit | Code review, Dependency management | [Ouvrir](https://github.com/marketplace/dpulls) |
 | EdgeBit Security | EdgeBit | Real-time SCA tool to find issues in your supply chain and rank threats with context from production execution | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/edgebit-security) |
+| Git X-Modules | TMate Software | A better way to manage modular Git projects | Gratuit + payant (dès 39 $/mois) | Utilities, Dependency management | [Ouvrir](https://github.com/marketplace/git-x-modules) |
 | Grit App | Grit | Software maintenance on autopilot | Gratuit | AI Assisted, Dependency management | [Ouvrir](https://github.com/marketplace/grit-app) |
 | InfieldAI | InfieldAI | Data powered dependency upgrades | Gratuit | Dependency management, Security | [Ouvrir](https://github.com/marketplace/infieldai) |
 | JellyBeanBot | Jelly Bean Jar | An app that scans your repo for jellybean.yml files and syncs the details with your Jelly Bean Jar account | Gratuit | Reporting, Dependency management | [Ouvrir](https://github.com/marketplace/jellybeanbot) |
@@ -28,6 +29,7 @@
 | LeftSize | LeftSize — Dependabot for cloud waste. | Cloud cost, security & governance issues delivered directly to developers as GitHub issues. Shift left, fix fast | Gratuit | Utilities, Dependency management | [Ouvrir](https://github.com/marketplace/leftsize) |
 | Licensable | LQM Studio | Out-of-the-box open source licenses compliance reports | Gratuit | Dependency management, Open Source management | [Ouvrir](https://github.com/marketplace/licensable) |
 | LocaleBadger | Arsawatt | LocaleBadger automates the internationalization (i18n) and localization (l10n) of software repositories: Rails, Gatsby, React | Gratuit | Localization, Dependency management | [Ouvrir](https://github.com/marketplace/localebadger) |
+| MyGet | MyGet | Artifact and Package Repositories: Hosted NuGet, npm, Bower, Maven, PHP, VSIX, Python PyPI & RubyGems feeds | Payant (dès 15 $/mois) | Dependency management | [Ouvrir](https://github.com/marketplace/myget) |
 | nemabot | Nema | Keep your engineering data up-to-date with your code | Gratuit | Dependency management, Project management | [Ouvrir](https://github.com/marketplace/nemabot) |
 | OpenSCA SaaS OAuth | Xmirror Security | OpenSCA is an open source solution to check your software for supply chain security risks | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/opensca-saas-oauth) |
 | PackjGuard | Ossillate Inc. | Hardens your repo, detects dependency confusion & typo-squatting attempts, blocks malicious/risky open-source dependencies | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/packjguard) |

@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Project management
 
-216 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+219 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -122,6 +122,7 @@
 | Microsoft Teams for GitHub | GitHub | Connect your code without leaving Microsoft Teams | Gratuit | Chat, Project management | [Ouvrir](https://github.com/marketplace/microsoft-teams-for-github) |
 | MiddlewareHQ | Middleware | Middleware is a product for engineering leaders to prevent delivery delays and people burnouts | Gratuit | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/middlewarehq) |
 | Mokuren chrome extension | tinp-lab | It's time to stop filling up your browser tab with GitHub issues | Gratuit | Project management, Support | [Ouvrir](https://github.com/marketplace/mokuren-chrome-extension) |
+| Mokuren for GitHub | tinp-lab | Open GitHub Issues in the sidebar | Payant (dès 2 $/mois) | Project management, Code review | [Ouvrir](https://github.com/marketplace/mokuren-for-github) |
 | monday.com + GitHub | monday.com | GitHub for monday.com empowers teams to extend their level of automation to address both updates and actions taken in GitHub | Gratuit | Project management | [Ouvrir](https://github.com/marketplace/monday-com-github) |
 | Monkedo | Z Yazılım | Monkedo is a no-code automation platform that connects over 400 apps to build powerful automation workflows | Gratuit | Utilities, Project management | [Ouvrir](https://github.com/marketplace/monkedo) |
 | Mosaic AI Integration | Mosaic | Mosaic is the AI-Powered workforce management software that is radically changing how companies are operated | Gratuit | Project management, Continuous integration | [Ouvrir](https://github.com/marketplace/mosaic-ai-integration) |
@@ -198,6 +199,7 @@
 | Tability for Github | Tability | Connect work to the goals that matter | Gratuit | Project management, Monitoring | [Ouvrir](https://github.com/marketplace/tability-for-github) |
 | TagDebt bot | João Paulo Biazotto | Identify technical debt in issues using ML, and automatically assign labels to facilitate issue management | Gratuit | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/tagdebt-bot) |
 | Tana for GitHub | hermanhelling | Talk through a bug, task, or change and Tana files it in GitHub, with context, before the call ends | Gratuit | AI Assisted, Project management | [Ouvrir](https://github.com/marketplace/tana-for-github) |
+| Tara AI | Optimal AI | Collaborate as a team from requirement to release in one platform. Syncs to Github issues & your entire workflow in real-time | Gratuit + payant (dès 8 $/mois) | Project management, AI Assisted | [Ouvrir](https://github.com/marketplace/tara-ai) |
 | TaskBounty Autopilot | eliottreich | Verified pull requests for your repo. We lift coverage to 80%, proven in a sandbox against your tests before you merge | Gratuit | Project management, Open Source management | [Ouvrir](https://github.com/marketplace/taskbounty-bounties) |
 | Teamlytics | Alex Grinman | Team leader board and statistics on code contributions, PRs, code reviews, closing issues, and project managment | Gratuit | Project management | [Ouvrir](https://github.com/marketplace/teamlytics) |
 | Tegro a Build SDK | Tegro — DeFi & Web3 | Easy integration to add and test code. Allows you to manage the project and make changes from the control panel | Gratuit | Project management | [Ouvrir](https://github.com/marketplace/tegro-a-build-sdk) |
@@ -220,3 +222,4 @@
 | Zendesk and GitHub integration by Git-Zen | Git-Zen | Sync Zendesk tickets to GitHub issues/PRs. Support sees when fixes ship. Engineers stop getting pinged for status updates | Gratuit | Project management, Support | [Ouvrir](https://github.com/marketplace/git-zen) |
 | Zenhub | Zenhub | Project management that's seamlessly integrated with GitHub’s data & interface, builds powerful insights & automates tasks | Gratuit | Project management | [Ouvrir](https://github.com/marketplace/zenhub) |
 | Zerocrat | Zerocracy | A project manager that never sleeps | Gratuit | Project management, Time tracking | [Ouvrir](https://github.com/marketplace/zerocrat) |
+| Zube | zube | An Agile project management tool that seamlessly integrates with GitHub Issues | Gratuit + payant (dès 100 $/mois) | Project management, Support | [Ouvrir](https://github.com/marketplace/zube) |

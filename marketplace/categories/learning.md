@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Learning
 
-31 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+32 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | abtcode.com | Spacy | Blog for Coders | Gratuit | Learning, Publishing | [Ouvrir](https://github.com/marketplace/abtcode-com) |
 | Archbee | Archbee | Archbee enables your team to easily build beautiful product documentation sites, internal wikis, knowledge bases, API refs | Gratuit | Publishing, Learning | [Ouvrir](https://github.com/marketplace/archbee) |
 | Boot.dev | Boot.dev | Learn to code in the browser | Gratuit | Learning | [Ouvrir](https://github.com/marketplace/qvault) |
+| cee.studio | Stensal | Debug C/C++ Memory Errors In Minutes, Not In Hours | Gratuit + payant (dès 42 $/mois) | IDEs, Learning | [Ouvrir](https://github.com/marketplace/cee-studio) |
 | Chatasist | Samir Mammadhasanov | AI support workspace that unifies web chat, WhatsApp, email & calls — one inbox, an agent that resolves, built-in CRM | Gratuit | Learning, AI Assisted | [Ouvrir](https://github.com/marketplace/chatasist) |
 | Clevera — AI Video & Documentation | Clevera.ai | Turn screen recordings into narrated videos and step-by-step Notion docs with AI | Gratuit | Publishing, Learning | [Ouvrir](https://github.com/marketplace/clevera-ai-video-documentation) |
 | Coding Rooms | Coding Rooms | The first virtual classroom for teaching programming | Gratuit | Learning, IDEs | [Ouvrir](https://github.com/marketplace/coding-rooms) |

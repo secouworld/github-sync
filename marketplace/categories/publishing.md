@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Publishing
 
-35 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+37 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | Linux Hint BD | Linux Hint BD | The Linux Hint BD IT Services organization delivers innovative, | Gratuit | Publishing, Open Source management | [Ouvrir](https://github.com/marketplace/linux-hint-bd) |
 | Microsoft Copilot Managed Runtime | Microsoft | Connect GitHub repositories to Microsoft Copilot Managed Runtime for source-driven build, versioning and deployment workflows | Gratuit | Continuous integration, Publishing | [Ouvrir](https://github.com/marketplace/microsoft-managed-apps) |
 | Package V | Package v | Automate the npm package versioning and publishing in github registry | Gratuit | Publishing, Continuous integration | [Ouvrir](https://github.com/marketplace/package-v) |
+| Pageclip | Pageclip | Save information from your website via forms or front-end JavaScript | Gratuit + payant (dès 9 $/mois) | Publishing | [Ouvrir](https://github.com/marketplace/pageclip) |
 | Pages CMS | Pages CMS | Open-source, Git-based CMS for static sites. Edit content in GitHub and invite editors by email for free | Gratuit | Publishing, Utilities | [Ouvrir](https://github.com/marketplace/pages-cms) |
 | Pages Proxy | Shaker Gilbert | Automate GitHub Pages DNS with Cloudflare | Gratuit | Publishing | [Ouvrir](https://github.com/marketplace/pages-proxy) |
 | Plug in Git for Shopify | Pemberton Rank | Two-way Shopify <> GitHub sync | Gratuit | Publishing | [Ouvrir](https://github.com/marketplace/plug-in-git-for-shopify) |
@@ -34,6 +35,7 @@
 | Sparklehub Appcast | Alexander Shishenko | Generate your Sparkle appcasts with GitHub Releases | Gratuit | Deployment, Publishing | [Ouvrir](https://github.com/marketplace/sparklehub-appcast) |
 | specgit - Edit GitHub docs directly in your browser with real-time collaboration rooms and Obsidian support | FnFirst | Feels like a modern doc tool, running directly on real GitHub repositories | Gratuit | Publishing, Code review | [Ouvrir](https://github.com/marketplace/specgit-edit-github-docs-directly-in-your-browser-with-real-time-collaboration-rooms-and-obsidian-support) |
 | Stamp | generalsoftware | Automated release notes | Gratuit | Publishing | [Ouvrir](https://github.com/marketplace/harvest-for-github) |
+| Stastic | internet-de-france | Website editor on top of Github pages | Gratuit + payant (dès 1 $/mois) | Publishing, Utilities | [Ouvrir](https://github.com/marketplace/stastic-website-editor) |
 | Swift Package Registry | twodayslate | A Published List of Swift Packages | Gratuit | Publishing, Deployment | [Ouvrir](https://github.com/marketplace/swift-package-registry) |
 | Tagline Agent | Helican HQ | Github-native release management agent | Gratuit | AI Assisted, Publishing | [Ouvrir](https://github.com/marketplace/tagline-agent) |
 | Truegit App | Suraj Keshri | A Publishing Platform powered by Git | Gratuit | Publishing, Utilities | [Ouvrir](https://github.com/marketplace/truegit-app) |

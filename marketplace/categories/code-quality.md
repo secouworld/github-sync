@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code quality
 
-185 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+187 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -71,6 +71,7 @@
 | Cyclopt Source Code Analyzer | Cyclopt | Your everyday quality assistant that performs automated code reviews on each commit | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/maintainability-pal) |
 | Cyscale Security | Cyscale - Cloud Security | Find, prioritize, and remediate cloud and code security risks | Gratuit | Security, Code quality | [Ouvrir](https://github.com/marketplace/cyscale-security) |
 | Daisytuner | Daisytuner | Catch performance bugs before they catch you | Gratuit | Code quality, Continuous integration | [Ouvrir](https://github.com/marketplace/daisytuner) |
+| Datree | datree.io | YAML configs and K8s manifests validation tool | Gratuit + payant (dès 30 $/mois) | Code review, Code quality | [Ouvrir](https://github.com/marketplace/datree) |
 | DeepScan | DeepScan | Advanced static analysis for automatically finding runtime errors in JavaScript, TypeScript, React, and Vue code | Gratuit + payant (dès 9 $/mois) | Code quality, Code review | [Ouvrir](https://github.com/marketplace/deepscan) |
 | DeepSource | DeepSource | AI Code Review Platform | Gratuit + payant (dès 10 $/mois) | Code quality, Code review | [Ouvrir](https://github.com/marketplace/deepsource-io) |
 | DevReplay | Yuki Ueda | Replay your code development by your own rules | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/dev-replay) |
@@ -98,6 +99,7 @@
 | HAIEC - No AI Testing AI - Deterministic AI Security and Assurance | Subodh Kc | HAIEC identify exposed capabilities, consequential actions, authorization boundaries, and Compliance | Gratuit | Security, Code quality | [Ouvrir](https://github.com/marketplace/haiec-compliance) |
 | Hiphops.io | Hiphops | Automatic pull request review, analysis, labelling. Understands if pull requests are fix, maintenance, or enhancement | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/hiphops-io) |
 | IaaP Guard | Infrastructure Product Works | Deterministic arch, policy, and evidence validation for infra PRs | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/iaap-guard) |
+| Imgbot | Imgbot | A GitHub app that optimizes your images | Gratuit + payant (dès 79 $/mois) | Code quality | [Ouvrir](https://github.com/marketplace/imgbot) |
 | Infracost | Infracost | See cloud cost estimates and FinOps best practices for Terraform in pull requests | Gratuit | Continuous integration, Code quality | [Ouvrir](https://github.com/marketplace/infracost) |
 | inspect-review | Ataraxy Labs Inc. | Entity-level code review. Finds where bugs hurt most, not just what changed | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/inspect-review) |
 | Jeikin Accessibility | ssmancha | Stop shipping inaccessible code. Enforces WCAG on every PR, blocks critical issues, and tracks compliance you can prove | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/jeikin-accessibility) |

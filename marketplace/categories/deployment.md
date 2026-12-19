@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Deployment
 
-99 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+100 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | Dash by Resizes | resizes | A self-service platform for software development teams that accelerates deployment by simplifying cloud infrastructure | Gratuit + payant (dès 18 $/mois) | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/dash-by-resizes) |
 | Decentralized Internet | Andrew Kamal | An NPM library of programs to create decentralized web and distributed computing projects | Gratuit | Learning, Deployment | [Ouvrir](https://github.com/marketplace/decentralized-internet) |
 | Deliverybot | Deliverybot | Deploy your code using GitHub API's. Automatic deployments, PR deployments and integrations for any service | Gratuit | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/deliverybot) |
+| Deploybot-app | poseidon | Manage and automate Github Deployments across repos and organizations | Gratuit + payant (dès 4 $/mois) | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/deploybot-app) |
 | DeployLens | Actechivate Software | See where every change is. Right now | Gratuit | Monitoring, Deployment | [Ouvrir](https://github.com/marketplace/deploylens) |
 | Deployment.io | Deployment.io | Simple and powerful AI-powered DevOps & SRE assistant that saves time and enhances developer experience | Gratuit | Deployment, AI Assisted | [Ouvrir](https://github.com/marketplace/deployment-io) |
 | DeployWizard | Digital Subversion | Create preview URLs for your Pull Requests with DeployWizard | Gratuit | Deployment, Testing | [Ouvrir](https://github.com/marketplace/deploywizard) |

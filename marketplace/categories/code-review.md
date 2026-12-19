@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code review
 
-287 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+292 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -87,6 +87,7 @@
 | cubic · AI code reviews for complex codebases | cubic.dev | AI code reviews for complex codebases | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/cubic-ai-code-reviews) |
 | Cyclopt Source Code Analyzer | Cyclopt | Your everyday quality assistant that performs automated code reviews on each commit | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/maintainability-pal) |
 | Datadog | Datadog, Inc. | Connect your GitHub Account to Datadog to enable source code-related features and collect advanced telemetry | Gratuit | Code review, Monitoring | [Ouvrir](https://github.com/marketplace/datadog) |
+| Datree | datree.io | YAML configs and K8s manifests validation tool | Gratuit + payant (dès 30 $/mois) | Code review, Code quality | [Ouvrir](https://github.com/marketplace/datree) |
 | DeepScan | DeepScan | Advanced static analysis for automatically finding runtime errors in JavaScript, TypeScript, React, and Vue code | Gratuit + payant (dès 9 $/mois) | Code quality, Code review | [Ouvrir](https://github.com/marketplace/deepscan) |
 | DeepSource | DeepSource | AI Code Review Platform | Gratuit + payant (dès 10 $/mois) | Code quality, Code review | [Ouvrir](https://github.com/marketplace/deepsource-io) |
 | DepChecker Bot | Ryan Yost | Find and fix npm dependency issues during code reviews | Gratuit | Code review, Dependency management | [Ouvrir](https://github.com/marketplace/depchecker-bot) |
@@ -132,6 +133,7 @@
 | Guide Bot | review-bots | Bot asks people to fill in details for issues and pull requests | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/guide-bot) |
 | heyGRC | Better ISMS | Compliance review for pull requests. Cites the specific control at the diff. Runs alongside your reviewer, never blocks | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/heygrc) |
 | Hiphops.io | Hiphops | Automatic pull request review, analysis, labelling. Understands if pull requests are fix, maintenance, or enhancement | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/hiphops-io) |
+| Hound | Hound | Automated code reviews | Gratuit + payant (dès 49 $/mois) | Code review, Continuous integration | [Ouvrir](https://github.com/marketplace/hound) |
 | Hyrax | Hyrax | Code review that writes the fix | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/hyrax-app) |
 | IaaP Guard | Infrastructure Product Works | Deterministic arch, policy, and evidence validation for infra PRs | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/iaap-guard) |
 | In Solidarity | Justin Poehnelt | Add inclusive language status checks and annotations | Gratuit | Code review | [Ouvrir](https://github.com/marketplace/in-solidarity) |
@@ -166,8 +168,10 @@
 | Mergify | Mergify | Pull requests automation service. Merge your pull requests faster with automatic merges and a merge queue | Gratuit | Utilities, Code review | [Ouvrir](https://github.com/marketplace/mergify) |
 | Mermaid Diagram Sync | Mermaid | Automatically synchronizes Mermaid diagrams with code changes | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/mermaid-diagram-sync) |
 | Mesrai App | Mesrai | Mesrai is an intelligent PR Review Pilot that automates code analysis, catches edge cases, and accelerates ship time | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/mesrai-app) |
+| Metabob-app | Metabob | AI-powered code review and analysis tool for Python | Payant (dès 20 $/mois) | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/metabob-app) |
 | MicroReview – AI Code Review | kumarpankaj2315 | AI code review on every pull request — catches bugs and secrets, scores risk 0–100, and can block risky merges. Per repo, not | Gratuit | Code review, Code quality | [Ouvrir](https://github.com/marketplace/microreview-ai-code-review) |
 | Mo Check | Motionode | Mo flags PRs that conflict with approved Slack decisions | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/mo-check) |
+| Mokuren for GitHub | tinp-lab | Open GitHub Issues in the sidebar | Payant (dès 2 $/mois) | Project management, Code review | [Ouvrir](https://github.com/marketplace/mokuren-for-github) |
 | Naming Conventions Bot | Naming Conventions Bot | Automatically validates pull requests, branches and commit messages in your Github repositories | Gratuit + payant (dès 10 $/mois) | Continuous integration, Code review | [Ouvrir](https://github.com/marketplace/naming-conventions-bot) |
 | NinchiApp | Jonathan Bethune | Verifying Human Accountability for LLM-Generated Code | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/ninchiapp) |
 | Notebook Reviews Done Right | DiffEnder | Review tool for Jupyter Notebooks | Gratuit | Code review | [Ouvrir](https://github.com/marketplace/gitnotebooks) |
@@ -185,6 +189,7 @@
 | Pervaziv AI Code Review | Pervaziv AI | Scan code for security issues and generate code fixes using Gen AI. Automate code review with real-time debugging assistance | Gratuit | Code review, AI Assisted | [Ouvrir](https://github.com/marketplace/pervaziv-ai-code-review) |
 | PhantomCop | wittles | Show bugs in Pull Request review | Gratuit | Code review | [Ouvrir](https://github.com/marketplace/phantomcop) |
 | Polyscan App | ludo-technologies | Code audit agent designed to maintain the quality of  your codebase | Gratuit | Code quality, Code review | [Ouvrir](https://github.com/marketplace/pyscn-bot) |
+| PR Chat | PR Chat | Monitor and discuss your Pull Requests right within Slack | Payant (dès 8 $/mois) | Code review, Chat | [Ouvrir](https://github.com/marketplace/pr-chat) |
 | PR Explainer Bot | kcrz | GitHub bot that automatically analyses and explain pull requests when they are created | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/pr-explainer-bot) |
 | PR Guardian AI | Amir | AI-powered GitHub app that reviews pull requests, finds issues, and improves code quality automatically | Gratuit | AI Assisted, Code review | [Ouvrir](https://github.com/marketplace/pr-guardian-ai) |
 | PR Quorum | PR Quorum | A panel of specialized AI reviewers on every pull request | Gratuit | Code review, Continuous integration | [Ouvrir](https://github.com/marketplace/pr-quorum) |

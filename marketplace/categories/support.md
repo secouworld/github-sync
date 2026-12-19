@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Support
 
-38 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+39 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -42,3 +42,4 @@
 | Workflow Reporter | Divyanshu Shekhar | A GitHub app to report failed workflow job actions and notify PR creator with custom report messages for failed task | Gratuit | Reporting, Support | [Ouvrir](https://github.com/marketplace/workflow-reporter) |
 | Xeno App | Rémi Delhaye | Xeno is an online tool designed to help attract, convert, and keep customers through the power of live response | Gratuit | Support, Chat | [Ouvrir](https://github.com/marketplace/xeno-app) |
 | Zendesk and GitHub integration by Git-Zen | Git-Zen | Sync Zendesk tickets to GitHub issues/PRs. Support sees when fixes ship. Engineers stop getting pinged for status updates | Gratuit | Project management, Support | [Ouvrir](https://github.com/marketplace/git-zen) |
+| Zube | zube | An Agile project management tool that seamlessly integrates with GitHub Issues | Gratuit + payant (dès 100 $/mois) | Project management, Support | [Ouvrir](https://github.com/marketplace/zube) |

@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Monitoring
 
-76 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+78 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | GitSpider CI | GitSpider | GitHub Actions monitoring: alerts on CI slowdowns, failures & wasted minutes, with the blame-commit on the PR | Gratuit | Continuous integration, Monitoring | [Ouvrir](https://github.com/marketplace/gitspider-ci) |
 | GitSpo | GitSpo | Analytics and Alerts for Open-Source | Gratuit | Monitoring, Open Source management | [Ouvrir](https://github.com/marketplace/gitspo) |
 | GraphQL Inspector | Kamil Kisiela | Validate schemas, get schema change notifications, validate operations and fragments, find breaking changes | Gratuit | Code quality, Monitoring | [Ouvrir](https://github.com/marketplace/graphql-inspector) |
+| Honeybadger.io | Honeybadger | The web developer's secret weapon | Gratuit + payant (dès 39 $/mois) | Monitoring | [Ouvrir](https://github.com/marketplace/honeybadger-io) |
 | Honeycomb.io | Honeycomb | Observability helps you understand what’s happening in production and debug issues fast | Gratuit | Monitoring, Deployment Protection Rules | [Ouvrir](https://github.com/marketplace/honeycomb-io) |
 | HotBot.sh | Kasparas Bilkis | Live PR Status in Slack or Discord and scheduled digest reminders & stale PR escalation | Gratuit | Utilities, Monitoring | [Ouvrir](https://github.com/marketplace/hotbot-sh) |
 | IAM Security Monitoring | Cloudanix Security | Ensures IAM Best practices are followed by your team to keep your source code safe. Alerts when there is violation detected | Gratuit | Security, Monitoring | [Ouvrir](https://github.com/marketplace/iam-security-monitoring) |
@@ -44,6 +45,7 @@
 | Kawach.AI | Kawach.AI | Kawach.AI is a GRC app which uses read only access to continuously monitor your compliance posture | Gratuit | Security, Monitoring | [Ouvrir](https://github.com/marketplace/kawach-ai) |
 | Koalr | Koalr | Koalr scores every PR for deployment risk using 36 signals. DORA metrics, blast radius, AI briefings | Gratuit | Code quality, Monitoring | [Ouvrir](https://github.com/marketplace/koalr) |
 | logr | kozhurkin | pretty logger and metric service | Gratuit | Monitoring | [Ouvrir](https://github.com/marketplace/logr-info) |
+| LogRocket | LogRocket | Record videos of user sessions with enhanced logging information | Gratuit + payant (dès 99 $/mois) | Monitoring | [Ouvrir](https://github.com/marketplace/logrocket) |
 | Lumbergh Cloud | James Vogel | Monitor and manage AI coding sessions — stream terminals, track git activity, and share prompts from a single dashboard | Gratuit | Monitoring, Utilities | [Ouvrir](https://github.com/marketplace/lumbergh-cloud) |
 | Mainline CI Monitor | mainline.dev | Visualise your team's integration frequency | Gratuit | Continuous integration, Monitoring | [Ouvrir](https://github.com/marketplace/mainline-ci-monitor) |
 | Moesif API Analytics and Monetization | Moesif | Powerful API analytics and usage-based billing to monetize APIs | Gratuit + payant (dès 100 $/mois) | Monitoring, API management | [Ouvrir](https://github.com/marketplace/moesif-api-insights) |

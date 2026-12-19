@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Continuous integration
 
-179 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+184 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
 
 | App | Éditeur | Description | Prix | Catégories | Lien |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | Actions Editor | predictr.io | Github Actions Template Editor | Gratuit | IDEs, Continuous integration | [Ouvrir](https://github.com/marketplace/actions-editor) |
 | API CraftPro | Naviscom | Transform your database schema into a production-ready backend API in minutes | Gratuit | API management, Continuous integration | [Ouvrir](https://github.com/marketplace/api-craftpro) |
 | Appcircle Mobile CI/CD | Appcircle.io | Appcircle is a mobile CI/CD platform that provides a fully automated environment to manage mobile app lifecycle end-to-end | Gratuit | Continuous integration, Mobile CI | [Ouvrir](https://github.com/marketplace/appcircle-mobile-ci-cd) |
+| AppVeyor | AppVeyor Systems Inc. | Cloud service for building, testing and deploying Windows apps | Gratuit + payant (dès 29 $/mois) | Continuous integration, Mobile CI | [Ouvrir](https://github.com/marketplace/appveyor) |
 | Argos Visual Testing | Argos | Stop visual regressions, not releases | Payant (dès 100 $/mois) | Continuous integration, Code quality | [Ouvrir](https://github.com/marketplace/argos-ci) |
 | Aspect Workflows | Aspect Build | Aspect Workflows GitHub App delivers build and test results directly to pull requests | Gratuit | Code review, Continuous integration | [Ouvrir](https://github.com/marketplace/aspect-workflows-bot) |
 | Athena CI/CD | Yovanys | Autonomous CI/CD orchestration for smarter pull request validation | Gratuit | Code quality, Continuous integration | [Ouvrir](https://github.com/marketplace/athena-ci-cd) |
@@ -58,6 +59,7 @@
 | Daxtack | Daxtack | AI-powered debugging that auto-comments fixes on your PRs. No copy-paste. No context switching. Just results | Gratuit | Continuous integration | [Ouvrir](https://github.com/marketplace/daxtack) |
 | DeepWiki | Komment | Unlock rich insights about any codebase in minutes | Gratuit | Continuous integration, AI Assisted | [Ouvrir](https://github.com/marketplace/komment-docs) |
 | Deliverybot | Deliverybot | Deploy your code using GitHub API's. Automatic deployments, PR deployments and integrations for any service | Gratuit | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/deliverybot) |
+| Deploybot-app | poseidon | Manage and automate Github Deployments across repos and organizations | Gratuit + payant (dès 4 $/mois) | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/deploybot-app) |
 | DPLYR.dev | DPLYR | DPLYR is a tool that will help you deploy web apps on cloud servers quickly and efficiently | Gratuit | Deployment, Continuous integration | [Ouvrir](https://github.com/marketplace/dplyr-dev) |
 | ElasticScale DevOps | Alex | Give ElasticScale engineers time-based access to your GitHub | Gratuit | Continuous integration | [Ouvrir](https://github.com/marketplace/elasticscale-devops) |
 | Endevor® Bridge for Git by Broadcom | Broadcom | Use Git to work on Mainframe applications managed in Endevor®. Contact Broadcom to get started | Gratuit | Continuous integration | [Ouvrir](https://github.com/marketplace/ca-endevor-bridge-for-git) |
@@ -86,6 +88,7 @@
 | gRPC SDK and Documentation Builder | gendocu-com-tests | Build SDK and Documentation in CI/CD manner | Gratuit | API management, Continuous integration | [Ouvrir](https://github.com/marketplace/gendocu-grpc-ci-cd-beta) |
 | GuardRails | GuardRails | GuardRails provides continuous security feedback for modern development teams | Gratuit | Security, Continuous integration | [Ouvrir](https://github.com/marketplace/guardrails) |
 | Hackrate (Issues and Security Advisories) | Hackrate | Create and sync GitHub Issues from Hackrate bug bounty reports, with automatic status updates on close/reopen | Gratuit | Security, Continuous integration | [Ouvrir](https://github.com/marketplace/hackrate-issues) |
+| Hound | Hound | Automated code reviews | Gratuit + payant (dès 49 $/mois) | Code review, Continuous integration | [Ouvrir](https://github.com/marketplace/hound) |
 | Indeema Tambo | Indeema Inc. | Solution for web developers and DevOps to automize and speedup server setup process | Gratuit | Continuous integration, Deployment | [Ouvrir](https://github.com/marketplace/indeema-tambo) |
 | Infracost | Infracost | See cloud cost estimates and FinOps best practices for Terraform in pull requests | Gratuit | Continuous integration, Code quality | [Ouvrir](https://github.com/marketplace/infracost) |
 | IntelliJ CI Dashboard | GaryLaurenceau | Manage your GitHub actions from you Intellij IDE | Gratuit | IDEs, Continuous integration | [Ouvrir](https://github.com/marketplace/intellij-ci-dashboard) |
@@ -173,6 +176,7 @@
 | TestRecall | TestRecall | Analytics for your test suites. Use data to dive insight for your testing strategy, | Gratuit | Testing, Continuous integration | [Ouvrir](https://github.com/marketplace/testrecall) |
 | Testspace.com | Testspace.com | Every CI test result in one place, each failure tracked as New, Flaky or Consistent, and manual tests kept in your repo | Gratuit + payant (dès 249 $/mois) | Testing, Continuous integration | [Ouvrir](https://github.com/marketplace/testspace-com) |
 | The Plumber App | theplumber.dev | AI-powered CI failure diagnosis. When your pipeline breaks, The Plumber analyzes and provides the fix | Gratuit | Continuous integration, AI Assisted | [Ouvrir](https://github.com/marketplace/the-plumber-app) |
+| Travis CI | Travis CI | Test and deploy with confidence | Payant (dès 69 $/mois) | Continuous integration, Mobile CI | [Ouvrir](https://github.com/marketplace/travis-ci) |
 | TruPositive AI | trupositive.ai | Explain cloud cost spikes at the Git commit level | Gratuit | Continuous integration, Monitoring | [Ouvrir](https://github.com/marketplace/trupositive-ai) |
 | Truto Unified API | Truto | Truto provides Unified and Proxy API for CI/CD and VCS | Gratuit | API management, Continuous integration | [Ouvrir](https://github.com/marketplace/truto-unified-api) |
 | UnfoldCI | UnfoldAI-Labs | AI-powered flaky test detection, analysis, and auto-fix insights for GitHub Actions. Make your CI fast, stable, and reliable | Gratuit | Continuous integration, AI Assisted | [Ouvrir](https://github.com/marketplace/unfoldci) |
@@ -180,6 +184,7 @@
 | VisWiz.io | VisWiz.io | Visual Regression Testing as a Service | Gratuit | Continuous integration | [Ouvrir](https://github.com/marketplace/viswiz-io) |
 | Watnwy | Watnwy | Connect your Watnwy Tech radar with your codebase | Gratuit | Continuous integration, Code quality | [Ouvrir](https://github.com/marketplace/watnwy) |
 | Weaverse | Weaverse | Take your Shopify storefronts to the next level with Weaverse for Github - the first Hydrogen-driven website builder | Gratuit | Continuous integration, Open Source management | [Ouvrir](https://github.com/marketplace/weaverse) |
+| webapp.io | webapp.io | Full-stack review environments and end-to-end tests embedded into every pull request | Gratuit + payant (dès 42 $/mois) | Continuous integration, Container CI | [Ouvrir](https://github.com/marketplace/layer-ci) |
 | Workflow Generator GitHub Actions | Álvaro García Pizarro | Generate GitHub Actions Workflows in seconds for your project | Gratuit | Continuous integration, Utilities | [Ouvrir](https://github.com/marketplace/gawg-workflow-generator) |
 | Zekt - Workflow Orchestration | zekt-dev-org | Secure cross-organization GitHub orchestration | Gratuit | Continuous integration, Monitoring | [Ouvrir](https://github.com/marketplace/zekt-workflow-orchestration) |
 | Zumbro Bot | Caparra | Zumbro is a DevOps automation tool that helps your team define, apply, and enforce engineering standards | Gratuit | AI Assisted, Continuous integration | [Ouvrir](https://github.com/marketplace/zumbro-bot) |
