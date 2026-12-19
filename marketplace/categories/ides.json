@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Actions Editor",
+  "slug": "actions-editor",
+  "publisher": "predictr.io",
+  "publisher_login": "predictr-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Github Actions Template Editor",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Ideal for solo developers, students and experimenters",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/actions-editor"
+ },
+ {
+  "name": "AIJS - Browser IDE",
+  "slug": "aijs-browser-ide",
+  "publisher": "Tezumie",
+  "publisher_login": "Tezumie",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "The most versatile browser based code editor, designed for creative coders",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "AIJS USER. AIJS is completely free to use!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/aijs-browser-ide"
+ },
+ {
+  "name": "Alpha Coding Assistant",
+  "slug": "alpha-coding-assistant",
+  "publisher": "Teja V Surapaneni",
+  "publisher_login": "ceoumg",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Swarm-validated coding agent that opens PRs, learns your stack, and gets smarter every merge",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Alpha Indie Vibe  . Perfect for hobbyists & learners: What's included  Code Assistant  QR Code Generator  PDF Tools  AI Color Palette  AI Meme Generator  AI Hashtag Generator  AI Business Name  Code Screenshot  AI Font Pairer  +3 more tools included",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/alpha-coding-assistant"
+ },
+ {
+  "name": "BSide",
+  "slug": "bside-app",
+  "publisher": "Changwon Choe",
+  "publisher_login": "qwefgh90",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Lightweight Github CMS",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free without any limitation.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/bside-app"
+ },
+ {
+  "name": "gitpod.io",
+  "slug": "gitpod-io",
+  "publisher": "Ona",
+  "publisher_login": "gitpod-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Always ready to code -  Spin up fresh cloud development environments for each task, fully automated, in seconds",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 69520,
+  "url": "https://github.com/marketplace/gitpod-io"
+ },
+ {
+  "name": "IntelliJ CI Dashboard",
+  "slug": "intellij-ci-dashboard",
+  "publisher": "GaryLaurenceau",
+  "publisher_login": "GaryLaurenceau",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Manage your GitHub actions from you Intellij IDE",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. Manage your GitHub CI jobs from your JetBrains IDE.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/intellij-ci-dashboard"
+ },
+ {
+  "name": "Lapdev Cloud",
+  "slug": "lapdev-cloud",
+  "publisher": "Lapce",
+  "publisher_login": "lapce",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Performant cloud development environment using Gaming CPU",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with Lapdev for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49,
+  "url": "https://github.com/marketplace/lapdev-cloud"
+ },
+ {
+  "name": "PDDON",
+  "slug": "pddon",
+  "publisher": "PDDON",
+  "publisher_login": "pddon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Free multi-functional professional online drawing tool(Low Code)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Use. Free multi-functional professional online drawing tool(Low Code)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 77,
+  "url": "https://github.com/marketplace/pddon"
+ },
+ {
+  "name": "Zed by Zed Industries",
+  "slug": "zed-by-zed-industries",
+  "publisher": "Zed Industries",
+  "publisher_login": "zed-industries",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "IDEs",
+   "slug": "ides"
+  },
+  "description": "Connect Copilot to Zed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use GitHub Copilot Chat in Zed with your existing Copilot subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 99669,
+  "url": "https://github.com/marketplace/zed-by-zed-industries"
+ }
+]
