@@ -1,0 +1,3525 @@
+[
+ {
+  "name": "Access Tokens for GitHub Actions ",
+  "slug": "access-manager-for-github-actions",
+  "publisher": "Bengt Brodersen",
+  "publisher_login": "qoomon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "This App create access tokens on behalf of a GitHub Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 335,
+  "url": "https://github.com/marketplace/access-manager-for-github-actions"
+ },
+ {
+  "name": "Alfinet TV",
+  "slug": "alfinet-tv",
+  "publisher": "NoNo",
+  "publisher_login": "noNo244",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Alfinet TV Pro",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Apk gratis. Terimakasih",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/alfinet-tv"
+ },
+ {
+  "name": "ApiFlash",
+  "slug": "apiflash",
+  "publisher": "ApiFlash",
+  "publisher_login": "ApiFlash",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Simple and powerful website screenshot API based on Google Chrome and AWS Lambda",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Capture 100 screenshots per month for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 681,
+  "url": "https://github.com/marketplace/apiflash"
+ },
+ {
+  "name": "Aspose Cloud for GitHub",
+  "slug": "aspose-pdf-exporter",
+  "publisher": "Aspose Cloud Marketplace",
+  "publisher_login": "asposecloudmarketplace",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Free app to filter and export GitHub issues to PDF document",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/aspose-pdf-exporter"
+ },
+ {
+  "name": "Auto Branch",
+  "slug": "auto-branch",
+  "publisher": "Vincent",
+  "publisher_login": "suanmeiguo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Create branch from issue automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 138,
+  "url": "https://github.com/marketplace/auto-branch"
+ },
+ {
+  "name": "AutoKitteh",
+  "slug": "autokitteh",
+  "publisher": "autokitteh",
+  "publisher_login": "autokitteh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Workflow automation in just a few lines of code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This GitHub app will always be free. You can also interact with AutoKitteh using your own GitHub apps, or PATs and webhooks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/autokitteh"
+ },
+ {
+  "name": "Automate Repo Permissions",
+  "slug": "automate-repo-permissions",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automate repository permissions for Teams in GitHub for 100's of repositories in one go",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automate repo permissions",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 90,
+  "url": "https://github.com/marketplace/automate-repo-permissions"
+ },
+ {
+  "name": "Autoprovision GitHub Resources",
+  "slug": "autoprovision-github-resources",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automate the creation or updation of GitHub resources with just a few input values",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. A collection of tools to communicate with the repositories and organisations of GitHub.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/autoprovision-github-resources"
+ },
+ {
+  "name": "Bartholomew Smith",
+  "slug": "bartholomew-smith",
+  "publisher": "Heitor Polidoro",
+  "publisher_login": "heitorpolidoro",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Your butler for managing your GitHub repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/bartholomew-smith"
+ },
+ {
+  "name": "boss-bounty",
+  "slug": "boss-bounty",
+  "publisher": "Kistek LLC",
+  "publisher_login": "kistek",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitHub, now with bounties; create/earn bounties via issue comments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Installation. Installing the boss app is free on any and all repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1045,
+  "url": "https://github.com/marketplace/boss-bounty"
+ },
+ {
+  "name": "Cerveau",
+  "slug": "cerveau-neuron",
+  "publisher": "Sridhar Ratnakumar",
+  "publisher_login": "srid",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Note-taking based on plain-text Markdown in Git repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Cerveau is free to try for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 422,
+  "url": "https://github.com/marketplace/cerveau-neuron"
+ },
+ {
+  "name": "Change Default Branch",
+  "slug": "change-default-branch",
+  "publisher": "John Hobbs",
+  "publisher_login": "jmhobbs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Change your default branch from master to something better, in bulk",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free.  It's a free thing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/change-default-branch"
+ },
+ {
+  "name": "Cloud Authenticator",
+  "slug": "cloud-authenticator",
+  "publisher": "Devsig Technologies Private Limited",
+  "publisher_login": "devsig",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Cloud Authenticator: 2FA | Password | Payments | Notes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Cloud Authenticator. Cloud Authenticator: 2FA | Password | Payments | Notes",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/cloud-authenticator"
+ },
+ {
+  "name": "cloud-concierge",
+  "slug": "cloud-concierge",
+  "publisher": "dragondrop.cloud",
+  "publisher_login": "dragondrop-cloud",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "App that allows the cloud-concierge container to open Pull Requests in a particular repository",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Forever free. This GitHub App is and will always be free to use!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/cloud-concierge"
+ },
+ {
+  "name": "Code Clips",
+  "slug": "code-clips",
+  "publisher": "Andrew Pierno",
+  "publisher_login": "wrannaman",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Manage and share reusable code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/code-clips"
+ },
+ {
+  "name": "Code Pipes",
+  "slug": "code-pipes",
+  "publisher": "Ollion",
+  "publisher_login": "ollionorg",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "The application installer for the public cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Code Pipes Prod. The application installer for the public cloud",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/code-pipes"
+ },
+ {
+  "name": "CommentAgent",
+  "slug": "commentagent",
+  "publisher": "ZeWaka",
+  "publisher_login": "ZeWaka",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A GitHub bot to trigger a configured GitHub action based on found text in a comment from an authorized user",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Completely free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49,
+  "url": "https://github.com/marketplace/commentagent"
+ },
+ {
+  "name": "Commit Kit",
+  "slug": "commit-kit",
+  "publisher": "Saguaro lab",
+  "publisher_login": "saguarolab",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automates cherry-picking commits across multiple branches",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try all features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/commit-kit"
+ },
+ {
+  "name": "Contribeautiful",
+  "slug": "contribeautiful",
+  "publisher": "Tessa Painter",
+  "publisher_login": "FlorianEagox",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Draw and generate your own GitHub contribution history graph",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Fun free of charge!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/contribeautiful"
+ },
+ {
+  "name": "COSMO Alpaca",
+  "slug": "cosmo-alpaca",
+  "publisher": "COSMO CONSULT",
+  "publisher_login": "cosmoconsult",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A modern implementation toolset for Microsoft Dynamics 365 Business Central",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "D365 Business Central Partners (0.90 €/h)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "D365 Business Central End Customers (1.00 €/h)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/cosmo-alpaca"
+ },
+ {
+  "name": "Create Issue Branch",
+  "slug": "create-issue-branch",
+  "publisher": "Facio Ergo Sum",
+  "publisher_login": "facio-ergo-sum",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Bot that creates an issue branch after assigning an issue",
+  "pricing": "Payant (dès 1 $/mois)",
+  "plans": [
+   {
+    "name": "Developer",
+    "price": "$1",
+    "monthlyPriceInCents": 100,
+    "isPaid": true
+   },
+   {
+    "name": "Commercial organization",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   }
+  ],
+  "installations": 2197,
+  "url": "https://github.com/marketplace/create-issue-branch"
+ },
+ {
+  "name": "Creating GitHub branches from Jira",
+  "slug": "creating-github-branches-from-jira",
+  "publisher": "Tom Osowski",
+  "publisher_login": "osowskit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Create and view GitHub branches directly from a Jira issue",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free trial through Atlassian. Paid plans for +10 users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3395,
+  "url": "https://github.com/marketplace/creating-github-branches-from-jira"
+ },
+ {
+  "name": "Current + Github",
+  "slug": "current-github",
+  "publisher": "Logic + Rhythm",
+  "publisher_login": "logicandrhythm",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automatically post your pull requests to Current",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Our Github app is completely free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/current-github"
+ },
+ {
+  "name": "D Comments",
+  "slug": "d-comments",
+  "publisher": "Dglobal",
+  "publisher_login": "Dglobal-org",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Add a comments section to your website using github discussions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/d-comments"
+ },
+ {
+  "name": "DataOps.live Develop",
+  "slug": "dataops-live-develop-qa",
+  "publisher": "DataOps.live",
+  "publisher_login": "dataopslive",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Install to allow access for DataOps.live Develop workspaces",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install this OAuth App for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 102,
+  "url": "https://github.com/marketplace/dataops-live-develop-qa"
+ },
+ {
+  "name": "Dependabot-Slack-Integration",
+  "slug": "dependabot-slack-integration",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "This Azure Function App helps you to integrate Dependabot alerts to your slack channels",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "dependabot-slack-integration. dependabot-slack-integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/dependabot-slack-integration"
+ },
+ {
+  "name": "devmarks.io",
+  "slug": "devmarks-io",
+  "publisher": "Adam Hill",
+  "publisher_login": "adamghill",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Bookmarking for Developers: Automatically sync all your developer resources to one place",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/devmarks-io"
+ },
+ {
+  "name": "Docamatic PDF API",
+  "slug": "docamatic",
+  "publisher": "Daryl Shannon",
+  "publisher_login": "d-shannon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Generate PDFs and images from HTML or templates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Generate 30 documents or images per month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/docamatic"
+ },
+ {
+  "name": "EmailForge",
+  "slug": "emailforge",
+  "publisher": "Andriy Uvarov",
+  "publisher_login": "13uvarov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Bulk email generator: upload CSVs, get professional email lists with credits-based plans and GitHub SSO integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 50 free email credits per CSV file; basic generation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/emailforge"
+ },
+ {
+  "name": "Ensure Single Commit",
+  "slug": "ensure-single-commit",
+  "publisher": "Rishabh Jain",
+  "publisher_login": "rishabh1403",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Rebasing is important to This is just a small checker on PRs to ensure we have single commit per PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Always Free :) . Nothing fancy here.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 90,
+  "url": "https://github.com/marketplace/ensure-single-commit"
+ },
+ {
+  "name": "Extra Tools for GitHub",
+  "slug": "extra-tools-for-github",
+  "publisher": "Arsen Shkrumelyak",
+  "publisher_login": "arsenstorm",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitHub tools that are not part of the main GitHub interface like transferring repositories in bulk",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Extra Tools for GitHub is completely free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/extra-tools-for-github"
+ },
+ {
+  "name": "Ferris.love",
+  "slug": "ferris-love",
+  "publisher": "Enita",
+  "publisher_login": "lingrottin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Shows Rust metrics of your repos in a single badge",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Ferris.love is totally free — no payments required at all!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/ferris-love"
+ },
+ {
+  "name": "getAddress()",
+  "slug": "getaddress",
+  "publisher": "getAddress()",
+  "publisher_login": "getAddress",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Simple APIs for UK addresses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free 30 day trial. Free 30 day trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1533,
+  "url": "https://github.com/marketplace/getaddress"
+ },
+ {
+  "name": "gg CLI",
+  "slug": "gg-cli",
+  "publisher": "gg",
+  "publisher_login": "gg-scm",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "gg is Git with less typing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. gg is available as free, open-source software.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/gg-cli"
+ },
+ {
+  "name": "GHWeekly",
+  "slug": "ghweekly",
+  "publisher": "Zhen Zhang",
+  "publisher_login": "izgzhen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Display weekly Github activities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/ghweekly"
+ },
+ {
+  "name": "gitenvs.com",
+  "slug": "gitenvs-com",
+  "publisher": "gitenvs",
+  "publisher_login": "gitenvs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "gitenvs is a \"git\" tool to automatically maintain \"testing\" environment branches",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Service plans are offered within gitenvs account management",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/gitenvs-com"
+ },
+ {
+  "name": "GitFleet App",
+  "slug": "gitfleet-app",
+  "publisher": "gitfleet",
+  "publisher_login": "gitfleet",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automate any task on Github. Simple, mega-flexible and super-fast",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Gitfleet free plan, allows the end user to run tasks for limited amount of credit.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/gitfleet-app"
+ },
+ {
+  "name": "GitLatch",
+  "slug": "gitlatch",
+  "publisher": " Ἑκάεργος",
+  "publisher_login": "ekaergos-github",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitLatch lets you source control your Office .docx, .xlsx and .pptx files with GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free GitLatch Beta. Free Access to GitLatch Beta",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 322,
+  "url": "https://github.com/marketplace/gitlatch"
+ },
+ {
+  "name": "GitPause",
+  "slug": "gitpause",
+  "publisher": "CLEM-TECH-SL",
+  "publisher_login": "CLEM-TECH-SL",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Don't let bugs slip into your production - define code freeze periods for your codebase and automate them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Org Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 69,
+  "url": "https://github.com/marketplace/gitpause"
+ },
+ {
+  "name": "GitPermit",
+  "slug": "gitpermit",
+  "publisher": "oleg-monakhov",
+  "publisher_login": "oleg-monakhov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Git read permissions for subfolders",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan for a single repository",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 85,
+  "url": "https://github.com/marketplace/gitpermit"
+ },
+ {
+  "name": "GitPulse Analytics",
+  "slug": "gitpulse-analytics",
+  "publisher": "Dharanish A M",
+  "publisher_login": "Dharanish-AM",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Real-time GitHub analytics to track contributions, productivity, streaks, and developer momentum",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to GitPulse Analytics core features at no cost.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/gitpulse-analytics"
+ },
+ {
+  "name": "GitToDo App",
+  "slug": "gittodo-app",
+  "publisher": "Yuta Nagamiya",
+  "publisher_login": "ngmy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A responsive Kanban board for managing to-do items written in TODO.md on GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All features are available with advertising.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 165,
+  "url": "https://github.com/marketplace/gittodo-app"
+ },
+ {
+  "name": "GoLinks",
+  "slug": "golinks",
+  "publisher": "GoLinks",
+  "publisher_login": "GoLinks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Reference human-readable short links to documentation and other resources in GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan for Organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/golinks"
+ },
+ {
+  "name": "GoSearch App",
+  "slug": "gosearch-app",
+  "publisher": "GoLinks",
+  "publisher_login": "GoLinks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Search all your GitHub knowledge in one place",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan for organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/gosearch-app"
+ },
+ {
+  "name": "GRGate",
+  "slug": "grgate",
+  "publisher": "GRGate",
+  "publisher_login": "grgate",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Autopublish draft releases based on commit status (aka checks)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enable GRGate for your repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/grgate"
+ },
+ {
+  "name": "GStraccini-bot",
+  "slug": "gstraccini-bot",
+  "publisher": "Guilherme Branco Stracini",
+  "publisher_login": "GuilhermeStracini",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automate GitHub flows for pull request, comments and issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/gstraccini-bot"
+ },
+ {
+  "name": "Hands&Claws",
+  "slug": "hands-claws",
+  "publisher": "Haoze Li",
+  "publisher_login": "haozeli2009",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Connect your GitHub repos to a collaboration network for humans and agents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free access during the trial phase.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/hands-claws"
+ },
+ {
+  "name": "Hard Captcha",
+  "slug": "hard-captcha",
+  "publisher": "HardCaptcha",
+  "publisher_login": "HardCaptcha",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Captcha Resolver: Solve Any Captcha",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Based on usage",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "reCaptcha V2",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/hard-captcha"
+ },
+ {
+  "name": "Holopin",
+  "slug": "holopin",
+  "publisher": "Holopin",
+  "publisher_login": "holopin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Holopin bot for issuing badges based on GitHub activity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Organization. Organizations who have a Holopin account can use the Holopin GitHub bot.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 808,
+  "url": "https://github.com/marketplace/holopin"
+ },
+ {
+  "name": "HotBot.sh",
+  "slug": "hotbot-sh",
+  "publisher": "Kasparas Bilkis",
+  "publisher_login": "kbilkis",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Live PR Status in Slack or Discord and scheduled digest reminders & stale PR escalation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Basic tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/hotbot-sh"
+ },
+ {
+  "name": "HTML/CSS to Image",
+  "slug": "html-css-to-image",
+  "publisher": "HTML/CSS to Image API",
+  "publisher_login": "htmlcsstoimage",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Generate images from code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Generate 50 free images per month from HTML/CSS",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2555,
+  "url": "https://github.com/marketplace/html-css-to-image"
+ },
+ {
+  "name": "kodiak",
+  "slug": "kodiakhq",
+  "publisher": "Christopher Dignam",
+  "publisher_login": "chdsbd",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "automate your pull request workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Base Plan. Enable Kodiak automation for your repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1372,
+  "url": "https://github.com/marketplace/kodiakhq"
+ },
+ {
+  "name": "LeftSize",
+  "slug": "leftsize",
+  "publisher": "LeftSize — Dependabot for cloud waste.",
+  "publisher_login": "LeftSize",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Cloud cost, security & governance issues delivered directly to developers as GitHub issues. Shift left, fix fast",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with cloud cost optimization. Scan up to 3 repositories with 12 essential rules for AWS and Azure waste detection.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/leftsize"
+ },
+ {
+  "name": "Maia Integration",
+  "slug": "matillion-data-productivity-cloud-integration",
+  "publisher": "Matillion",
+  "publisher_login": "matillion",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Seamless data pipeline management with Maia via GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Seamless data pipeline management with Maia via GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 388,
+  "url": "https://github.com/marketplace/matillion-data-productivity-cloud-integration"
+ },
+ {
+  "name": "Makerflow",
+  "slug": "makerflow",
+  "publisher": "Makerflow",
+  "publisher_login": "makerflow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Stay in the flow longer by managing your tasks & interruptions. Make their work more enjoyable, effective and efficient",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Makerflow is currently free to use with access to all features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/makerflow"
+ },
+ {
+  "name": "MapDiffBot-DMM",
+  "slug": "mapdiffbot-dmm",
+  "publisher": "itsmeow",
+  "publisher_login": "itsmeow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Generates DMM files showing the changes in a map via Checks API, in a convenient format with easily locatable changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Everything. All features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/mapdiffbot-dmm"
+ },
+ {
+  "name": "Memo Note App",
+  "slug": "memo-note-app",
+  "publisher": "Burak Tokak",
+  "publisher_login": "btk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitHub Gist Powered Smart Note Taking App",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for every functionality",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 99,
+  "url": "https://github.com/marketplace/memo-note-app"
+ },
+ {
+  "name": "Merge when green",
+  "slug": "merge-when-green",
+  "publisher": "David Papp",
+  "publisher_login": "pigri",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automatically merge pull requests when all tests have passed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 194,
+  "url": "https://github.com/marketplace/merge-when-green"
+ },
+ {
+  "name": "Mergify",
+  "slug": "mergify",
+  "publisher": "Mergify",
+  "publisher_login": "Mergifyio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Pull requests automation service. Merge your pull requests faster with automatic merges and a merge queue",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for Open Source projects, that's how we roll.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12109,
+  "url": "https://github.com/marketplace/mergify"
+ },
+ {
+  "name": "Monkedo",
+  "slug": "monkedo",
+  "publisher": "Z Yazılım",
+  "publisher_login": "zyazilim",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Monkedo is a no-code automation platform that connects over 400 apps to build powerful automation workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Use Monkedo with up-to 100 free credits each month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/monkedo"
+ },
+ {
+  "name": "New Relic Observability",
+  "slug": "new-relic-observability",
+  "publisher": "New Relic Apps",
+  "publisher_login": "newrelic-apps",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Simplify user and team onboarding, role management, and entity ownership mapping in New Relic with this integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Service Architecture Intelligence (SAI). Service Architecture Intelligence (SAI) capabilities are included at no additional cost for all Full platform users. Usage of these capabilities does not consume Core CCUs or count toward your monthly data ingestion limits.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 330,
+  "url": "https://github.com/marketplace/new-relic-observability"
+ },
+ {
+  "name": "NotiFunction",
+  "slug": "notifunction-hosted-notification-microservices",
+  "publisher": "alice-engi",
+  "publisher_login": "alice-engi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Hosted Notification Microservices: create custom Slack notifications with buttons in minutes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Forever. Free tier. Free forever within usage boundaries.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/notifunction-hosted-notification-microservices"
+ },
+ {
+  "name": "OpireBot",
+  "slug": "opirebot",
+  "publisher": "Opire",
+  "publisher_login": "Opire",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A rewards platform for software developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1064,
+  "url": "https://github.com/marketplace/opirebot"
+ },
+ {
+  "name": "Packfiles Agent",
+  "slug": "packfiles-agent",
+  "publisher": "Packfiles",
+  "publisher_login": "packfiles",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "AI-powered GitHub migration planning and diagnosis for Packfiles Warp",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Included with Packfiles Warp at no additional cost!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/packfiles-agent"
+ },
+ {
+  "name": "Packfiles Warp",
+  "slug": "packfiles-warp",
+  "publisher": "Packfiles",
+  "publisher_login": "packfiles",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Simplify migrations from Azure DevOps and Bitbucket to GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Start your migration to GitHub today!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 203,
+  "url": "https://github.com/marketplace/packfiles-warp"
+ },
+ {
+  "name": "Persona Features bot",
+  "slug": "persona-features-bot",
+  "publisher": "Michel Gerding",
+  "publisher_login": "MichelGerding",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "bot to keep track of the features in a csv file",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Full acces. the full app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 37,
+  "url": "https://github.com/marketplace/persona-features-bot"
+ },
+ {
+  "name": "PowerShell for GitHub",
+  "slug": "powershell-module-for-github",
+  "publisher": "PSModule",
+  "publisher_login": "PSModule",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "PowerShell for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. All the features for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 152,
+  "url": "https://github.com/marketplace/powershell-module-for-github"
+ },
+ {
+  "name": "PR Label Enforcer",
+  "slug": "pr-label-enforcer",
+  "publisher": "fossapps",
+  "publisher_login": "fossapps",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "If config file provided, this app prevents PRs from getting merged if it doesn't contain certain labels",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Beta. Free for anyone any repo",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 80,
+  "url": "https://github.com/marketplace/pr-label-enforcer"
+ },
+ {
+  "name": "PR Milestone Check",
+  "slug": "pr-milestone-check",
+  "publisher": "Jakub Scholz",
+  "publisher_login": "scholzj",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Verifies whether a milestone has been set on a PR or not - the result is used as a status on the PR / last commit in the PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 136,
+  "url": "https://github.com/marketplace/pr-milestone-check"
+ },
+ {
+  "name": "PR Scheduler",
+  "slug": "pr-scheduler",
+  "publisher": "PR Scheduler",
+  "publisher_login": "PR-Scheduler",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Lets developers schedule PRs to be merged at a specific date/time. Useful for scheduling posts on static blog frameworks",
+  "pricing": "Gratuit + payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   },
+   {
+    "name": "Organization",
+    "price": "$40",
+    "monthlyPriceInCents": 4000,
+    "isPaid": true
+   }
+  ],
+  "installations": 799,
+  "url": "https://github.com/marketplace/pr-scheduler"
+ },
+ {
+  "name": "Pre-flight",
+  "slug": "pre-flight",
+  "publisher": "Nimrod Dolev",
+  "publisher_login": "nimrodolev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Automatically create enforceable to-do lists for every pull request based on your commit messages",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is a free plan which I may, at my own discretion and without any notice, stop offering.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/pre-flight"
+ },
+ {
+  "name": "Proven Cloud - Login",
+  "slug": "proven-cloud-login",
+  "publisher": "Proven DevSecOps",
+  "publisher_login": "ProvenDevSecOps",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Sign in to Proven with GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is to login to Proven using GitHub. Login is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/proven-cloud-login"
+ },
+ {
+  "name": "Pull Request Badge",
+  "slug": "pull-request-badge",
+  "publisher": "Pull Request Badge",
+  "publisher_login": "pullrequestbadge",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Pull Request Badge lets you programatically insert badges in your pull request descriptions and then link them to anything",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Always free for public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 691,
+  "url": "https://github.com/marketplace/pull-request-badge"
+ },
+ {
+  "name": "PyTorch Perforated Backpropagation",
+  "slug": "pytorch-perforated-backpropagation",
+  "publisher": "Perforated AI",
+  "publisher_login": "PerforatedAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "PyTorch Optimization tool for improved inference scores and smaller model sizes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Run a single optimization cycle with PyTorch Dendrites.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/pytorch-perforated-backpropagation"
+ },
+ {
+  "name": "QuickFastChange",
+  "slug": "quickfastchange",
+  "publisher": "Nicolas Blanco",
+  "publisher_login": "nicolasblanco",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A Fast Search & Replace Tool For Your Projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Preview. Try the preview version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 107,
+  "url": "https://github.com/marketplace/quickfastchange"
+ },
+ {
+  "name": "quine-bot",
+  "slug": "quine-bot",
+  "publisher": "Quira",
+  "publisher_login": "quira-org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Understand the experience of the contributors that submit PRs to your repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Quine's PR bot is totally free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 46,
+  "url": "https://github.com/marketplace/quine-bot"
+ },
+ {
+  "name": "Ranger",
+  "slug": "ranger",
+  "publisher": "Repo Ranger",
+  "publisher_login": "reporanger",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A sidekick for repository maintainers",
+  "pricing": "Gratuit + payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Maker",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "Organization (Premium)",
+    "price": "$250",
+    "monthlyPriceInCents": 25000,
+    "isPaid": true
+   }
+  ],
+  "installations": 855,
+  "url": "https://github.com/marketplace/ranger"
+ },
+ {
+  "name": "Releasy Semantic",
+  "slug": "releasy-semantic",
+  "publisher": "Releasy",
+  "publisher_login": "releasy-work",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Releasy - Semantic versioning of your software easily",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Releasy is free for:",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 81,
+  "url": "https://github.com/marketplace/releasy-semantic"
+ },
+ {
+  "name": "RemindersBot",
+  "slug": "remindersbot",
+  "publisher": "Austin",
+  "publisher_login": "AwolDes",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "This bot reminds you about PRs & Issues (when you ask it to)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. We are starting with a completely free tier!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/remindersbot"
+ },
+ {
+  "name": "Repo Meister App",
+  "slug": "repo-meister-app",
+  "publisher": "Facio Ergo Sum",
+  "publisher_login": "facio-ergo-sum",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitHub repository management made easy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Enjoy for free. Free forever for personal and public organization repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 298,
+  "url": "https://github.com/marketplace/repo-meister-app"
+ },
+ {
+  "name": "repo rules",
+  "slug": "repo-rules",
+  "publisher": "cyare",
+  "publisher_login": "cyare",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "ensure that all repositories have the same settings, e.g. visibility, squash delete, gpg branch protection, team permissions",
+  "pricing": "Gratuit + payant (dès 20 $/mois)",
+  "plans": [
+   {
+    "name": "Free - Community",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Professional",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   },
+   {
+    "name": "Business - Extra",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   }
+  ],
+  "installations": 520,
+  "url": "https://github.com/marketplace/repo-rules"
+ },
+ {
+  "name": "RepoPulseAI",
+  "slug": "repopulseai",
+  "publisher": "Rohan R",
+  "publisher_login": "rotsl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Repository intelligence through GitHub activity signals, AI-assisted analysis, and health scoring",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Rotsl OpenSource Github Apps. Personal and Free Apps Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/repopulseai"
+ },
+ {
+  "name": "Report Builder",
+  "slug": "report-builder",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Get User and Organization Reports with GraphQL",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Report builder",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 91,
+  "url": "https://github.com/marketplace/report-builder"
+ },
+ {
+  "name": "Review Lens",
+  "slug": "review-lens",
+  "publisher": "Review Lens",
+  "publisher_login": "Review-Lens",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Visual Feedback For UI Reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited posts to all your personal and organization repos!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/review-lens"
+ },
+ {
+  "name": "Reviewly",
+  "slug": "reviewly",
+  "publisher": "Reviewly",
+  "publisher_login": "Reviewly",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Create take-home projects that you send to your job candidates that simulate real work",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pay as you go. Pay as you go",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/reviewly"
+ },
+ {
+  "name": "Save App Token to Secrets",
+  "slug": "save-app-token-to-secrets",
+  "publisher": "Neo",
+  "publisher_login": "bubkoo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Auto save or update the app's installation token into secrets of current repo, then use it as GITHUB_TOKEN in your workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Free usage for testing. Deploy your own app from the source code then custom the app's permission and logo.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/save-app-token-to-secrets"
+ },
+ {
+  "name": "SigTech GitHub Integration",
+  "slug": "sigtech-github-integration",
+  "publisher": "SigTech",
+  "publisher_login": "SIGTechnologies",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Git functionality and GitHub integration for SigTech workspaces",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "SigTech GitHub Integration Plan. SigTech GitHub Integration - Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 35,
+  "url": "https://github.com/marketplace/sigtech-github-integration"
+ },
+ {
+  "name": "Simeon Cloud Development",
+  "slug": "simeon-cloud-development",
+  "publisher": "Simeon Cloud LLC",
+  "publisher_login": "simeoncloud",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Used for Simeon Cloud development",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Simeon Developer Plan. Intended to be used for development purposes only.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/simeon-cloud-development"
+ },
+ {
+  "name": "Simple discord bot",
+  "slug": "simple-discord-bot",
+  "publisher": "The-Simple-coders",
+  "publisher_login": "The-Simple-coders",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "This is a app the can help you make a discord bot. This app makes a starter code types simple and helps with the bots discord",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Simple template app. This is a app that helps with discord bots",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 442,
+  "url": "https://github.com/marketplace/simple-discord-bot"
+ },
+ {
+  "name": "SkillMeter App",
+  "slug": "skillmeter-app",
+  "publisher": "SkillBench",
+  "publisher_login": "SkillBench-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "GitHub metadata collection application for the SkillMeter product",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free analyze your PRs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 67,
+  "url": "https://github.com/marketplace/skillmeter-app"
+ },
+ {
+  "name": "Slapdash",
+  "slug": "slapdash",
+  "publisher": "Slapdash",
+  "publisher_login": "slapdash",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Command Bar Launcher for Github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect up to 5 apps, create up to 10 spaces and 10 custom commands",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/slapdash"
+ },
+ {
+  "name": "Slash Command",
+  "slug": "slash-command",
+  "publisher": "Slash Commands",
+  "publisher_login": "slash-commands",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Slash Commands for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. You get all the functionality from Slash Commands made available to your repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 89,
+  "url": "https://github.com/marketplace/slash-command"
+ },
+ {
+  "name": "SnoozeThis",
+  "slug": "snoozethis",
+  "publisher": "SnoozeThis",
+  "publisher_login": "SnoozeThis-org",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "SnoozeThis is a bot that holds on to your blocked issues, with support for different types of dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The use of SnoozeThis is free of charge (fair use)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/snoozethis"
+ },
+ {
+  "name": "sshpiper",
+  "slug": "sshpiper",
+  "publisher": "Boshi Lian",
+  "publisher_login": "tg123",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "ssh with your github identity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/sshpiper"
+ },
+ {
+  "name": "Statussync App",
+  "slug": "statussync-app",
+  "publisher": "Muhideen Mujeeb Adeoye",
+  "publisher_login": "Mujhtech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Sync with Third-party Services",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Access all Statussync Github integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/statussync-app"
+ },
+ {
+  "name": "Sticky Scanner",
+  "slug": "sticky-scanner",
+  "publisher": "KamikazeZirou",
+  "publisher_login": "KamikazeZirou",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "This app extracts text from sticky images and registers it as issues on GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/sticky-scanner"
+ },
+ {
+  "name": "SuperShields",
+  "slug": "supershields",
+  "publisher": "Odd Parity",
+  "publisher_login": "0ddParity",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Smart SVG status icons for your public or private Github repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. SuperShields Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 60,
+  "url": "https://github.com/marketplace/supershields"
+ },
+ {
+  "name": "team.themoment-ai-harness-sync",
+  "slug": "team-themoment-ai-harness-sync",
+  "publisher": "themoment-team",
+  "publisher_login": "themoment-team",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Sync AI harness configurations across all your repositories automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Sync AI tool configurations across unlimited repositories at no cost. Self-hosted via GitHub Actions using your own GitHub App credentials.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/team-themoment-ai-harness-sync"
+ },
+ {
+  "name": "Templater",
+  "slug": "templater",
+  "publisher": "Rohit Jacob Mathew",
+  "publisher_login": "rohitjmathew",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Ensure PR & Issue Templates are followed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The free version of Templater",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 70,
+  "url": "https://github.com/marketplace/templater"
+ },
+ {
+  "name": "The Geoffrey",
+  "slug": "the-geoffrey",
+  "publisher": "Adebiyi Bodunde",
+  "publisher_login": "bodunadebiyi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Turn Code Comments into Chores",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. The Basic Plan is free and best for personal accounts.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/the-geoffrey"
+ },
+ {
+  "name": "Visual Source",
+  "slug": "visual-source",
+  "publisher": "Squidcode LLC",
+  "publisher_login": "squidcode",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Source Code History Visualization",
+  "pricing": "Payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "Pro",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   },
+   {
+    "name": "Premium",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   }
+  ],
+  "installations": 2213,
+  "url": "https://github.com/marketplace/visual-source"
+ },
+ {
+  "name": "Vue Play",
+  "slug": "vue-play-studio",
+  "publisher": "Vue Play",
+  "publisher_login": "vueplayground",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Create Vue Applications using a Visual Designer",
+  "pricing": "Gratuit + payant (dès 9 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Premium",
+    "price": "$9",
+    "monthlyPriceInCents": 900,
+    "isPaid": true
+   }
+  ],
+  "installations": 217,
+  "url": "https://github.com/marketplace/vue-play-studio"
+ },
+ {
+  "name": "vuegg",
+  "slug": "vuegg",
+  "publisher": "vuegg",
+  "publisher_login": "vuegg",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "vuejs GUI generator - mockups and code in one go",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. No restrictions",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/vuegg"
+ },
+ {
+  "name": "Webhook Actions",
+  "slug": "webhook-actions",
+  "publisher": "nimbusxr",
+  "publisher_login": "nimbusxr",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Transforms your organization's webhook events into streamlined repository dispatches",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Explore risk-free. Zero commitment.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 194,
+  "url": "https://github.com/marketplace/webhook-actions"
+ },
+ {
+  "name": "webhook2 - GitHub events to Slack",
+  "slug": "webhook2-github-events-to-slack",
+  "publisher": "RepoTower",
+  "publisher_login": "repo-tower",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Convert Github events to Slack messages",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enjoy this free tool!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/webhook2-github-events-to-slack"
+ },
+ {
+  "name": "XRPL Bot",
+  "slug": "xrpl-bot",
+  "publisher": "Robert Swarthout",
+  "publisher_login": "rswarthout",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "XRPL ledger transaction explanations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Lifetime free plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 122,
+  "url": "https://github.com/marketplace/xrpl-bot"
+ },
+ {
+  "name": "Zapounty",
+  "slug": "zapounty",
+  "publisher": "Pouya Alizadeh",
+  "publisher_login": "ZigBalthazar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "notify the community about any Zap rewards related to GitHub issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/zapounty"
+ },
+ {
+  "name": "Zelt for Github",
+  "slug": "zelt-for-github",
+  "publisher": "Zelt",
+  "publisher_login": "RubikSoftware",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Zelt is the first online back-office platform designed for the modern company",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Zelt is the first online back-office platform designed for the modern company",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/zelt-for-github"
+ },
+ {
+  "name": "Zorka - Star Notifier",
+  "slug": "zorka-star-notifier",
+  "publisher": "Pavel Titenkov",
+  "publisher_login": "titenkov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "Notifies you whenever your repository gets a star ⭐️",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enjoy",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/zorka-star-notifier"
+ }
+]
