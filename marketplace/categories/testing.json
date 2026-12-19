@@ -1,0 +1,1298 @@
+[
+ {
+  "name": "Benchify (YC S24)",
+  "slug": "benchify-yc-s24",
+  "publisher": "Benchify",
+  "publisher_login": "Benchify",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Next-gen automated software testing for Python",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Our basic plan with capped usage and limited coverage.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 62,
+  "url": "https://github.com/marketplace/benchify-yc-s24"
+ },
+ {
+  "name": "Bunnyshell",
+  "slug": "bunnyshell",
+  "publisher": "Bunnyshell",
+  "publisher_login": "bunnyshell",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Bunnyshell automates production-like environments for each pull request, enhancing testing and feedback efficiency for devs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 761,
+  "url": "https://github.com/marketplace/bunnyshell"
+ },
+ {
+  "name": "CUE Unity",
+  "slug": "cue-unity",
+  "publisher": "CUE Labs",
+  "publisher_login": "cue-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "A regression and performance testing framework which tests CUE releases against a large corpus of code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Register your project with Unity at no cost.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/cue-unity"
+ },
+ {
+  "name": "Cypress Image Diff",
+  "slug": "cypress-image-diff",
+  "publisher": "KienHT",
+  "publisher_login": "kien-ht",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Free visual testing tool that provides a comprehensive overview of differences in appearance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enjoy all features at zero cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/cypress-image-diff"
+ },
+ {
+  "name": "Deeptest for GitHub",
+  "slug": "deeptest-for-github",
+  "publisher": "Deeptune",
+  "publisher_login": "deeptuneai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "End to end automated visual regression testing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "GitHub CI Plan (free). Free support for deeptest on GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/deeptest-for-github"
+ },
+ {
+  "name": "Disbug.io",
+  "slug": "disbug-io",
+  "publisher": "Aswin Kumar K P",
+  "publisher_login": "aswinkp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Report and fix bugs remarkably faster by adding 10x clarity to bug reports",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic free trial. Ideal for startups and small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/disbug-io"
+ },
+ {
+  "name": "FixSense - AI CI Failure Analysis & Auto-Fix  ",
+  "slug": "fixsense-ai-ci-failure-analysis-auto-fix",
+  "publisher": "CopilotMe",
+  "publisher_login": "CopilotMe",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "AI analyzes your Playwright & Cypress CI failures, explains root causes, scores flakiness, and auto-fixes failing tests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FixSense Free. AI-powered CI failure analysis with 350 analyses/mo, 3 auto-fix PRs, and 7-day data retention.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/fixsense-ai-ci-failure-analysis-auto-fix"
+ },
+ {
+  "name": "flakiness.io",
+  "slug": "flakiness-io",
+  "publisher": "flakiness.io",
+  "publisher_login": "flakiness",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Test analytics for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/flakiness-io"
+ },
+ {
+  "name": "FlakyTest.dev",
+  "slug": "flakytest-dev",
+  "publisher": "FlakyTest.dev",
+  "publisher_login": "FlakyTestDev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Improve the reliability of your tests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source ❤️",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Business",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/flakytest-dev"
+ },
+ {
+  "name": "FlowUI",
+  "slug": "flowui",
+  "publisher": "FlowUI",
+  "publisher_login": "FlowUI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Builds and runs mobile UI Automation non-flaky tests. Specially designed for QA",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community Edition. This version is free everyone. It's our way of giving back to the Open Source community.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 352,
+  "url": "https://github.com/marketplace/flowui"
+ },
+ {
+  "name": "FuseDrill",
+  "slug": "fusedrill",
+  "publisher": "FuseDrill",
+  "publisher_login": "fusedrill",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Automatic fuzzing/simulation testing for OpenAPIs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open source. Free for open source accounts.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/fusedrill"
+ },
+ {
+  "name": "Gaffer.sh",
+  "slug": "gaffer-sh",
+  "publisher": "gaffer.sh",
+  "publisher_login": "gaffer-sh",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Simple Test Report Hosting",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/gaffer-sh"
+ },
+ {
+  "name": "Get Snappy",
+  "slug": "get-snappy",
+  "publisher": "Get Snappy",
+  "publisher_login": "get-snappy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Visual Regression testing for web applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Get Snappy integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/get-snappy"
+ },
+ {
+  "name": "gobencher",
+  "slug": "gobencher",
+  "publisher": "orijtech",
+  "publisher_login": "orijtech",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Continuous benchmarking for the Go programming language",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Continuous benchmarking for your Go repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 97,
+  "url": "https://github.com/marketplace/gobencher"
+ },
+ {
+  "name": "Issue Embed",
+  "slug": "issue-embed",
+  "publisher": "Issue Embed",
+  "publisher_login": "issue-embed",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Collect bugs and feedback directly from your website's visitors straight into your repository's Github Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic Plan. Ideal for personal projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 144,
+  "url": "https://github.com/marketplace/issue-embed"
+ },
+ {
+  "name": "Ito Code Review that Runs Your Code.",
+  "slug": "ito-behavioral-testing-for-every-pull-request",
+  "publisher": "Ito",
+  "publisher_login": "heyito",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "AI Code Review that runs your code and tests runtime behavior, with evidence",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. 1 Week Free Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1039,
+  "url": "https://github.com/marketplace/ito-behavioral-testing-for-every-pull-request"
+ },
+ {
+  "name": "Kaizen Bot",
+  "slug": "kaizen-bot",
+  "publisher": "BrowserAI",
+  "publisher_login": "Cloud-Code-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Find all bugs and fix them using kaizen",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get Started for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 200,
+  "url": "https://github.com/marketplace/kaizen-bot"
+ },
+ {
+  "name": "Kiwi TCMS",
+  "slug": "kiwi-tcms",
+  "publisher": "Kiwi TCMS",
+  "publisher_login": "kiwitcms",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Open source test management system with over 2M downloads",
+  "pricing": "Gratuit + payant (dès 35 $/mois)",
+  "plans": [
+   {
+    "name": "FREE Public Tenant",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Self Support",
+    "price": "$35",
+    "monthlyPriceInCents": 3500,
+    "isPaid": true
+   },
+   {
+    "name": "Private Tenant",
+    "price": "$150",
+    "monthlyPriceInCents": 15000,
+    "isPaid": true
+   }
+  ],
+  "installations": 791,
+  "url": "https://github.com/marketplace/kiwi-tcms"
+ },
+ {
+  "name": "mabl bot",
+  "slug": "mabl-bot",
+  "publisher": "mabl",
+  "publisher_login": "mablhq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Intelligent end-to-end application testing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. See mabl web app to configure billing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 475,
+  "url": "https://github.com/marketplace/mabl-bot"
+ },
+ {
+  "name": "Meeshkan",
+  "slug": "meeshkan",
+  "publisher": "Meeshkan",
+  "publisher_login": "meeshkan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Meeshkan automatically writes, executes, and reports on a collection of tests to squash bugs and improve your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. Our forever-free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 74,
+  "url": "https://github.com/marketplace/meeshkan"
+ },
+ {
+  "name": "PLT Hardware CI",
+  "slug": "plt-hardware-ci",
+  "publisher": "Blue Clover Devices",
+  "publisher_login": "bcdevices",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Continuous Integration for your hardware products",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PLTcloud Pilot. PLTcloud Pilot subscription is free for one user and one project",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/plt-hardware-ci"
+ },
+ {
+  "name": "Pull Dog",
+  "slug": "pull-dog",
+  "publisher": "Mathias Lykkegaard Lorenzen",
+  "publisher_login": "ffMathy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Automatic Docker Compose based test environments for your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Pull Dog is free per default. If you want to run more test environments at a time, or need more powerful hardware, there's a small price tag.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 131,
+  "url": "https://github.com/marketplace/pull-dog"
+ },
+ {
+  "name": "QaOnFire",
+  "slug": "qaonfire",
+  "publisher": "Radu Ghetu",
+  "publisher_login": "rghetu283",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "QaOnFire generates AI QA reports on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Up to 5 pull requests per month. Perfect for personal projects and trying out QAOnFire.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/qaonfire"
+ },
+ {
+  "name": "Qase TestOps",
+  "slug": "qase-testops",
+  "publisher": "Qase TMS",
+  "publisher_login": "qase-tms",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Qase.io is cloud test case management platform built for QA and Dev teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. GitHub app for Qase is free for all users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1664,
+  "url": "https://github.com/marketplace/qase-testops"
+ },
+ {
+  "name": "ReportPortal.io - AI-powered test automation reporting",
+  "slug": "reportportal-io-ai-powered-test-automation-reporting",
+  "publisher": "ReportPortal",
+  "publisher_login": "reportportal",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Open Source tool that uses Machine Learning to speed up the process to triage and determine why tests fail",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 595,
+  "url": "https://github.com/marketplace/reportportal-io-ai-powered-test-automation-reporting"
+ },
+ {
+  "name": "Run actions from comment",
+  "slug": "run-actions-from-comment",
+  "publisher": "shel",
+  "publisher_login": "afwn90cj93201nixr2e1re",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Allows to trigger specific action via comment",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 100,
+  "url": "https://github.com/marketplace/run-actions-from-comment"
+ },
+ {
+  "name": "SatoriCI",
+  "slug": "satorici",
+  "publisher": "Satori CI - Automated Testing",
+  "publisher_login": "satorici",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Automated testing of software and system to assert their behavior",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro Trial. Automatically test your software and systems",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/satorici"
+ },
+ {
+  "name": "Scope for GitHub",
+  "slug": "scope-for-github",
+  "publisher": "Undefined Labs",
+  "publisher_login": "undefinedlabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Scope turns tests into the insights you need to ship higher quality software more frequently",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free testing observability for public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 134,
+  "url": "https://github.com/marketplace/scope-for-github"
+ },
+ {
+  "name": "Test Check Publisher",
+  "slug": "test-check-publisher",
+  "publisher": "Gray",
+  "publisher_login": "j256",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Continuous integration unit test publisher for annotating commits with results using the checks API from 3rd party CI systems",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Donations appreciated but otherwise it's free. We have some infrastructure costs so please consider sponsoring but otherwise it's free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 60,
+  "url": "https://github.com/marketplace/test-check-publisher"
+ },
+ {
+  "name": "Testkit Labs",
+  "slug": "testkit-labs",
+  "publisher": "Testkit, Inc.",
+  "publisher_login": "testkit-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Supercharge your testing with codeless testing for your web applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. It's free to get started with Testkit - no credit card needed!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/testkit-labs"
+ },
+ {
+  "name": "TestLens App",
+  "slug": "testlens-app",
+  "publisher": "TestLens",
+  "publisher_login": "testlens-app",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Tame flaky tests before they disrupt your productivity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free (Open Source)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Trial (Organization)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/testlens-app"
+ },
+ {
+  "name": "TestQuality - Unified Test Management for GitHub",
+  "slug": "testquality",
+  "publisher": "BitModern Inc.",
+  "publisher_login": "BitModern",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Test Plan Driven QA Test Management for GitHub",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Free Test Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Private Repo Plan",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "TestQuality Team Plan - 10 Seat",
+    "price": "$90",
+    "monthlyPriceInCents": 9000,
+    "isPaid": true
+   }
+  ],
+  "installations": 402,
+  "url": "https://github.com/marketplace/testquality"
+ },
+ {
+  "name": "TestRecall",
+  "slug": "testrecall",
+  "publisher": "TestRecall",
+  "publisher_login": "TestRecall",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Analytics for your test suites. Use data to dive insight for your testing strategy,",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Get started with analyzing test results",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/testrecall"
+ },
+ {
+  "name": "Testspace.com",
+  "slug": "testspace-com",
+  "publisher": "Testspace.com",
+  "publisher_login": "testspace-com",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Every CI test result in one place, each failure tracked as New, Flaky or Consistent, and manual tests kept in your repo",
+  "pricing": "Gratuit + payant (dès 249 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Open",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Team",
+    "price": "$249",
+    "monthlyPriceInCents": 24900,
+    "isPaid": true
+   }
+  ],
+  "installations": 1116,
+  "url": "https://github.com/marketplace/testspace-com"
+ },
+ {
+  "name": "Trakr",
+  "slug": "trakr",
+  "publisher": "FFW Products",
+  "publisher_login": "products-ffw",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Cloud-based visual testing platform for website and web-apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use Trakr for free, on us!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 321,
+  "url": "https://github.com/marketplace/trakr"
+ },
+ {
+  "name": "unmock",
+  "slug": "unmock",
+  "publisher": "Unmock",
+  "publisher_login": "unmock",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Unmock helps you organize mocks (fixtures) for your HTTP(S) calls, speeding up development and increasing resiliency",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all public repos",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 564,
+  "url": "https://github.com/marketplace/unmock"
+ },
+ {
+  "name": "Wafir Web Feedback Widget",
+  "slug": "wafir-web-feedback-widget",
+  "publisher": "BPS",
+  "publisher_login": "BPS-Consulting",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "Capture user feedback directly into GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Always free and open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/wafir-web-feedback-widget"
+ },
+ {
+  "name": "XUnit Reporter",
+  "slug": "xunit-reporter",
+  "publisher": "XUnit Reporter application",
+  "publisher_login": "xunit-reporter",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Testing",
+   "slug": "testing"
+  },
+  "description": "A GitHub app to process XUnit reports",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/xunit-reporter"
+ }
+]
