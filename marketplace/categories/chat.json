@@ -1,0 +1,662 @@
+[
+ {
+  "name": "Ally",
+  "slug": "ally",
+  "publisher": "Move Work Forward",
+  "publisher_login": "moveworkforward",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Never miss team health updates and progress",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Ally - The ultimate team visibility platform. This is a companion app for Ally - get it at getally.com",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/ally"
+ },
+ {
+  "name": "AskGit.io",
+  "slug": "askgit-io",
+  "publisher": "AskGit",
+  "publisher_login": "askgit-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Allows you you to chat with your software project via Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 236,
+  "url": "https://github.com/marketplace/askgit-io"
+ },
+ {
+  "name": "BeMU Chat",
+  "slug": "bemu-chat",
+  "publisher": "mamii.",
+  "publisher_login": "mamiiblt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Google Firebase based Chat App",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "BeMU Classic Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "BeMU Developer Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 197,
+  "url": "https://github.com/marketplace/bemu-chat"
+ },
+ {
+  "name": "ClearFeed",
+  "slug": "clearfeed",
+  "publisher": "ClearFeed",
+  "publisher_login": "clearfeed",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Streamline Slack Conversations & Issue Tracking",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free up to 10 Slack Channels",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 42,
+  "url": "https://github.com/marketplace/clearfeed"
+ },
+ {
+  "name": "Darkest-PR",
+  "slug": "darkest-pr",
+  "publisher": "skywarth",
+  "publisher_login": "skywarth",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "GitHub app/bot for responding to actions and events in your repository using contextual quotes from Darkest Dungeon",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FOSS, enjoy!. Darkest-PR is completely free and open-source, enjoy it to your hearts content! For the community by the community.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/darkest-pr"
+ },
+ {
+  "name": "giscus",
+  "slug": "giscus",
+  "publisher": "giscus",
+  "publisher_login": "giscus",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "A commenting system powered by GitHub Discussions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. giscus is free, forever!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 58692,
+  "url": "https://github.com/marketplace/giscus"
+ },
+ {
+  "name": "Gitbot for Slack",
+  "slug": "gitbot-for-slack",
+  "publisher": "Gitbot",
+  "publisher_login": "gitbot-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Two-way sync between Slack and GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Never wait for a code review again",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 249,
+  "url": "https://github.com/marketplace/gitbot-for-slack"
+ },
+ {
+  "name": "GitHall App",
+  "slug": "githall-app",
+  "publisher": "GitHall",
+  "publisher_login": "GitHallApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Share Issues and Discussions from private repos without exposing your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Help us build GitHall with the features you need!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 44,
+  "url": "https://github.com/marketplace/githall-app"
+ },
+ {
+  "name": "GitLive",
+  "slug": "teamhub",
+  "publisher": "GitLive",
+  "publisher_login": "GitLiveApp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Accelerate your development team with preemptive merge conflict detection",
+  "pricing": "Gratuit + payant (dès 11 $/mois)",
+  "plans": [
+   {
+    "name": " Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal",
+    "price": "$11",
+    "monthlyPriceInCents": 1100,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$12",
+    "monthlyPriceInCents": 1200,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$21",
+    "monthlyPriceInCents": 2100,
+    "isPaid": true
+   }
+  ],
+  "installations": 13734,
+  "url": "https://github.com/marketplace/teamhub"
+ },
+ {
+  "name": "KeksChat",
+  "slug": "kekschat",
+  "publisher": "Sebi",
+  "publisher_login": "superSebi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Your App to show your Github profile in your KeksChat profile",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Normal. Get everything you need",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 171,
+  "url": "https://github.com/marketplace/kekschat"
+ },
+ {
+  "name": "Microsoft Teams for GitHub",
+  "slug": "microsoft-teams-for-github",
+  "publisher": "GitHub",
+  "publisher_login": "github",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Connect your code without leaving Microsoft Teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Your ultimate productivity pair",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 48316,
+  "url": "https://github.com/marketplace/microsoft-teams-for-github"
+ },
+ {
+  "name": "Ossium Bot",
+  "slug": "ossium-bot",
+  "publisher": "Manish Kumar",
+  "publisher_login": "ig-imanish",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "a community management bot for GitHub repositories, similar in spirit to how Discord bots handle member engagement",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for now",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 514,
+  "url": "https://github.com/marketplace/ossium-bot"
+ },
+ {
+  "name": "prisma-blog-comments",
+  "slug": "prisma-blog-comments",
+  "publisher": "Trufa",
+  "publisher_login": "trufa",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Chat app for the prisma blog",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Free plan for blog chat",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/prisma-blog-comments"
+ },
+ {
+  "name": "Pumble + GitHub",
+  "slug": "pumble-github",
+  "publisher": "coing-development",
+  "publisher_login": "coing-development",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Connect your code to your conversations, stay updated on projects, and move more work forward, all without leaving Pumble",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free way to go",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 284,
+  "url": "https://github.com/marketplace/pumble-github"
+ },
+ {
+  "name": "Slack + GitHub",
+  "slug": "slack-github",
+  "publisher": "GitHub",
+  "publisher_login": "github",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Connect your code without leaving Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Your ultimate productivity pair",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 410499,
+  "url": "https://github.com/marketplace/slack-github"
+ },
+ {
+  "name": "Studex Portal",
+  "slug": "studex-portal",
+  "publisher": "Shivam ",
+  "publisher_login": "itshivams",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "The Ultimate Student Networking & Collaboration Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Studex Free. Get started with Studex Portal - create your verified student or developer profile and join the community instantly.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 37,
+  "url": "https://github.com/marketplace/studex-portal"
+ },
+ {
+  "name": "Swit Team collaboration",
+  "slug": "swit-team-collaboration",
+  "publisher": "SwitAdmin",
+  "publisher_login": "SwitAdmin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Team collaboration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free plan. free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/swit-team-collaboration"
+ },
+ {
+  "name": "Unicorn Train",
+  "slug": "unicorn-train",
+  "publisher": "Team Unicorn Train",
+  "publisher_login": "Team-Unicorn-Train",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Employee-driven rewards and recognition that seamlessly integrates everywhere your team gets work done ",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Unicorn Train. Requires a Unicorn Train account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 89,
+  "url": "https://github.com/marketplace/unicorn-train"
+ },
+ {
+  "name": "whoowns",
+  "slug": "whoowns",
+  "publisher": "Topaz Turkenitz",
+  "publisher_login": "topaztee",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "answer the question, who owns what? in slack. It auto-syncs CODEOWNERS for each repo and more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Its currently free, no credit card required, setup in <2 min",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/whoowns"
+ },
+ {
+  "name": "wxwork github webhook",
+  "slug": "wxwork-github-webhook",
+  "publisher": "likai",
+  "publisher_login": "tlikai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Chat",
+    "slug": "chat"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Chat",
+   "slug": "chat"
+  },
+  "description": "Github企业微信群机器人",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all repository",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 150,
+  "url": "https://github.com/marketplace/wxwork-github-webhook"
+ }
+]
