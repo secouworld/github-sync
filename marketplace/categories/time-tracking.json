@@ -1,0 +1,315 @@
+[
+ {
+  "name": "Capacity Meter",
+  "slug": "capacity-meter",
+  "publisher": "Byte Clouds",
+  "publisher_login": "Byte-Clouds",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Capacity meter for ByteClouds",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "General. All features for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/capacity-meter"
+ },
+ {
+  "name": "Everhour",
+  "slug": "everhour",
+  "publisher": "Everhour",
+  "publisher_login": "everhour",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "GitHub time tracking with built-in billing, budgets, and alerts",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try GitHub and Everhour integration for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 282,
+  "url": "https://github.com/marketplace/everhour"
+ },
+ {
+  "name": "Quantify",
+  "slug": "quantify",
+  "publisher": "Quantify",
+  "publisher_login": "quantify",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Use commits mapped to Atlassian Jira projects as additional metadata source for the Quantify",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 186,
+  "url": "https://github.com/marketplace/quantify"
+ },
+ {
+  "name": "Revelo Team Analytics",
+  "slug": "revelo-team-analytics",
+  "publisher": "Revelo",
+  "publisher_login": "revelotech-old",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Your tech team's key metrics, unleashed. 100% free",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 90 days of metrics and data retention",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/revelo-team-analytics"
+ },
+ {
+  "name": "TeamTraceDev",
+  "slug": "teamtracedev",
+  "publisher": "TeamTrace",
+  "publisher_login": "TeamTraceApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "TeamTrace is a work management and monitoring platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/teamtracedev"
+ },
+ {
+  "name": "Timely - Time tracking and planning",
+  "slug": "timely-time-tracking-and-planning",
+  "publisher": "Timely",
+  "publisher_login": "Timely",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Automatically capture all the time you spend in GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard Integration. Supports actions in Github becoming new memories inside Timely",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1132,
+  "url": "https://github.com/marketplace/timely-time-tracking-and-planning"
+ },
+ {
+  "name": "vHub-iOS",
+  "slug": "vhub-ios",
+  "publisher": "luomein",
+  "publisher_login": "luomein",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Coding perspective visualized",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "App Store. App Store",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/vhub-ios"
+ },
+ {
+  "name": "WakaTime",
+  "slug": "wakatime",
+  "publisher": "WakaTime",
+  "publisher_login": "wakatime",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Metrics, goals, and time tracking automatically generated from your programming activity",
+  "pricing": "Gratuit + payant (dès 6 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Basic",
+    "price": "$6",
+    "monthlyPriceInCents": 600,
+    "isPaid": true
+   },
+   {
+    "name": "Premium",
+    "price": "$12",
+    "monthlyPriceInCents": 1200,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$18",
+    "monthlyPriceInCents": 1800,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$49",
+    "monthlyPriceInCents": 4900,
+    "isPaid": true
+   }
+  ],
+  "installations": 100430,
+  "url": "https://github.com/marketplace/wakatime"
+ },
+ {
+  "name": "ZeroTime for GitHub",
+  "slug": "time-intelligence-for-github",
+  "publisher": "Replicon Applications",
+  "publisher_login": "replicon-apps",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Time tracking",
+   "slug": "time-tracking"
+  },
+  "description": "Replicon's ZeroTime™ platform for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Replicon account. Free for all GitHub users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/time-intelligence-for-github"
+ }
+]
