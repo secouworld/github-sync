@@ -1023,7 +1023,7 @@
     "isPaid": false
    }
   ],
-  "installations": 70,
+  "installations": 71,
   "url": "https://github.com/marketplace/codemouseai"
  },
  {
@@ -1507,6 +1507,51 @@
   ],
   "installations": 12025,
   "url": "https://github.com/marketplace/datadog"
+ },
+ {
+  "name": "Datree",
+  "slug": "datree",
+  "publisher": "datree.io",
+  "publisher_login": "datreeio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "YAML configs and K8s manifests validation tool",
+  "pricing": "Gratuit + payant (dès 30 $/mois)",
+  "plans": [
+   {
+    "name": "Community",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Teams",
+    "price": "$30",
+    "monthlyPriceInCents": 3000,
+    "isPaid": true
+   },
+   {
+    "name": "Datree Prevent Misconfigurations and Security issues",
+    "price": "$250",
+    "monthlyPriceInCents": 25000,
+    "isPaid": true
+   }
+  ],
+  "installations": 1945,
+  "url": "https://github.com/marketplace/datree"
  },
  {
   "name": "DepChecker Bot",
@@ -2227,6 +2272,51 @@
   ],
   "installations": 84,
   "url": "https://github.com/marketplace/hiphops-io"
+ },
+ {
+  "name": "Hound",
+  "slug": "hound",
+  "publisher": "Hound",
+  "publisher_login": "houndci",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automated code reviews",
+  "pricing": "Gratuit + payant (dès 49 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Chihuahua",
+    "price": "$49",
+    "monthlyPriceInCents": 4900,
+    "isPaid": true
+   },
+   {
+    "name": "Octodog",
+    "price": "$149",
+    "monthlyPriceInCents": 14900,
+    "isPaid": true
+   }
+  ],
+  "installations": 4175,
+  "url": "https://github.com/marketplace/hound"
  },
  {
   "name": "Hyrax",
@@ -3123,6 +3213,39 @@
   ],
   "installations": 16,
   "url": "https://github.com/marketplace/phantomcop"
+ },
+ {
+  "name": "PR Chat",
+  "slug": "pr-chat",
+  "publisher": "PR Chat",
+  "publisher_login": "prchat",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Monitor and discuss your Pull Requests right within Slack",
+  "pricing": "Payant (dès 8 $/mois)",
+  "plans": [
+   {
+    "name": "Standard. Perfect plan for any team",
+    "price": "$8",
+    "monthlyPriceInCents": 800,
+    "isPaid": true
+   }
+  ],
+  "installations": 122,
+  "url": "https://github.com/marketplace/pr-chat"
  },
  {
   "name": "PR Quorum",

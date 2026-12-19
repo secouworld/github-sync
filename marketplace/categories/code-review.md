@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code review
 
-157 applications dont Code review est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+160 applications dont Code review est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@
 | Crocotaste | Crocotaste | AI design reviews on your pull requests | Gratuit | [Page officielle](https://github.com/marketplace/crocotaste) |
 | cubic · AI code reviews for complex codebases | cubic.dev | AI code reviews for complex codebases | Gratuit | [Page officielle](https://github.com/marketplace/cubic-ai-code-reviews) |
 | Datadog | Datadog, Inc. | Connect your GitHub Account to Datadog to enable source code-related features and collect advanced telemetry | Gratuit | [Page officielle](https://github.com/marketplace/datadog) |
+| Datree | datree.io | YAML configs and K8s manifests validation tool | Gratuit + payant (dès 30 $/mois) | [Page officielle](https://github.com/marketplace/datree) |
 | DepChecker Bot | Ryan Yost | Find and fix npm dependency issues during code reviews | Gratuit | [Page officielle](https://github.com/marketplace/depchecker-bot) |
 | Devoro for Slack | devoro-team | Cut your code review time in half. Collaborate better on PRs with your team—deliver higher quality code, faster | Gratuit | [Page officielle](https://github.com/marketplace/devoro-for-slack) |
 | DevReplay | Yuki Ueda | Replay your code development by your own rules | Gratuit | [Page officielle](https://github.com/marketplace/dev-replay) |
@@ -71,6 +72,7 @@
 | Guide Bot | review-bots | Bot asks people to fill in details for issues and pull requests | Gratuit | [Page officielle](https://github.com/marketplace/guide-bot) |
 | heyGRC | Better ISMS | Compliance review for pull requests. Cites the specific control at the diff. Runs alongside your reviewer, never blocks | Gratuit | [Page officielle](https://github.com/marketplace/heygrc) |
 | Hiphops.io | Hiphops | Automatic pull request review, analysis, labelling. Understands if pull requests are fix, maintenance, or enhancement | Gratuit | [Page officielle](https://github.com/marketplace/hiphops-io) |
+| Hound | Hound | Automated code reviews | Gratuit + payant (dès 49 $/mois) | [Page officielle](https://github.com/marketplace/hound) |
 | Hyrax | Hyrax | Code review that writes the fix | Gratuit | [Page officielle](https://github.com/marketplace/hyrax-app) |
 | In Solidarity | Justin Poehnelt | Add inclusive language status checks and annotations | Gratuit | [Page officielle](https://github.com/marketplace/in-solidarity) |
 | Insight Code Accessibility | SignForDeaf | WCAG Code Accessibility | Gratuit | [Page officielle](https://github.com/marketplace/insight-code-accessibility) |
@@ -99,6 +101,7 @@
 | Penqwin | Doops | Autonomous Engineering Documentation | Gratuit | [Page officielle](https://github.com/marketplace/penqwin) |
 | Pervaziv AI Code Review | Pervaziv AI | Scan code for security issues and generate code fixes using Gen AI. Automate code review with real-time debugging assistance | Gratuit | [Page officielle](https://github.com/marketplace/pervaziv-ai-code-review) |
 | PhantomCop | wittles | Show bugs in Pull Request review | Gratuit | [Page officielle](https://github.com/marketplace/phantomcop) |
+| PR Chat | PR Chat | Monitor and discuss your Pull Requests right within Slack | Payant (dès 8 $/mois) | [Page officielle](https://github.com/marketplace/pr-chat) |
 | PR Quorum | PR Quorum | A panel of specialized AI reviewers on every pull request | Gratuit | [Page officielle](https://github.com/marketplace/pr-quorum) |
 | PR Valet | PRValet | Automatically merge your pull requests when all tests have passed | Gratuit | [Page officielle](https://github.com/marketplace/pr-valet) |
 | PRcade Reviews | PRcade | Track your team's review times and see where you place on the leaderboard | Gratuit | [Page officielle](https://github.com/marketplace/prcade-reviews) |
