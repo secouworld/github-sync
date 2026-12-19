@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Code quality
 
-82 applications dont Code quality est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+83 applications dont Code quality est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | Golang Code Scanner | Armur AI | Automated vulnerability Scanner | Gratuit | [Page officielle](https://github.com/marketplace/golang-code-scanner) |
 | GraphQL Inspector | Kamil Kisiela | Validate schemas, get schema change notifications, validate operations and fragments, find breaking changes | Gratuit | [Page officielle](https://github.com/marketplace/graphql-inspector) |
 | IaaP Guard | Infrastructure Product Works | Deterministic arch, policy, and evidence validation for infra PRs | Gratuit | [Page officielle](https://github.com/marketplace/iaap-guard) |
+| Imgbot | Imgbot | A GitHub app that optimizes your images | Gratuit + payant (dès 79 $/mois) | [Page officielle](https://github.com/marketplace/imgbot) |
 | inspect-review | Ataraxy Labs Inc. | Entity-level code review. Finds where bugs hurt most, not just what changed | Gratuit | [Page officielle](https://github.com/marketplace/inspect-review) |
 | Jeikin Accessibility | ssmancha | Stop shipping inaccessible code. Enforces WCAG on every PR, blocks critical issues, and tracks compliance you can prove | Gratuit | [Page officielle](https://github.com/marketplace/jeikin-accessibility) |
 | JSON Linter | Thomas Ardal | Automatic check of JSON files on GitHub | Gratuit | [Page officielle](https://github.com/marketplace/json-linter) |

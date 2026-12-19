@@ -1667,6 +1667,59 @@
   "url": "https://github.com/marketplace/iaap-guard"
  },
  {
+  "name": "Imgbot",
+  "slug": "imgbot",
+  "publisher": "Imgbot",
+  "publisher_login": "imgbot",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "A GitHub app that optimizes your images",
+  "pricing": "Gratuit + payant (dès 79 $/mois)",
+  "plans": [
+   {
+    "name": "Open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Agency",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$199",
+    "monthlyPriceInCents": 19900,
+    "isPaid": true
+   },
+   {
+    "name": "Gold",
+    "price": "$399",
+    "monthlyPriceInCents": 39900,
+    "isPaid": true
+   },
+   {
+    "name": "Platinum",
+    "price": "$799",
+    "monthlyPriceInCents": 79900,
+    "isPaid": true
+   }
+  ],
+  "installations": 53564,
+  "url": "https://github.com/marketplace/imgbot"
+ },
+ {
   "name": "inspect-review",
   "slug": "inspect-review",
   "publisher": "Ataraxy Labs Inc.",
