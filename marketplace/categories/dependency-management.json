@@ -1,0 +1,575 @@
+[
+ {
+  "name": "Adaptly",
+  "slug": "adaptly",
+  "publisher": "Adaptly",
+  "publisher_login": "getadaptly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Copilot for dependency updates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Forever free for open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 79,
+  "url": "https://github.com/marketplace/adaptly"
+ },
+ {
+  "name": "Container Registry",
+  "slug": "container-registry",
+  "publisher": "Container Registry",
+  "publisher_login": "container-registry",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Best-in-class CNCF Harbor based Container Image Management for individuals, teams and organizations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Individuals and Small Teams. Ideal for individuals and small teams looking for Docker Hub alternative",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 469,
+  "url": "https://github.com/marketplace/container-registry"
+ },
+ {
+  "name": "Cortia Codebase Maintenance",
+  "slug": "cortia-codebase-maintenance",
+  "publisher": "Cortia",
+  "publisher_login": "CortiaHQ",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Continuous codebase maintenance. Dependency upgrades, security patches, and backlog fixes — one review-ready PR at a time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Priced to Fall (free to install; billed on cortia.dev). Free scan on install. Maintenance is priced by repository health from a public rate card, and the price only moves one way: down.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/cortia-codebase-maintenance"
+ },
+ {
+  "name": "Decca-Maven",
+  "slug": "decca-maven",
+  "publisher": "Bing-ok",
+  "publisher_login": "Bing-ok",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "A bot, which diagnoses dependency conflict issues for Maven-Java projects (http://www.watchman-pypi.com/decca)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free trial. Anyone can use it for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 58,
+  "url": "https://github.com/marketplace/decca-maven"
+ },
+ {
+  "name": "Depfu",
+  "slug": "depfu",
+  "publisher": "Depfu",
+  "publisher_login": "depfu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Automated dependency updates done right",
+  "pricing": "Gratuit + payant (dès 29 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source & Personal Accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Starter",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$59",
+    "monthlyPriceInCents": 5900,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$99",
+    "monthlyPriceInCents": 9900,
+    "isPaid": true
+   }
+  ],
+  "installations": 2639,
+  "url": "https://github.com/marketplace/depfu"
+ },
+ {
+  "name": "DepsHub App",
+  "slug": "depshub-app",
+  "publisher": "DepsHub",
+  "publisher_login": "DepsHubHQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Update all your dependencies on autopilot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan for individuals and teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 131,
+  "url": "https://github.com/marketplace/depshub-app"
+ },
+ {
+  "name": "InfieldAI",
+  "slug": "infieldai",
+  "publisher": "InfieldAI",
+  "publisher_login": "infieldai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Data powered dependency upgrades",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 30 day free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 134,
+  "url": "https://github.com/marketplace/infieldai"
+ },
+ {
+  "name": "Licensable",
+  "slug": "licensable",
+  "publisher": "LQM Studio",
+  "publisher_login": "lqmstudio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Out-of-the-box open source licenses compliance reports",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Public repositories. Free for public repositories (and private ones during beta)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/licensable"
+ },
+ {
+  "name": "nemabot",
+  "slug": "nemabot",
+  "publisher": "Nema",
+  "publisher_login": "nema-systems",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Keep your engineering data up-to-date with your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use the Nema GitHub App for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/nemabot"
+ },
+ {
+  "name": "Private Dependency Graph",
+  "slug": "private-dependency-graph",
+  "publisher": "conformal.link",
+  "publisher_login": "conformal-link",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Resolves dependencies/dependents in your GitHub organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individual users and organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 137,
+  "url": "https://github.com/marketplace/private-dependency-graph"
+ },
+ {
+  "name": "QuietMerge",
+  "slug": "quietmerge",
+  "publisher": "Quietmerge",
+  "publisher_login": "Quietmerge",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Auto-merge the safe Terraform dependency PRs. Flag the ones that aren't",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free, $0/month. Free — verdicts on your Terraform dependency PRs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/quietmerge"
+ },
+ {
+  "name": "Renovate",
+  "slug": "renovate",
+  "publisher": "Mend.io",
+  "publisher_login": "mend",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Dependency Automation service by Mend.io",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Renovate Community Cloud. Free, hosted Renovate by Mend.io",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 91827,
+  "url": "https://github.com/marketplace/renovate"
+ },
+ {
+  "name": "Replokit",
+  "slug": "replokit",
+  "publisher": "PrahaladaSumiran Techlabs Private Limited",
+  "publisher_login": "PrahaladaSumiranTechlabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Inventory every cloud, database & AI service your repos depend on — and surface forgotten infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Map every cloud, database, and AI service your code depends on. Free to start — paid plans and the one-time audit report at app.replokit.com.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/replokit"
+ },
+ {
+  "name": "Repman - PHP Repository Manager",
+  "slug": "repman-php-repository-manager",
+  "publisher": "Repman",
+  "publisher_login": "repman-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Repman lets you manage private PHP Composer dependencies and speed up Packagist downloads up to 80% with a dedicated CDN",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Cloud version on app.repman.io",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Self-hosted instance",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 910,
+  "url": "https://github.com/marketplace/repman-php-repository-manager"
+ },
+ {
+  "name": "StackAid",
+  "slug": "stackaid",
+  "publisher": "StackAid",
+  "publisher_login": "stackaid",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "Fund all your open source dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Fund your dependencies. Claim your open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 183,
+  "url": "https://github.com/marketplace/stackaid"
+ },
+ {
+  "name": "watchman-pypi",
+  "slug": "watchman-pypi",
+  "publisher": "watchman-pypi",
+  "publisher_login": "NeolithEra",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "A bot, which continuously monitors dependency conflicts for millions of Python libraries in PyPI ecosystem",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free trial. Anyone can use it for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 205,
+  "url": "https://github.com/marketplace/watchman-pypi"
+ },
+ {
+  "name": "WP Package Editor",
+  "slug": "wp-package-editor",
+  "publisher": "Recuweb.com",
+  "publisher_login": "recuweb",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Dependency management",
+   "slug": "dependency-management"
+  },
+  "description": "The core functionality of WP Package Editor (WP2E) is to create and manage installation packages for WordPress",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter Plan. This plan allows you to import unlimited amount of repositories in WordPress Package Installer (WP2E) to be integrated in the following services",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 116,
+  "url": "https://github.com/marketplace/wp-package-editor"
+ }
+]
