@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Branch Guardian",
+  "slug": "branch-guardian",
+  "publisher": "Dan Hardej",
+  "publisher_login": "danielhardej",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Deployment Protection Rules",
+    "slug": "deployment-protection-rules"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment Protection Rules",
+   "slug": "deployment-protection-rules"
+  },
+  "description": "A GitHub App to automatically protect the main branches in an organisation's repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Protect your organisation's main branches for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/branch-guardian"
+ }
+]
