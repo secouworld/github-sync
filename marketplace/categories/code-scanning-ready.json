@@ -1,0 +1,31 @@
+[
+ {
+  "name": "cobrella",
+  "slug": "cobrella",
+  "publisher": "grendizer",
+  "publisher_login": "grendizerh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Code Scanning Ready",
+   "slug": "code-scanning-ready"
+  },
+  "description": "The code analysis tool for the python language",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Cobrella plan. The cobrella plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/cobrella"
+ }
+]
