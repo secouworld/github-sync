@@ -1,0 +1,2836 @@
+[
+ {
+  "name": "abaplint",
+  "slug": "abaplint",
+  "publisher": "Heliconia Labs",
+  "publisher_login": "heliconialabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "ABAP quality assurance and static analysis",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Public Repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Private Repositories",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 531,
+  "url": "https://github.com/marketplace/abaplint"
+ },
+ {
+  "name": "ACC Autofix",
+  "slug": "acc-autofix",
+  "publisher": "Sehmim Haque",
+  "publisher_login": "sehmim",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Opens pull requests that fix detected AI-agent cost waste — loops, bloated context, oversized models. You review, you merge",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Opens pull requests that fix detected AI-agent cost waste — loops, bloated context, oversized models. You review, you merge.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/acc-autofix"
+ },
+ {
+  "name": "Accessibility DevTools",
+  "slug": "accessibility-devtools",
+  "publisher": "BrowserStack",
+  "publisher_login": "browserstack",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Runs BrowserStack accessibility scans on PRs and posts findings",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/accessibility-devtools"
+ },
+ {
+  "name": "ADAGuard Accessibility",
+  "slug": "adaguard-accessibility",
+  "publisher": "ADAGuard",
+  "publisher_login": "adaguard-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Scan pull requests for ADA & WCAG 2.2 accessibility violations. Auto-detects Vercel, Netlify & Railway previews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with accessibility scanning",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/adaguard-accessibility"
+ },
+ {
+  "name": "AI Coding Guardrails",
+  "slug": "ai-coding-guardrails",
+  "publisher": "Zenable.io",
+  "publisher_login": "Zenable-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Build a self-improving software factory that meets any custom engineering standards, built for the enterprise",
+  "pricing": "Payant (dès 150 $/mois)",
+  "plans": [
+   {
+    "name": "Professional. Merge PRs faster with comprehensive and fully customizable automated reviews",
+    "price": "$150",
+    "monthlyPriceInCents": 15000,
+    "isPaid": true
+   }
+  ],
+  "installations": 106,
+  "url": "https://github.com/marketplace/ai-coding-guardrails"
+ },
+ {
+  "name": "AskFlux",
+  "slug": "askflux",
+  "publisher": "Flux",
+  "publisher_login": "fluxcyber",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Flux is a code-first engineering-intelligence service for engineering leaders",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free trial. try out Flux",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/askflux"
+ },
+ {
+  "name": "Athena CI/CD",
+  "slug": "athena-ci-cd",
+  "publisher": "Yovanys",
+  "publisher_login": "Yovanyss",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Autonomous CI/CD orchestration for smarter pull request validation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Autonomous pull request analysis and risk-based CI/CD orchestration for GitHub repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/athena-ci-cd"
+ },
+ {
+  "name": "autofix.ci",
+  "slug": "autofix-ci",
+  "publisher": "autofix.ci",
+  "publisher_login": "autofix-ci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automatically fix pull requests to increase developer productivity",
+  "pricing": "Gratuit + payant (dès 4 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Student",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal",
+    "price": "$4",
+    "monthlyPriceInCents": 400,
+    "isPaid": true
+   },
+   {
+    "name": "Startup",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   }
+  ],
+  "installations": 1774,
+  "url": "https://github.com/marketplace/autofix-ci"
+ },
+ {
+  "name": "Blue Cave",
+  "slug": "blue-cave-toolbox",
+  "publisher": "Blue Cave",
+  "publisher_login": "bluecave-toolbox",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Critical Path Detection, Static Code Analysis and Test Coverage",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for OSS. For open source repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/blue-cave-toolbox"
+ },
+ {
+  "name": "BlueOptima Maintainability Agent",
+  "slug": "blueoptima-maintainability-agent",
+  "publisher": "BlueOptima",
+  "publisher_login": "blueoptimaltd",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Actionable code maintainability insights and auto-fixes, right in your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Offering. For BlueOptima License Holders",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/blueoptima-maintainability-agent"
+ },
+ {
+  "name": "BugDrop - In-app Feedback to GitHub Issues",
+  "slug": "bugdrop-in-app-feedback-to-github-issues",
+  "publisher": "mean weasel",
+  "publisher_login": "mean-weasel",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Drop-in feedback widget that turns user bug reports into GitHub Issues with screenshots and annotations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full-featured feedback widget with screenshots, annotations, and GitHub Issues integration.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 236,
+  "url": "https://github.com/marketplace/bugdrop-in-app-feedback-to-github-issues"
+ },
+ {
+  "name": "buildnote-auth",
+  "slug": "buildnote-auth",
+  "publisher": "buildnote.io",
+  "publisher_login": "buildnote",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Seamless documentation for your software delivery pipelines",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free In BETA. Free plan as long as we are in beta",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/buildnote-auth"
+ },
+ {
+  "name": "Caribou | Migration Metrics",
+  "slug": "caribou-migration-metrics",
+  "publisher": "Caribou",
+  "publisher_login": "HelloCaribou",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Use data driven metrics to fight technical debt",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free . Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 61,
+  "url": "https://github.com/marketplace/caribou-migration-metrics"
+ },
+ {
+  "name": "Catwalk Code Creator",
+  "slug": "catwalk-code-creator",
+  "publisher": "amckcto",
+  "publisher_login": "amckcto",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Catwalk is an opinionated MDD (Model Driven Design) code generator",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic All Features. Build a model and catwalk will generate and push your code.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/catwalk-code-creator"
+ },
+ {
+  "name": "Check TODO",
+  "slug": "check-todo",
+  "publisher": "Jude Pereira",
+  "publisher_login": "judepereira",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Checks for any added or modified TODO items in a Pull Request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Check TODO is free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 358,
+  "url": "https://github.com/marketplace/check-todo"
+ },
+ {
+  "name": "CleanThat",
+  "slug": "cleanthat",
+  "publisher": "Solven",
+  "publisher_login": "solven-eu",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automatic cleaning of code",
+  "pricing": "Gratuit + payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "Organization Public Repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal Public Repositories",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   },
+   {
+    "name": "Personal Private Repositories",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   },
+   {
+    "name": "Organization Private Repositories",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   }
+  ],
+  "installations": 303,
+  "url": "https://github.com/marketplace/cleanthat"
+ },
+ {
+  "name": "Cloud Avenue Data Stack Insights",
+  "slug": "cloud-avenue-data-stack-insights",
+  "publisher": "Cloud Avenue",
+  "publisher_login": "cloudavenue-data",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Proactively safeguard your data pipelines with AI-driven insights, impact analysis, and seamless data stack integrations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Experience the power of Cloud Avenue with essential features to safeguard your data stack:",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/cloud-avenue-data-stack-insights"
+ },
+ {
+  "name": "Codacy",
+  "slug": "codacy",
+  "publisher": "Codacy",
+  "publisher_login": "codacy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Codacy helps to build effortless code quality and security for developers",
+  "pricing": "Gratuit + payant (dès 21 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Team",
+    "price": "$21",
+    "monthlyPriceInCents": 2100,
+    "isPaid": true
+   }
+  ],
+  "installations": 79835,
+  "url": "https://github.com/marketplace/codacy"
+ },
+ {
+  "name": "Codeac.io",
+  "slug": "codeac-io",
+  "publisher": "Codeac",
+  "publisher_login": "codeacio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "We help developers write clean code",
+  "pricing": "Gratuit + payant (dès 25 $/mois)",
+  "plans": [
+   {
+    "name": "Open-source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "PRO",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   }
+  ],
+  "installations": 430,
+  "url": "https://github.com/marketplace/codeac-io"
+ },
+ {
+  "name": "CodeAnt AI",
+  "slug": "codeant-ai",
+  "publisher": "CodeAnt AI",
+  "publisher_login": "CodeAnt-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "AI Code Reviews, Quality, and Security Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Get a license from the website. https://codeant.ai",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9016,
+  "url": "https://github.com/marketplace/codeant-ai"
+ },
+ {
+  "name": "Codecov | Code Coverage",
+  "slug": "codecov",
+  "publisher": "Codecov",
+  "publisher_login": "codecov",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automatic test report merging for all CI and languages into a single code coverage report directly into your pull request",
+  "pricing": "Gratuit + payant (dès 12 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Umbrella",
+    "price": "$12",
+    "monthlyPriceInCents": 1200,
+    "isPaid": true
+   }
+  ],
+  "installations": 123300,
+  "url": "https://github.com/marketplace/codecov"
+ },
+ {
+  "name": "Codectopus",
+  "slug": "codectopus",
+  "publisher": "Othmane LAHRIMI",
+  "publisher_login": "OthLah001",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Code Quality, AI Review, and Technical Debt Control",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "All plans. Core analysis, AI PR reviews, and Slack reports.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/codectopus"
+ },
+ {
+  "name": "CodeFactor",
+  "slug": "codefactor",
+  "publisher": "CodeFactor",
+  "publisher_login": "codefactor-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automated code review for humans and AI",
+  "pricing": "Gratuit + payant (dès 27 $/mois)",
+  "plans": [
+   {
+    "name": "Community",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro MAX5",
+    "price": "$27",
+    "monthlyPriceInCents": 2700,
+    "isPaid": true
+   },
+   {
+    "name": "Pro MAX10",
+    "price": "$59",
+    "monthlyPriceInCents": 5900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro MAX20",
+    "price": "$119",
+    "monthlyPriceInCents": 11900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro MAX50",
+    "price": "$339",
+    "monthlyPriceInCents": 33900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro MAX100",
+    "price": "$679",
+    "monthlyPriceInCents": 67900,
+    "isPaid": true
+   }
+  ],
+  "installations": 8986,
+  "url": "https://github.com/marketplace/codefactor"
+ },
+ {
+  "name": "codefair.io",
+  "slug": "codefair-app",
+  "publisher": "FAIR Data Innovations Hub",
+  "publisher_login": "fairdataihub",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Codefair is your personal assistant when it comes to making your research software reusable",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free for all!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 56,
+  "url": "https://github.com/marketplace/codefair-app"
+ },
+ {
+  "name": "CodeLens AI",
+  "slug": "codelens-ai",
+  "publisher": "Aakash yadav",
+  "publisher_login": "aakashyadav27",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Secure, automated code reviews. Catches bugs, security flaws, and style issues instantly using Gemini AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan. Bring your own API Key.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/codelens-ai"
+ },
+ {
+  "name": "CodeLingo",
+  "slug": "codelingo",
+  "publisher": "CodeLingo Ltd",
+  "publisher_login": "codelingo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Share links to snippets that open directly in VS Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Click the \"Install for VS Code\" link above to get started.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 907,
+  "url": "https://github.com/marketplace/codelingo"
+ },
+ {
+  "name": "CodeRifts",
+  "slug": "coderifts",
+  "publisher": "CodeRifts",
+  "publisher_login": "coderifts",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Signed, offline-verifiable authorization for API-contract changes. Only a granted change can proceed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Contract-change decisions with signed, offline-verifiable receipts. Free during beta.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/coderifts"
+ },
+ {
+  "name": "CodeScene",
+  "slug": "codescene",
+  "publisher": "CodeScene",
+  "publisher_login": "codescene-saas",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "A software engineering intelligence tool tool to identify and prioritize technical debt and evaluate your efficiency",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Analyze up to 50 open-source projects for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15074,
+  "url": "https://github.com/marketplace/codescene"
+ },
+ {
+  "name": "Codety Official",
+  "slug": "codety-official",
+  "publisher": "Codety",
+  "publisher_login": "codetyio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Comprehensive static code analysis solutions for identifying issues in source code, support 20+ programming languages",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community Edition. Community Edition",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/codety-official"
+ },
+ {
+  "name": "CodeValue by SimpleClosure",
+  "slug": "simpleclosure-codebase-analyzer",
+  "publisher": "Styx, a SimpleClosure Project",
+  "publisher_login": "styx-codebases",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Codebase auditing and valuation for founders preparing to wind down or exit. Simple, fast, and secure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 396,
+  "url": "https://github.com/marketplace/simpleclosure-codebase-analyzer"
+ },
+ {
+  "name": "Commitlyzer",
+  "slug": "commitlyzer",
+  "publisher": "Commitlyzer",
+  "publisher_login": "Commitlyzer",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "AI-powered GitHub collaboration analysis that transforms your development insights and team performance reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. This is a free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/commitlyzer"
+ },
+ {
+  "name": "Coveralls",
+  "slug": "coveralls",
+  "publisher": "LEMUR Heavy Industries",
+  "publisher_login": "lemurheavy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Ensure that new code is fully covered, and see coverage trends emerge. Works with any CI service",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Coveralls Starter",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "Coveralls Org",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   },
+   {
+    "name": "Coveralls Org+",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   },
+   {
+    "name": "Coveralls Pro",
+    "price": "$200",
+    "monthlyPriceInCents": 20000,
+    "isPaid": true
+   },
+   {
+    "name": "Coveralls Unlimited",
+    "price": "$400",
+    "monthlyPriceInCents": 40000,
+    "isPaid": true
+   }
+  ],
+  "installations": 5133,
+  "url": "https://github.com/marketplace/coveralls"
+ },
+ {
+  "name": "CoverPulse",
+  "slug": "coverpulse",
+  "publisher": "CoverPulse",
+  "publisher_login": "coverpulse",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Increase code coverage awareness. Lower production bugs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CoverPulse Customer. Meant for CoverPulse costumers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/coverpulse"
+ },
+ {
+  "name": "CyBench Explorer",
+  "slug": "cybench-explorer",
+  "publisher": "K2N Labs Inc (scalerX.ai)",
+  "publisher_login": "K2NIO",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Code and API Benchmark Platform for Developers and Performance Engineers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan limited to 1 workspace per account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cybench-explorer"
+ },
+ {
+  "name": "Cyclopt Source Code Analyzer",
+  "slug": "maintainability-pal",
+  "publisher": "Cyclopt",
+  "publisher_login": "cyclopt",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Your everyday quality assistant that performs automated code reviews on each commit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Unlimited public/private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 129,
+  "url": "https://github.com/marketplace/maintainability-pal"
+ },
+ {
+  "name": "Daisytuner",
+  "slug": "daisytuner",
+  "publisher": "Daisytuner",
+  "publisher_login": "daisytuner",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Catch performance bugs before they catch you",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free continuous benchmarking",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/daisytuner"
+ },
+ {
+  "name": "DeepScan",
+  "slug": "deepscan",
+  "publisher": "DeepScan",
+  "publisher_login": "deepscan",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Advanced static analysis for automatically finding runtime errors in JavaScript, TypeScript, React, and Vue code",
+  "pricing": "Gratuit + payant (dès 9 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Lite",
+    "price": "$9",
+    "monthlyPriceInCents": 900,
+    "isPaid": true
+   },
+   {
+    "name": "Starter",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 3810,
+  "url": "https://github.com/marketplace/deepscan"
+ },
+ {
+  "name": "DeepSource",
+  "slug": "deepsource-io",
+  "publisher": "DeepSource",
+  "publisher_login": "deepsourcelabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "AI Code Review Platform",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Starter",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   }
+  ],
+  "installations": 52465,
+  "url": "https://github.com/marketplace/deepsource-io"
+ },
+ {
+  "name": "Docs Coverage Bot",
+  "slug": "docs-coverage-bot",
+  "publisher": "Kit Dallege",
+  "publisher_login": "kovan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automated documentation coverage checks for every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Documentation coverage checks on every PR",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/docs-coverage-bot"
+ },
+ {
+  "name": "driftguard-app",
+  "slug": "driftguard-app",
+  "publisher": "adarsh07ronal",
+  "publisher_login": "adarsh07ronal",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Enforce your DESIGN.md on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited DESIGN.md checks on all public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/driftguard-app"
+ },
+ {
+  "name": "Factotum by Rebecker",
+  "slug": "factotum-by-rebecker",
+  "publisher": "Rebecker Specialties, Inc.",
+  "publisher_login": "rebeckerspecialties",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Gather immersive intelligence from complex, highly dimensional data with the power of XR across devices",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Grants Factotum access to cached repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/factotum-by-rebecker"
+ },
+ {
+  "name": "FetchRelay",
+  "slug": "jaipilot",
+  "publisher": "JAIPilot",
+  "publisher_login": "JAIPilot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Read-only pull request testing for any stack, with results in a private dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Read-only PR testing with $5 starting usage credit",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/jaipilot"
+ },
+ {
+  "name": "Freshsales API Webtechnicom",
+  "slug": "freshsales-api-webtechnicom",
+  "publisher": "NETwork-Inc",
+  "publisher_login": "NETwork-Inc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Python freshsales Library API",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freshsales API Library. Python Freshsales API Library",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/freshsales-api-webtechnicom"
+ },
+ {
+  "name": "Frost - Incident-aware merge protection",
+  "slug": "frost-incident-aware-merge-protection",
+  "publisher": "InfinitLab",
+  "publisher_login": "InfinitLab",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Incident-aware merge protection. When a P1 fires, Frost guards your repos automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for public and private repositories with all kinds of protections",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/frost-incident-aware-merge-protection"
+ },
+ {
+  "name": "Golang Code Scanner",
+  "slug": "golang-code-scanner",
+  "publisher": "Armur AI",
+  "publisher_login": "Armur-Ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automated vulnerability Scanner",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Golang Code Scanner. Scans your go code for vulnerablities",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/golang-code-scanner"
+ },
+ {
+  "name": "GraphQL Inspector",
+  "slug": "graphql-inspector",
+  "publisher": "Kamil Kisiela",
+  "publisher_login": "kamilkisiela",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Validate schemas, get schema change notifications, validate operations and fragments, find breaking changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Regular. All features available for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1272,
+  "url": "https://github.com/marketplace/graphql-inspector"
+ },
+ {
+  "name": "IaaP Guard",
+  "slug": "iaap-guard",
+  "publisher": "Infrastructure Product Works",
+  "publisher_login": "InfrastructureProductWorks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Deterministic arch, policy, and evidence validation for infra PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Public Beta. Deterministic architecture, policy, security, and evidence validation for infrastructure pull requests",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/iaap-guard"
+ },
+ {
+  "name": "inspect-review",
+  "slug": "inspect-review",
+  "publisher": "Ataraxy Labs Inc.",
+  "publisher_login": "Ataraxy-Labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Entity-level code review. Finds where bugs hurt most, not just what changed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Auto-review public repos. 50 PRs/month. Inline comments with fix suggestions.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/inspect-review"
+ },
+ {
+  "name": "Jeikin Accessibility",
+  "slug": "jeikin-accessibility",
+  "publisher": "ssmancha",
+  "publisher_login": "ssmancha",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Stop shipping inaccessible code. Enforces WCAG on every PR, blocks critical issues, and tracks compliance you can prove",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all repositories, public and private",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/jeikin-accessibility"
+ },
+ {
+  "name": "JSON Linter",
+  "slug": "json-linter",
+  "publisher": "Thomas Ardal",
+  "publisher_login": "ThomasArdal",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automatic check of JSON files on GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try out JSON Linter for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/json-linter"
+ },
+ {
+  "name": "Koalr",
+  "slug": "koalr",
+  "publisher": "Koalr",
+  "publisher_login": "koalr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Koalr scores every PR for deployment risk using 36 signals. DORA metrics, blast radius, AI briefings",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with deploy risk scoring for small teams. Includes the core dashboard and weekly PR risk checks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/koalr"
+ },
+ {
+  "name": "Koalr App",
+  "slug": "koalr-app",
+  "publisher": "Koalr",
+  "publisher_login": "koalr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Deploy risk scoring on every PR — 36 signals predict production incidents before they happen",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 5 contributors, unlimited repos, deploy risk scoring on every PR",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/koalr-app"
+ },
+ {
+  "name": "Lint Autofix Pro",
+  "slug": "lint-autofix-pro",
+  "publisher": "Shichifuku Dev",
+  "publisher_login": "shichifuku-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automatically fixes Prettier and ESLint issues in pull requests by applying safe, deterministic autofixes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automatically runs Prettier and ESLint autofixes on pull requests.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/lint-autofix-pro"
+ },
+ {
+  "name": "MergeWhy",
+  "slug": "mergewhy",
+  "publisher": "MergeWhy",
+  "publisher_login": "MergeWhy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Tamper-proof audit evidence for every code change across 25 compliance frameworks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pilot . We are currently in pilot mode and all the features we provide are currently free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/mergewhy"
+ },
+ {
+  "name": "momentum.sh",
+  "slug": "momentum-sh",
+  "publisher": "potpie.ai",
+  "publisher_login": "potpie-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "momentum is a code behaviour auditor that scans your server-side code and tells you what can go wrong and how to test for it",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Generate test plans and test upto 50 test behaviours",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 48,
+  "url": "https://github.com/marketplace/momentum-sh"
+ },
+ {
+  "name": "Norma by Quality Clouds",
+  "slug": "norma-by-quality-clouds",
+  "publisher": "Quality Clouds",
+  "publisher_login": "qualityclouds",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Reviews AI-built code against your rules on every pull request, and keeps a record of what it found",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For one developer on one repository. Free for good, not a trial.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 166,
+  "url": "https://github.com/marketplace/norma-by-quality-clouds"
+ },
+ {
+  "name": "PEP 8 Speaks",
+  "slug": "pep-8-speaks",
+  "publisher": "pep8speaks-org",
+  "publisher_login": "pep8speaks-org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "A GitHub app to automatically review Python code style over Pull Requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1407,
+  "url": "https://github.com/marketplace/pep-8-speaks"
+ },
+ {
+  "name": "Pharaoh.so",
+  "slug": "pharaoh-so",
+  "publisher": "Pharaoh",
+  "publisher_login": "Pharaoh-so",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Codebase maps for Claude Code, Cursor, Codex, and other AI coding tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pharaoh Free. Full codebase intelligence for your AI coding tools via MCP",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 66,
+  "url": "https://github.com/marketplace/pharaoh-so"
+ },
+ {
+  "name": "Plerion Code Security",
+  "slug": "plerion-code-security",
+  "publisher": "Plerion",
+  "publisher_login": "plerionhq",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Auto-scans PRs and enforces secure merge requirements",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Plerion. Managed as a Plerion subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 120,
+  "url": "https://github.com/marketplace/plerion-code-security"
+ },
+ {
+  "name": "Polyscan App",
+  "slug": "pyscn-bot",
+  "publisher": "ludo-technologies",
+  "publisher_login": "ludo-technologies",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Code audit agent designed to maintain the quality of  your codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Weekly code audits with health score and actionable recommendations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 35,
+  "url": "https://github.com/marketplace/pyscn-bot"
+ },
+ {
+  "name": "PR Insights Tagger",
+  "slug": "pr-insights-tagger",
+  "publisher": "Woden AI",
+  "publisher_login": "wodenagi",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Powerful, completely free GitHub App that automatically analyses your pull requests and provides valuable insight",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. PR Insights Tagger is always Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/pr-insights-tagger"
+ },
+ {
+  "name": "pre-commit ci",
+  "slug": "pre-commit-ci",
+  "publisher": "pre-commit.ci",
+  "publisher_login": "pre-commit-ci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "a continuous integration service for the pre-commit framework",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "individual",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "startup",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   },
+   {
+    "name": "business",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   }
+  ],
+  "installations": 5554,
+  "url": "https://github.com/marketplace/pre-commit-ci"
+ },
+ {
+  "name": "Pull Request Size",
+  "slug": "pull-request-size",
+  "publisher": "093b",
+  "publisher_login": "093b",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Apply size labels to Pull Requests based on the total lines of code changed",
+  "pricing": "Gratuit + payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Orgs",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   }
+  ],
+  "installations": 1565,
+  "url": "https://github.com/marketplace/pull-request-size"
+ },
+ {
+  "name": "QConnect App",
+  "slug": "qconnect-app",
+  "publisher": "Designite",
+  "publisher_login": "DesigniteTools",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Quality-aware developers' activity and productivity dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Demo Plan. Free demo plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/qconnect-app"
+ },
+ {
+  "name": "Qlty Cloud",
+  "slug": "code-climate",
+  "publisher": "Qlty Software",
+  "publisher_login": "qltysh",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Code quality and coverage done right",
+  "pricing": "Gratuit + payant (dès 24 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$24",
+    "monthlyPriceInCents": 2400,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$36",
+    "monthlyPriceInCents": 3600,
+    "isPaid": true
+   }
+  ],
+  "installations": 8491,
+  "url": "https://github.com/marketplace/code-climate"
+ },
+ {
+  "name": "Repo Fortify",
+  "slug": "repo-fortify",
+  "publisher": "David Sifry",
+  "publisher_login": "dsifry",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Production readiness score and AI fix plans for Claude Code, Cursor, Windsurf",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For public repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/repo-fortify"
+ },
+ {
+  "name": "repowave-dev-tool",
+  "slug": "repowave-dev-tool",
+  "publisher": "Alinafe Matenda",
+  "publisher_login": "alinafe82",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Static Python/FastAPI checks, plus a separate human-reviewed repository audit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Static scans and commit-comment findings for public repositories. No automatic edits or draft fix PRs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/repowave-dev-tool"
+ },
+ {
+  "name": "Repowise Bot",
+  "slug": "repowise-bot",
+  "publisher": "Repowise",
+  "publisher_login": "repowise-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "AI code review that reads your repo history, priced per pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free on public repositories with no pull request cap and no card. A new account gets AI review free on its first 3 pull requests. Private repositories need Pro or Teams at repowise.dev/pricing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 169,
+  "url": "https://github.com/marketplace/repowise-bot"
+ },
+ {
+  "name": "revive-code-bot",
+  "slug": "revive-code-bot",
+  "publisher": "Ilaletdinov Almaz",
+  "publisher_login": "blablatdinov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "This bot is an automated tool designed to help maintain repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/revive-code-bot"
+ },
+ {
+  "name": "RuboCop Auto Fixer",
+  "slug": "rubocop-auto-fixer",
+  "publisher": "Git Code Buddy Admin",
+  "publisher_login": "admin-gitcodebuddy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Opens PRs against your code, based on ruby community standards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/rubocop-auto-fixer"
+ },
+ {
+  "name": "schemata-app",
+  "slug": "schemata-app",
+  "publisher": "Sathish Kumar Santhanagopalan",
+  "publisher_login": "sathish1993",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Beyond Validation, to Data Collaboration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "New customer plan. Schematalabs is free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/schemata-app"
+ },
+ {
+  "name": "SecuardenAI",
+  "slug": "secuardenai",
+  "publisher": "SecuardenAI",
+  "publisher_login": "secuardenai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Context-aware code security and compliance for every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Secuarden Free. Start with contextual code analysis and pull request security reviews for your GitHub repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/secuardenai"
+ },
+ {
+  "name": "SEOCode",
+  "slug": "seoguard",
+  "publisher": "qobi solutions",
+  "publisher_login": "qobi-solutions",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Checks every pull request for problems that cost you search traffic, and shows you the fix",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "SEOGuard Free. Free on public repos. Private repos start with 50 free credits.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/seoguard"
+ },
+ {
+  "name": "Shiftleft (Legacy)",
+  "slug": "shiftleft-ng-sast",
+  "publisher": "Qwiet AI",
+  "publisher_login": "ShiftLeftSecurity",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "The AI-powered AppSec platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. ShiftLeft NextGen Static Analysis",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 246,
+  "url": "https://github.com/marketplace/shiftleft-ng-sast"
+ },
+ {
+  "name": "Size Plugin",
+  "slug": "size-plugin",
+  "publisher": "Kuldeep Keshwar",
+  "publisher_login": "kuldeepkeshwar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "A Github bot for size-plugin",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 203,
+  "url": "https://github.com/marketplace/size-plugin"
+ },
+ {
+  "name": "SonarQube Cloud",
+  "slug": "sonarcloud",
+  "publisher": "Sonar",
+  "publisher_login": "SonarSource",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Empowering developers to detect Security Vulnerabilities, Bugs, and Code Smells in pull requests and repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free / Open Source. For open source projects to deliver cleaner, safer code",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 390086,
+  "url": "https://github.com/marketplace/sonarcloud"
+ },
+ {
+  "name": "Spampr",
+  "slug": "spampr",
+  "publisher": "Chinmay Kabi",
+  "publisher_login": "Chinmay-KB",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "A probot app to try label spammy pull requests, mainly focused towards reducing hacktoberfest spam PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan . It's free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 41,
+  "url": "https://github.com/marketplace/spampr"
+ },
+ {
+  "name": "Toodle.dev",
+  "slug": "toodle-dev",
+  "publisher": "HYPERMOD",
+  "publisher_login": "hypermod-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Stop hitting snooze on todo comments track them as Github issues instead",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pup. Free for open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/toodle-dev"
+ },
+ {
+  "name": "Unibeautify CI",
+  "slug": "unibeautify-ci",
+  "publisher": "Unibeautify",
+  "publisher_login": "Unibeautify",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Automated universal code formatter",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for Open Source and non-commercial use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1663,
+  "url": "https://github.com/marketplace/unibeautify-ci"
+ },
+ {
+  "name": "Veritum-AI",
+  "slug": "veritum-ai",
+  "publisher": "Veritum",
+  "publisher_login": "Veritum-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "AI-powered insights into code quality, complexity, and team performance from your GitHub PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. $5 free credit on signup. Usage-based billing after that.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/veritum-ai"
+ },
+ {
+  "name": "YANA-AI",
+  "slug": "yamtam-engine",
+  "publisher": "Vũ Tâm (Yana)",
+  "publisher_login": "yanacuti1121",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Safety hooks that block destructive Claude Code commands before execution",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to all YAMTAM safety features — free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/yamtam-engine"
+ },
+ {
+  "name": "Zaxion Governance",
+  "slug": "zaxion-governance",
+  "publisher": "Hamza Hilal",
+  "publisher_login": "Kaandizz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code quality",
+   "slug": "code-quality"
+  },
+  "description": "Autonomous PR Governance. Transform passive documentation into active code guardrails",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Full autonomous governance for public repositories and small teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/zaxion-governance"
+ }
+]
