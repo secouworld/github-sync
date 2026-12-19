@@ -1,0 +1,1215 @@
+[
+ {
+  "name": "AgentMeter",
+  "slug": "agentmeter",
+  "publisher": "AgentMeter",
+  "publisher_login": "AgentMeter",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Know what every AI agent run costs — right in your PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with AgentMeter at no cost. Track one repository with full run history and automatic PR cost comments.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/agentmeter"
+ },
+ {
+  "name": "Airbrake",
+  "slug": "airbrake",
+  "publisher": "Airbrake",
+  "publisher_login": "airbrake",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Frictionless error monitoring and performance insights for your entire app stack",
+  "pricing": "Gratuit + payant (dès 59 $/mois)",
+  "plans": [
+   {
+    "name": "GitHub Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "GitHub Essential",
+    "price": "$59",
+    "monthlyPriceInCents": 5900,
+    "isPaid": true
+   },
+   {
+    "name": "GitHub Startup",
+    "price": "$129",
+    "monthlyPriceInCents": 12900,
+    "isPaid": true
+   },
+   {
+    "name": "GitHub Growth",
+    "price": "$299",
+    "monthlyPriceInCents": 29900,
+    "isPaid": true
+   },
+   {
+    "name": "GitHub Business",
+    "price": "$599",
+    "monthlyPriceInCents": 59900,
+    "isPaid": true
+   }
+  ],
+  "installations": 3819,
+  "url": "https://github.com/marketplace/airbrake"
+ },
+ {
+  "name": "All Quiet",
+  "slug": "all-quiet",
+  "publisher": "All Quiet",
+  "publisher_login": "AllQuietApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Connect GitHub with All Quiet to sync incidents and issues. Speed up resolution with automated, bidirectional workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free App - Paid All Quiet Subscription Needed. To use this application, your organization needs to have an active All Quiet (allquiet.app) subscription.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/all-quiet"
+ },
+ {
+  "name": "All Quiet EU",
+  "slug": "all-quiet-eu",
+  "publisher": "All Quiet",
+  "publisher_login": "AllQuietApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Connect GitHub with All Quiet EU to sync incidents and issues. Speed up resolution with automated, bidirectional workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "All Quiet — Free App - Paid All Quiet Subscription Needed. To use this application, your organization needs to have an active All Quiet EU (allquiet.eu) subscription.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/all-quiet-eu"
+ },
+ {
+  "name": "Breakwatch.ai",
+  "slug": "breakwatch-ai",
+  "publisher": "Breakwatch.ai",
+  "publisher_login": "breakwatch",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Know when a third-party API change will break your code. Maps your repo's API dependencies and alerts you by email or Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Solo. Free forever. Watch your most critical repo and get alerted before API breaking changes hit production.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/breakwatch-ai"
+ },
+ {
+  "name": "Bugfender app",
+  "slug": "bugfender-app",
+  "publisher": "Bugfender",
+  "publisher_login": "bugfender",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Log storage for your applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For indie developers and experimental applications",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 294,
+  "url": "https://github.com/marketplace/bugfender-app"
+ },
+ {
+  "name": "ByteChek",
+  "slug": "bytechek",
+  "publisher": "ByteChek",
+  "publisher_login": "bytechek",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Make Compliance Suck Less",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ByteChek. Make Compliance Suck Less",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/bytechek"
+ },
+ {
+  "name": "CatLight.io",
+  "slug": "catlight-io",
+  "publisher": "CatLight",
+  "publisher_login": "catlightio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Action Center for developers. Get desktop notifications for PRs, GitHub Actions and Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. For hobbyists and startups",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 271,
+  "url": "https://github.com/marketplace/catlight-io"
+ },
+ {
+  "name": "cicd.watch",
+  "slug": "cicd-watch",
+  "publisher": "cicd.watch",
+  "publisher_login": "cicd-watch",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Monitor every pipeline, cut CI waste, and track DORA metrics — across GitHub Actions and all your other CI/CD providers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Everything you need to monitor your CI/CD pipelines.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cicd-watch"
+ },
+ {
+  "name": "DebugBundle",
+  "slug": "debugbundle",
+  "publisher": "DebugBundle",
+  "publisher_login": "debugbundle",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Sends structured incident context into GitHub workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free GitHub App connection for DebugBundle automation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/debugbundle"
+ },
+ {
+  "name": "DeployLens",
+  "slug": "deploylens",
+  "publisher": "Actechivate Software",
+  "publisher_login": "Actechivate-Software",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "See where every change is. Right now",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Real-time deployment visibility. Requires a DeployLens account.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/deploylens"
+ },
+ {
+  "name": "Epsagon",
+  "slug": "epsagon",
+  "publisher": "Epsagon",
+  "publisher_login": "epsagon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "GitHub Integration with Epsagon",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Epsagon. Epsagon free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 59,
+  "url": "https://github.com/marketplace/epsagon"
+ },
+ {
+  "name": "Foresight",
+  "slug": "thundra-foresight",
+  "publisher": "Foresight",
+  "publisher_login": "runforesight",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "See you later on the other side",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free for open-source projects forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 361,
+  "url": "https://github.com/marketplace/thundra-foresight"
+ },
+ {
+  "name": "GitSpo",
+  "slug": "gitspo",
+  "publisher": "GitSpo",
+  "publisher_login": "gitspo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Analytics and Alerts for Open-Source",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for personal use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 591,
+  "url": "https://github.com/marketplace/gitspo"
+ },
+ {
+  "name": "Honeycomb.io",
+  "slug": "honeycomb-io",
+  "publisher": "Honeycomb",
+  "publisher_login": "honeycombio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Deployment Protection Rules",
+    "slug": "deployment-protection-rules"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Observability helps you understand what’s happening in production and debug issues fast",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Installing this App will allow for enabling the Github Actions Deployment Protection Rules with Honeycomb Queries.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 408,
+  "url": "https://github.com/marketplace/honeycomb-io"
+ },
+ {
+  "name": "JS Bundle Analyzer",
+  "slug": "js-bundle-analyzer",
+  "publisher": "Smooth Code",
+  "publisher_login": "smooth-code",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Keep your webpack bundle optimized over time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Bundle Analysis for private & public projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 631,
+  "url": "https://github.com/marketplace/js-bundle-analyzer"
+ },
+ {
+  "name": "logr",
+  "slug": "logr-info",
+  "publisher": "kozhurkin",
+  "publisher_login": "kozhurkin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "pretty logger and metric service",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/logr-info"
+ },
+ {
+  "name": "Lumbergh Cloud",
+  "slug": "lumbergh-cloud",
+  "publisher": "James Vogel",
+  "publisher_login": "voglster",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Monitor and manage AI coding sessions — stream terminals, track git activity, and share prompts from a single dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/lumbergh-cloud"
+ },
+ {
+  "name": "Moesif API Analytics and Monetization",
+  "slug": "moesif-api-insights",
+  "publisher": "Moesif",
+  "publisher_login": "Moesif",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Powerful API analytics and usage-based billing to monetize APIs",
+  "pricing": "Gratuit + payant (dès 100 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Grow",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$550",
+    "monthlyPriceInCents": 55000,
+    "isPaid": true
+   }
+  ],
+  "installations": 296,
+  "url": "https://github.com/marketplace/moesif-api-insights"
+ },
+ {
+  "name": "MyRepoBot",
+  "slug": "myrepobot",
+  "publisher": "Redwerk",
+  "publisher_login": "redwerk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Connect Github to Telegram, configure notifications, and keep up with your updates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free access to the app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/myrepobot"
+ },
+ {
+  "name": "Octostats Analytics",
+  "slug": "octostats-scoreboard",
+  "publisher": "Mobile First",
+  "publisher_login": "MobileFirstLLC",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Scoreboard for your public Github repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free user plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/octostats-scoreboard"
+ },
+ {
+  "name": "Oobeya | DORA Metrics",
+  "slug": "oobeya-dora-metrics",
+  "publisher": "Oobeya",
+  "publisher_login": "oobeyaio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Measure and track the most accurate DORA Metrics",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/oobeya-dora-metrics"
+ },
+ {
+  "name": "Polymer DLP for GitHub",
+  "slug": "polymer-dlp-for-github",
+  "publisher": "Polymer",
+  "publisher_login": "polymerhq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Polymer automatically detects & protects secrets, credentials, PII, & other sensitive data in GitHub repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Polymer DLP for GitHub. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 90,
+  "url": "https://github.com/marketplace/polymer-dlp-for-github"
+ },
+ {
+  "name": "Repohistory",
+  "slug": "repohistory",
+  "publisher": "Repohistory",
+  "publisher_login": "repohistory",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "GitHub repo analytics tool without 14 days limit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Track up to 1 GitHub repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1908,
+  "url": "https://github.com/marketplace/repohistory"
+ },
+ {
+  "name": "Rollbar",
+  "slug": "rollbar",
+  "publisher": "Rollbar",
+  "publisher_login": "rollbar",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Real-time, cross-platform crash reporting and error logging starting at $0/mo",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Essentials_25K",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   },
+   {
+    "name": "Essentials_50K",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   },
+   {
+    "name": "Advanced_25K",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   },
+   {
+    "name": "Essentials_100K",
+    "price": "$49",
+    "monthlyPriceInCents": 4900,
+    "isPaid": true
+   },
+   {
+    "name": "Advanced_50K",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Advanced_100K",
+    "price": "$129",
+    "monthlyPriceInCents": 12900,
+    "isPaid": true
+   },
+   {
+    "name": "Advanced_1500K",
+    "price": "$679",
+    "monthlyPriceInCents": 67900,
+    "isPaid": true
+   },
+   {
+    "name": "advanced_4000K",
+    "price": "$1,449",
+    "monthlyPriceInCents": 144900,
+    "isPaid": true
+   }
+  ],
+  "installations": 5876,
+  "url": "https://github.com/marketplace/rollbar"
+ },
+ {
+  "name": "Rootly",
+  "slug": "rootly-com",
+  "publisher": "Rootly",
+  "publisher_login": "rootlyhq",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Rootly is a Slack-native incident management app and platform that automates tedious manual work during incidents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 221,
+  "url": "https://github.com/marketplace/rootly-com"
+ },
+ {
+  "name": "SimpleOps - Performance, Uptime & Web Vitals Monitoring",
+  "slug": "simple-ops-peformance-uptime-monitoring",
+  "publisher": "DWorkS",
+  "publisher_login": "DWorkS",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Website web vitals, performance and uptime monitoring along with API and Server Monitoring",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/simple-ops-peformance-uptime-monitoring"
+ },
+ {
+  "name": "SOC 2 & ISO 27001 Readiness ",
+  "slug": "soc-2-iso-27001-readiness",
+  "publisher": "ControlMap",
+  "publisher_login": "ControlMap",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "This app reads your Github settings and metadata to collect evidence for your SOC 2 or ISO-27001 audit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ControlMap Github App. GitHub app to collect evidence from your GitHub environment connect it to ControlMap",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 102,
+  "url": "https://github.com/marketplace/soc-2-iso-27001-readiness"
+ },
+ {
+  "name": "Star Notifier",
+  "slug": "star-notifier",
+  "publisher": "Xiaodong DENG",
+  "publisher_login": "XD-DENG",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "To receive an email notification when there is new Star for your projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enjoy it!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 716,
+  "url": "https://github.com/marketplace/star-notifier"
+ },
+ {
+  "name": "Starhub Notifier",
+  "slug": "starhub-notifier",
+  "publisher": "intika",
+  "publisher_login": "intika",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "All about your Github account, public and private activity, stars count, downloads count, followers and much more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. You can donate to help with the server fees",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/starhub-notifier"
+ },
+ {
+  "name": "TeamTrace",
+  "slug": "teamtraceapp",
+  "publisher": "TeamTrace",
+  "publisher_login": "TeamTraceApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "TeamTrace is a work management and monitoring platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Contact Github and Teamtrace.app for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/teamtraceapp"
+ },
+ {
+  "name": "Typo App",
+  "slug": "typo-app",
+  "publisher": "typoapp",
+  "publisher_login": "typoapp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Automate engineering insights across Github, JIRA, Slack & remove dev blockers in real-time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free Forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1273,
+  "url": "https://github.com/marketplace/typo-app"
+ },
+ {
+  "name": "Warestack",
+  "slug": "warestack",
+  "publisher": "Warestack",
+  "publisher_login": "warestack",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "Check pull requests against your engineering standards using linked work, review evidence, and repository instructions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Manage every code change with best practices.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 248,
+  "url": "https://github.com/marketplace/warestack"
+ },
+ {
+  "name": "Waydev",
+  "slug": "waydev",
+  "publisher": "waydevinc",
+  "publisher_login": "waydevinc",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "AI-Powered Software Engineering Intelligence Platform",
+  "pricing": "Payant (dès 25 $/mois)",
+  "plans": [
+   {
+    "name": "WAYDEV PRO. Get CRYSTAL-CLEAR visibility to manage your team’s better and  increase productivity. Be a data-driven manager.",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   }
+  ],
+  "installations": 63,
+  "url": "https://github.com/marketplace/waydev"
+ },
+ {
+  "name": "WidgetGitBoard",
+  "slug": "widgetgitboard",
+  "publisher": "CHOI GIHWAN",
+  "publisher_login": "gihwan-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Monitoring",
+   "slug": "monitoring"
+  },
+  "description": "See what's happen in your github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/widgetgitboard"
+ }
+]
