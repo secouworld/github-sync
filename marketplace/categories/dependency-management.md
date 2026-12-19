@@ -1,0 +1,49 @@
+# SecouWorld Marketplace — Dependency management
+
+43 applications dans cette catégorie (données du 2026-12-19). Chaque lien « Ouvrir » redirige vers la page officielle GitHub Marketplace. Retour à l'[index](../README.md).
+
+| App | Éditeur | Description | Prix | Catégories | Lien |
+|---|---|---|---|---|---|
+| Adaptly | Adaptly | Copilot for dependency updates | Gratuit | Dependency management, AI Assisted | [Ouvrir](https://github.com/marketplace/adaptly) |
+| Black Duck Security | Black Duck Software, Inc. | Onboard SAST/SCA at scale, find and fix security and code quality issues in your code and open source | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/black-duck-security) |
+| Breakwatch.ai | Breakwatch.ai | Know when a third-party API change will break your code. Maps your repo's API dependencies and alerts you by email or Slack | Gratuit | Monitoring, Dependency management | [Ouvrir](https://github.com/marketplace/breakwatch-ai) |
+| Bytesafe Integration | Bitfront | Stay in control and keep unwanted dependencies out of your organization | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/bytesafe-integration) |
+| Container Registry | Container Registry | Best-in-class CNCF Harbor based Container Image Management for individuals, teams and organizations | Gratuit | Dependency management, Deployment | [Ouvrir](https://github.com/marketplace/container-registry) |
+| Contrast Security SCA | Contrast Security OSS | Automated software composition analysis at scale | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/contrast-security-sca) |
+| Cortia Codebase Maintenance | Cortia | Continuous codebase maintenance. Dependency upgrades, security patches, and backlog fixes — one review-ready PR at a time | Gratuit | Dependency management, Security | [Ouvrir](https://github.com/marketplace/cortia-codebase-maintenance) |
+| Dart Email validator | Hassan M. | A simple (but correct) Dart class for validating email addresses without using RegEx. Can also be used to validate emails wit | Gratuit | API management, Dependency management | [Ouvrir](https://github.com/marketplace/dart-email-validator) |
+| Debricked | OpenText Core Software Composition Analysis (Debricked) | Automatically identify, fix and prevent vulnerabilities in your open source dependencies | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/debricked) |
+| Decca-Maven | Bing-ok | A bot, which diagnoses dependency conflict issues for Maven-Java projects (http://www.watchman-pypi.com/decca) | Gratuit | Dependency management, AI Assisted | [Ouvrir](https://github.com/marketplace/decca-maven) |
+| DepChecker Bot | Ryan Yost | Find and fix npm dependency issues during code reviews | Gratuit | Code review, Dependency management | [Ouvrir](https://github.com/marketplace/depchecker-bot) |
+| Dependabot-Slack-Integration | Canarys Automations | This Azure Function App helps you to integrate Dependabot alerts to your slack channels | Gratuit | Utilities, Dependency management | [Ouvrir](https://github.com/marketplace/dependabot-slack-integration) |
+| Depfu | Depfu | Automated dependency updates done right | Gratuit + payant (dès 29 $/mois) | Dependency management | [Ouvrir](https://github.com/marketplace/depfu) |
+| DepsHub App | DepsHub | Update all your dependencies on autopilot | Gratuit | Dependency management, AI Assisted | [Ouvrir](https://github.com/marketplace/depshub-app) |
+| Dpulls | Dpulls | Mark a pull request as depending on another | Gratuit | Code review, Dependency management | [Ouvrir](https://github.com/marketplace/dpulls) |
+| EdgeBit Security | EdgeBit | Real-time SCA tool to find issues in your supply chain and rank threats with context from production execution | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/edgebit-security) |
+| Grit App | Grit | Software maintenance on autopilot | Gratuit | AI Assisted, Dependency management | [Ouvrir](https://github.com/marketplace/grit-app) |
+| InfieldAI | InfieldAI | Data powered dependency upgrades | Gratuit | Dependency management, Security | [Ouvrir](https://github.com/marketplace/infieldai) |
+| JellyBeanBot | Jelly Bean Jar | An app that scans your repo for jellybean.yml files and syncs the details with your Jelly Bean Jar account | Gratuit | Reporting, Dependency management | [Ouvrir](https://github.com/marketplace/jellybeanbot) |
+| Jetify Cloud | Jetify | Spin up a cloud development environment on the edge in seconds. Deploy to Jetify Cloud with 1-click | Gratuit | Container CI, Dependency management | [Ouvrir](https://github.com/marketplace/devbox-cloud) |
+| JS Bundle Analyzer | Smooth Code | Keep your webpack bundle optimized over time | Gratuit | Monitoring, Dependency management | [Ouvrir](https://github.com/marketplace/js-bundle-analyzer) |
+| LeftSize | LeftSize — Dependabot for cloud waste. | Cloud cost, security & governance issues delivered directly to developers as GitHub issues. Shift left, fix fast | Gratuit | Utilities, Dependency management | [Ouvrir](https://github.com/marketplace/leftsize) |
+| Licensable | LQM Studio | Out-of-the-box open source licenses compliance reports | Gratuit | Dependency management, Open Source management | [Ouvrir](https://github.com/marketplace/licensable) |
+| LocaleBadger | Arsawatt | LocaleBadger automates the internationalization (i18n) and localization (l10n) of software repositories: Rails, Gatsby, React | Gratuit | Localization, Dependency management | [Ouvrir](https://github.com/marketplace/localebadger) |
+| nemabot | Nema | Keep your engineering data up-to-date with your code | Gratuit | Dependency management, Project management | [Ouvrir](https://github.com/marketplace/nemabot) |
+| OpenSCA SaaS OAuth | Xmirror Security | OpenSCA is an open source solution to check your software for supply chain security risks | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/opensca-saas-oauth) |
+| PackjGuard | Ossillate Inc. | Hardens your repo, detects dependency confusion & typo-squatting attempts, blocks malicious/risky open-source dependencies | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/packjguard) |
+| Phylum | Phylum | Automate software supply chain security to prevent malware, vulnerabilities, and other risks | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/phylum-io) |
+| Private Dependency Graph | conformal.link | Resolves dependencies/dependents in your GitHub organization | Gratuit | Dependency management | [Ouvrir](https://github.com/marketplace/private-dependency-graph) |
+| QuietMerge | Quietmerge | Auto-merge the safe Terraform dependency PRs. Flag the ones that aren't | Gratuit | Dependency management, Code review | [Ouvrir](https://github.com/marketplace/quietmerge) |
+| Releases Tracker | Kirill Groshkov | Keep track of new releases | Gratuit | Open Source management, Dependency management | [Ouvrir](https://github.com/marketplace/releases-tracker) |
+| Renovate | Mend.io | Dependency Automation service by Mend.io | Gratuit | Dependency management, Security | [Ouvrir](https://github.com/marketplace/renovate) |
+| Replokit | PrahaladaSumiran Techlabs Private Limited | Inventory every cloud, database & AI service your repos depend on — and surface forgotten infrastructure | Gratuit | Dependency management, Code quality | [Ouvrir](https://github.com/marketplace/replokit) |
+| Repman - PHP Repository Manager | Repman | Repman lets you manage private PHP Composer dependencies and speed up Packagist downloads up to 80% with a dedicated CDN | Gratuit | Dependency management | [Ouvrir](https://github.com/marketplace/repman-php-repository-manager) |
+| SafeDep | SafeDep | SafeDep scans open source packages for malicious code before they are introduced in your repositories | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/safedep) |
+| Scantist DevSecOps | Scantist | Proactive vulnerability management and license compliance for your third-party components | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/scantist-sca) |
+| Snyk | Snyk | Find, fix (and prevent!) known vulnerabilities in your code | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/snyk) |
+| Socket Security | Socket | Developer-first security platform that protects your code from both vulnerable and malicious dependencies | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/socket-security) |
+| StackAid | StackAid | Fund all your open source dependencies | Gratuit | Dependency management, Utilities | [Ouvrir](https://github.com/marketplace/stackaid) |
+| Threatrix | Threatrix, Inc. | Audit quality, snippet level, open source security and license compliance in build-time with auto-remediation | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/threatrix) |
+| watchman-pypi | watchman-pypi | A bot, which continuously monitors dependency conflicts for millions of Python libraries in PyPI ecosystem | Gratuit | Dependency management, AI Assisted | [Ouvrir](https://github.com/marketplace/watchman-pypi) |
+| WP Package Editor | Recuweb.com | The core functionality of WP Package Editor (WP2E) is to create and manage installation packages for WordPress | Gratuit | Dependency management, Deployment | [Ouvrir](https://github.com/marketplace/wp-package-editor) |
+| Xygeni Security | Xygeni | Find, fix, and block vulnerabilities, secrets, misconfigurations, malware & supply chain attacks in your code and pipelines | Gratuit | Security, Dependency management | [Ouvrir](https://github.com/marketplace/xygeni-security) |

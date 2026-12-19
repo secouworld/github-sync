@@ -1,0 +1,34 @@
+name: SecouWorld Marketplace - mise à jour
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Régénérer l'annuaire
+        run: python scripts/marketplace_sync.py --delay 1.5
+      - name: Commiter les changements
+        run: |
+          git config user.name "SecouWorld Marketplace Bot"
+          git config user.email "noreply@users.noreply.github.com"
+          git add marketplace
+          if git diff --cached --quiet; then echo "Aucun changement"; else
+            git commit -m "marketplace: mise à jour automatique"
+            git push
+          fi
+      - name: Mettre à jour les branches par catégorie
+        run: python scripts/marketplace_branches.py --push

@@ -1,0 +1,224 @@
+{
+ "total_announced": 1389,
+ "collected": 1389,
+ "missing_from_global": [],
+ "categories": [
+  {
+   "category": "agent-apps",
+   "annonce": 9,
+   "listees": 9,
+   "connues": 9,
+   "manquantes": []
+  },
+  {
+   "category": "ai-assisted",
+   "annonce": 352,
+   "listees": 349,
+   "connues": 352,
+   "manquantes": []
+  },
+  {
+   "category": "api-management",
+   "annonce": 55,
+   "listees": 55,
+   "connues": 55,
+   "manquantes": []
+  },
+  {
+   "category": "backup-utilities",
+   "annonce": 14,
+   "listees": 14,
+   "connues": 14,
+   "manquantes": []
+  },
+  {
+   "category": "chat",
+   "annonce": 44,
+   "listees": 44,
+   "connues": 44,
+   "manquantes": []
+  },
+  {
+   "category": "code-quality",
+   "annonce": 185,
+   "listees": 183,
+   "connues": 185,
+   "manquantes": []
+  },
+  {
+   "category": "code-review",
+   "annonce": 287,
+   "listees": 286,
+   "connues": 287,
+   "manquantes": []
+  },
+  {
+   "category": "code-scanning-ready",
+   "annonce": 16,
+   "listees": 16,
+   "connues": 16,
+   "manquantes": []
+  },
+  {
+   "category": "code-search",
+   "annonce": 13,
+   "listees": 13,
+   "connues": 13,
+   "manquantes": []
+  },
+  {
+   "category": "container-ci",
+   "annonce": 7,
+   "listees": 7,
+   "connues": 7,
+   "manquantes": []
+  },
+  {
+   "category": "continuous-integration",
+   "annonce": 187,
+   "listees": 187,
+   "connues": 179,
+   "manquantes": []
+  },
+  {
+   "category": "dependency-management",
+   "annonce": 43,
+   "listees": 43,
+   "connues": 43,
+   "manquantes": []
+  },
+  {
+   "category": "deployment",
+   "annonce": 99,
+   "listees": 99,
+   "connues": 99,
+   "manquantes": []
+  },
+  {
+   "category": "deployment-protection-rules",
+   "annonce": 4,
+   "listees": 4,
+   "connues": 4,
+   "manquantes": []
+  },
+  {
+   "category": "desktop-tools",
+   "annonce": 33,
+   "listees": 33,
+   "connues": 33,
+   "manquantes": []
+  },
+  {
+   "category": "ides",
+   "annonce": 23,
+   "listees": 23,
+   "connues": 23,
+   "manquantes": []
+  },
+  {
+   "category": "learning",
+   "annonce": 31,
+   "listees": 31,
+   "connues": 31,
+   "manquantes": []
+  },
+  {
+   "category": "localization",
+   "annonce": 17,
+   "listees": 17,
+   "connues": 17,
+   "manquantes": []
+  },
+  {
+   "category": "mobile",
+   "annonce": 17,
+   "listees": 17,
+   "connues": 17,
+   "manquantes": []
+  },
+  {
+   "category": "mobile-ci",
+   "annonce": 6,
+   "listees": 6,
+   "connues": 6,
+   "manquantes": []
+  },
+  {
+   "category": "monitoring",
+   "annonce": 76,
+   "listees": 76,
+   "connues": 76,
+   "manquantes": []
+  },
+  {
+   "category": "open-source-management",
+   "annonce": 63,
+   "listees": 63,
+   "connues": 63,
+   "manquantes": []
+  },
+  {
+   "category": "project-management",
+   "annonce": 230,
+   "listees": 230,
+   "connues": 216,
+   "manquantes": []
+  },
+  {
+   "category": "publishing",
+   "annonce": 35,
+   "listees": 35,
+   "connues": 35,
+   "manquantes": []
+  },
+  {
+   "category": "reporting",
+   "annonce": 82,
+   "listees": 82,
+   "connues": 82,
+   "manquantes": []
+  },
+  {
+   "category": "security",
+   "annonce": 187,
+   "listees": 186,
+   "connues": 179,
+   "manquantes": []
+  },
+  {
+   "category": "support",
+   "annonce": 38,
+   "listees": 38,
+   "connues": 38,
+   "manquantes": []
+  },
+  {
+   "category": "sustainability",
+   "annonce": 2,
+   "listees": 2,
+   "connues": 2,
+   "manquantes": []
+  },
+  {
+   "category": "testing",
+   "annonce": 72,
+   "listees": 72,
+   "connues": 72,
+   "manquantes": []
+  },
+  {
+   "category": "time-tracking",
+   "annonce": 25,
+   "listees": 25,
+   "connues": 25,
+   "manquantes": []
+  },
+  {
+   "category": "utilities",
+   "annonce": 561,
+   "listees": 553,
+   "connues": 214,
+   "manquantes": []
+  }
+ ]
+}
