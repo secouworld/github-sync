@@ -1105,6 +1105,75 @@
   "url": "https://github.com/marketplace/ghweekly"
  },
  {
+  "name": "Git X-Modules",
+  "slug": "git-x-modules",
+  "publisher": "TMate Software",
+  "publisher_login": "tmate",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Utilities",
+   "slug": "utilities"
+  },
+  "description": "A better way to manage modular Git projects",
+  "pricing": "Gratuit + payant (dès 39 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Individuals and teams up to 25 users",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   },
+   {
+    "name": "Small Teams - up to 50 users",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Growing Teams - up to 100 users",
+    "price": "$159",
+    "monthlyPriceInCents": 15900,
+    "isPaid": true
+   },
+   {
+    "name": "Medium Teams - up to 250 users",
+    "price": "$299",
+    "monthlyPriceInCents": 29900,
+    "isPaid": true
+   },
+   {
+    "name": "Large Teams - up to 500 users",
+    "price": "$440",
+    "monthlyPriceInCents": 44000,
+    "isPaid": true
+   },
+   {
+    "name": "Huge Teams - up to 1000 users",
+    "price": "$690",
+    "monthlyPriceInCents": 69000,
+    "isPaid": true
+   }
+  ],
+  "installations": 387,
+  "url": "https://github.com/marketplace/git-x-modules"
+ },
+ {
   "name": "gitenvs.com",
   "slug": "gitenvs-com",
   "publisher": "gitenvs",

@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Utilities
 
-109 applications dont Utilities est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+110 applications dont Utilities est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | getAddress() | getAddress() | Simple APIs for UK addresses | Gratuit | [Page officielle](https://github.com/marketplace/getaddress) |
 | gg CLI | gg | gg is Git with less typing | Gratuit | [Page officielle](https://github.com/marketplace/gg-cli) |
 | GHWeekly | Zhen Zhang | Display weekly Github activities | Gratuit | [Page officielle](https://github.com/marketplace/ghweekly) |
+| Git X-Modules | TMate Software | A better way to manage modular Git projects | Gratuit + payant (dès 39 $/mois) | [Page officielle](https://github.com/marketplace/git-x-modules) |
 | gitenvs.com | gitenvs | gitenvs is a "git" tool to automatically maintain "testing" environment branches | Gratuit | [Page officielle](https://github.com/marketplace/gitenvs-com) |
 | GitFleet App | gitfleet | Automate any task on Github. Simple, mega-flexible and super-fast | Gratuit | [Page officielle](https://github.com/marketplace/gitfleet-app) |
 | GitLatch | Ἑκάεργος | GitLatch lets you source control your Office .docx, .xlsx and .pptx files with GitHub | Gratuit | [Page officielle](https://github.com/marketplace/gitlatch) |
