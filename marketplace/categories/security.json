@@ -1,0 +1,4614 @@
+[
+ {
+  "name": "Accurics",
+  "slug": "accurics",
+  "publisher": "Accurics (now Tenable.cs)",
+  "publisher_login": "accurics",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Detect policy violations across Infrastructure as Code and programmatically fix them with automated pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Scan Infrastructure as Code for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 289,
+  "url": "https://github.com/marketplace/accurics"
+ },
+ {
+  "name": "Aceiss for GitHub",
+  "slug": "aceiss-for-github",
+  "publisher": "Aceiss",
+  "publisher_login": "aceiss",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Protect against cyber attacks by revealing unauthorized access to repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Recommended: 1 – 10,000 Users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/aceiss-for-github"
+ },
+ {
+  "name": "Aikido Security",
+  "slug": "aikido-security",
+  "publisher": "Aikido Security",
+  "publisher_login": "AikidoSec",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Prevent security issues before they become threats",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Our self-service solution for development teams or sole developers to secure your most concerning project. Free forever, with no limit to the number of users on your team.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 95245,
+  "url": "https://github.com/marketplace/aikido-security"
+ },
+ {
+  "name": "Apiiro Guardian Agent",
+  "slug": "apiiro-application-security-platform",
+  "publisher": "Apiiro",
+  "publisher_login": "apiiro",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Prevent coding agents from generating vulnerable and non-compliant code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "14 Days Free. Proactively fix critical risks",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 282,
+  "url": "https://github.com/marketplace/apiiro-application-security-platform"
+ },
+ {
+  "name": "AppSweep",
+  "slug": "appsweep",
+  "publisher": "Guardsquare",
+  "publisher_login": "Guardsquare",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Mobile app security scanning built for developers with intuitive issue navigation and clear, actionable feedback",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Mobile Application Security Testing. GitHub app is free to use with a registered AppSweep account from Guardsquare",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 742,
+  "url": "https://github.com/marketplace/appsweep"
+ },
+ {
+  "name": "Aristiun aribot",
+  "slug": "aristiun-aribot",
+  "publisher": "Aristiun",
+  "publisher_login": "Aristiun-B-V",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Security and compliance insights for your code supply chain, automates threat modelling and assess cloud infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Aribot provides comprehensive security and compliance insights for your code supply chain (CI/CD pipelines) and cloud infrastructure (platform security). By integrating with development and deployment pipelines, Aribot delivers traceable security through automated threat modeling, enhancing your organization's overall security posture.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/aristiun-aribot"
+ },
+ {
+  "name": "ArmorCode App",
+  "slug": "armorcode-app",
+  "publisher": "ArmorCode Inc",
+  "publisher_login": "armor-code",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AppSecOps Delivered - Your 10x AppSec Force Multiplier",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Only for ArmorCode paid customers. This app is used to authenticate with your Github organisation.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 532,
+  "url": "https://github.com/marketplace/armorcode-app"
+ },
+ {
+  "name": "Arnica Pipelineless Application Security",
+  "slug": "arnica-software-supply-chain-security",
+  "publisher": "Arnica",
+  "publisher_login": "arnica-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Protect your source code and products. Actively mitigate secrets, SCA, licenses, IaC, SAST and low package reputation risks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free and unlimited visibility of your code risks and secrets across all GitHub organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1799,
+  "url": "https://github.com/marketplace/arnica-software-supply-chain-security"
+ },
+ {
+  "name": "Astriguard",
+  "slug": "astriguard",
+  "publisher": "Prodev Innovations",
+  "publisher_login": "Prodev-Innovations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Compliance Automation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For solo developers and open-source projects getting started with compliance.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/astriguard"
+ },
+ {
+  "name": "Black Duck Security",
+  "slug": "black-duck-security",
+  "publisher": "Black Duck Software, Inc.",
+  "publisher_login": "blackduck-inc",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Onboard SAST/SCA at scale, find and fix security and code quality issues in your code and open source",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. App for Black Duck Customers (Polaris, Coverity, Black Duck SCA)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 386,
+  "url": "https://github.com/marketplace/black-duck-security"
+ },
+ {
+  "name": "BlueOptima Secrets Detection",
+  "slug": "blueoptima-secrets-detection",
+  "publisher": "BlueOptima",
+  "publisher_login": "blueoptimaltd",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Auto-scan every PR for secrets—stay secure without leaving GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Offering. For BlueOptima License Holders",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/blueoptima-secrets-detection"
+ },
+ {
+  "name": "Bridgecrew",
+  "slug": "bridgecrew",
+  "publisher": "PANW AppSec",
+  "publisher_login": "bridgecrewio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find and fix security and compliance issues in Terraform, AWS Cloudformation, ARM templates, Kubernetes, and more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community plan. Find & fix security and compliance issues in Terraform and AWS CloudFormation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4785,
+  "url": "https://github.com/marketplace/bridgecrew"
+ },
+ {
+  "name": "Bright Security",
+  "slug": "nexploit-app",
+  "publisher": "Bright Security",
+  "publisher_login": "BrightSec",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Bright is a powerful dynamic App & API security testing (DAST) platform that security teams trust and developers love",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "GitHub Integration. Allow Bright to integrate with GitHub and automatically post found issues and vulnerabilities in personal or organization based repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 515,
+  "url": "https://github.com/marketplace/nexploit-app"
+ },
+ {
+  "name": "Bright Security Agent",
+  "slug": "bright-security-agent",
+  "publisher": "Bright Security",
+  "publisher_login": "BrightSec",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Bright agent for dynamic security scanning, fixing confirmed issues, and validating remediations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Available to all GitHub organizations with a free 14-day trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 113,
+  "url": "https://github.com/marketplace/bright-security-agent"
+ },
+ {
+  "name": "Bytesafe Integration",
+  "slug": "bytesafe-integration",
+  "publisher": "Bitfront",
+  "publisher_login": "bitfront-se",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Stay in control and keep unwanted dependencies out of your organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "On Us (Free). Bytesafe Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 144,
+  "url": "https://github.com/marketplace/bytesafe-integration"
+ },
+ {
+  "name": "Chainguard",
+  "slug": "chainguard-dev",
+  "publisher": "Chainguard",
+  "publisher_login": "chainguard-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Guardener is Chainguard's GitHub automation app",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Guardener is Chainguard's GitHub automation app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 318,
+  "url": "https://github.com/marketplace/chainguard-dev"
+ },
+ {
+  "name": "Clayton for GitHub",
+  "slug": "clayton-for-github",
+  "publisher": "Gearset Code Reviews",
+  "publisher_login": "spaceheroes",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Your complete Salesforce code reviewer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free 30 day trial. Clayton is the developer-first solution that catches, blocks, and automatically fixes bad code, helping you build secure and well-architected Salesforce applications, fast.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 579,
+  "url": "https://github.com/marketplace/clayton-for-github"
+ },
+ {
+  "name": "Cloudback: GitHub Backup & Restore",
+  "slug": "cloudback",
+  "publisher": "Cloudback",
+  "publisher_login": "cloudback",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "SOC 2 Type II encrypted GitHub backups: repos, issues, PRs, LFS and more. Self-service restore, BYO storage, per-repo pricing",
+  "pricing": "Gratuit + payant (dès 20 $/mois)",
+  "plans": [
+   {
+    "name": "Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "10 units",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   },
+   {
+    "name": "Per 100 repositories monthly plan",
+    "price": "$75",
+    "monthlyPriceInCents": 7500,
+    "isPaid": true
+   },
+   {
+    "name": "Per 1000 repositories monthly plan",
+    "price": "$500",
+    "monthlyPriceInCents": 50000,
+    "isPaid": true
+   }
+  ],
+  "installations": 1661,
+  "url": "https://github.com/marketplace/cloudback"
+ },
+ {
+  "name": "CloudEnv HQ",
+  "slug": "cloudenv-hq",
+  "publisher": "Lucas Carlson",
+  "publisher_login": "cardmagic",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Keep Your Environmental Variables Secure And In Sync",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 1 app, 1 user, free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cloudenv-hq"
+ },
+ {
+  "name": "CNP for DevOps",
+  "slug": "cnp-for-devops",
+  "publisher": "Radware Cloud Native Protector",
+  "publisher_login": "RadwareCloudNativeProtector",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Infrastructure-as-Code (IaC) scan functionality from Cloud Native Protector (CNP)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CNP. Free plan for CNP for DevOps",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/cnp-for-devops"
+ },
+ {
+  "name": "CodeCargo",
+  "slug": "codecargo-with-cargowall",
+  "publisher": "CodeCargo",
+  "publisher_login": "code-cargo",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Migrate repositories and pipelines to GitHub Actions with AI, from Jenkins, Azure DevOps, GitLab and Bitbucket",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CodeCargo Starter. Start your migration to GitHub Actions, free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 196,
+  "url": "https://github.com/marketplace/codecargo-with-cargowall"
+ },
+ {
+  "name": "Compliance Shield",
+  "slug": "compliance-shield",
+  "publisher": "Anupam Mukherjee",
+  "publisher_login": "anupam1982",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated security and compliance scanner for GitHub pull requests and repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Detect secrets, insecure code, and compliance violations in pull requests and repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/compliance-shield"
+ },
+ {
+  "name": "ComplyJet Github Integration",
+  "slug": "complyjet-github-integration",
+  "publisher": "upendracj",
+  "publisher_login": "upendracj",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Connect ComplyJet to GitHub to automate compliance checks and fetch repo, branch, and PR data for security monitoring",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with ComplyJet Subscription. With your ComplyJet subscription, you'll have unlimited access to all of our integrations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 98,
+  "url": "https://github.com/marketplace/complyjet-github-integration"
+ },
+ {
+  "name": "Contrast Security SCA",
+  "slug": "contrast-security-sca",
+  "publisher": "Contrast Security OSS",
+  "publisher_login": "Contrast-Security-OSS",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated software composition analysis at scale",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Contrast Security. Automated software composition analysis",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 252,
+  "url": "https://github.com/marketplace/contrast-security-sca"
+ },
+ {
+  "name": "Corgea",
+  "slug": "corgea",
+  "publisher": "Corgea",
+  "publisher_login": "Corgea",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Security & quality for agents and humans — SAST, SCA, secrets, IaC, containers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Start using Corgea for free today to secure your applications through and through.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 843,
+  "url": "https://github.com/marketplace/corgea"
+ },
+ {
+  "name": "Cyscale Security",
+  "slug": "cyscale-security",
+  "publisher": "Cyscale - Cloud Security",
+  "publisher_login": "cyscale",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find, prioritize, and remediate cloud and code security risks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free - covering cloud, data, and code security. Included in the Cyscale Platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/cyscale-security"
+ },
+ {
+  "name": "Data Theorem (SAST)",
+  "slug": "data-theorem-sast",
+  "publisher": "Data Theorem",
+  "publisher_login": "datatheorem",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find & fix security vulnerabilities as code is written",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard Subscription. Linked to your Data Theorem subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 219,
+  "url": "https://github.com/marketplace/data-theorem-sast"
+ },
+ {
+  "name": "Debricked",
+  "slug": "debricked",
+  "publisher": "OpenText Core Software Composition Analysis (Debricked)",
+  "publisher_login": "debricked",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automatically identify, fix and prevent vulnerabilities in your open source dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2768,
+  "url": "https://github.com/marketplace/debricked"
+ },
+ {
+  "name": "Debuggix",
+  "slug": "debuggix",
+  "publisher": "Lucky",
+  "publisher_login": "Lucky3mc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "9-engine code security scanner with AI noise filtering. Free for public repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 10 public repo scans per month with all 9 engines",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/debuggix"
+ },
+ {
+  "name": "DigitSec - Security for Salesforce",
+  "slug": "digitsec-security-for-salesforce",
+  "publisher": "DigitSec Inc",
+  "publisher_login": "DigitSec-Inc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated security scanning for Salesforce. Application security testing. Find & fix vulnerabilities in code & configuration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "DigitSec Trial Plan. DigitSec for Salesforce licenses : No per user pricing and no limit on number of security scans. No additional charges for scratch or dev Orgs. Per production Org APEX size post trial.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/digitsec-security-for-salesforce"
+ },
+ {
+  "name": "DoControl.io",
+  "slug": "docontrol-io",
+  "publisher": "DoControl",
+  "publisher_login": "docontrol-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "No-Code SaaS Security Platform - Modernizing DLP and CASB to secure SaaS data",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "DoControl GitHub App. Available for DoControl users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 83,
+  "url": "https://github.com/marketplace/docontrol-io"
+ },
+ {
+  "name": "Drata (Version Control)",
+  "slug": "drata-version-control",
+  "publisher": "Drata",
+  "publisher_login": "drata",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "The Drata (Version Control) app uses read-only repo access to continuously monitor your SOC 2 compliance posture",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with SaaS subscription to Drata. With your Drata SaaS subscription, you'll have unlimited access to all of our integrations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7264,
+  "url": "https://github.com/marketplace/drata-version-control"
+ },
+ {
+  "name": "ECZ-ID Agent Trust",
+  "slug": "ecz-id-agent-trust",
+  "publisher": "Ecocitizenz",
+  "publisher_login": "Ecocitizenz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Checks agent manifests, operator identity, API bindings, and evidence posture",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free deterministic agent-manifest and reference checks for selected repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/ecz-id-agent-trust"
+ },
+ {
+  "name": "ECZ-ID MCP & Agent Check",
+  "slug": "ecz-id-mcp-agent-check",
+  "publisher": "Ecocitizenz",
+  "publisher_login": "Ecocitizenz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Checks MCP and agent configuration for package, version, and endpoint drift",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free deterministic MCP and agent configuration checks for selected repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/ecz-id-mcp-agent-check"
+ },
+ {
+  "name": "EDAMAME Hub",
+  "slug": "edamame-hub",
+  "publisher": "EDAMAME Technologies",
+  "publisher_login": "edamametechnologies",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Audit your GitHub Enterprise security activity and connect your organization to the EDAMAME Hub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to GitHub Enterprise security audits through the EDAMAME Hub.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/edamame-hub"
+ },
+ {
+  "name": "EdgeBit Security",
+  "slug": "edgebit-security",
+  "publisher": "EdgeBit",
+  "publisher_login": "edgebitio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Real-time SCA tool to find issues in your supply chain and rank threats with context from production execution",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. EdgeBit for GitHub, connected to the EdgeBit security platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/edgebit-security"
+ },
+ {
+  "name": "Endor Labs AgentHQ Plugin",
+  "slug": "endor-labs-agenthq-plugin",
+  "publisher": "Endor Labs",
+  "publisher_login": "endorlabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Endor Labs brings dependency security intelligence to GitHub Copilot and AgentHQ",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Endor Labs Developer Edition. Developer Edition is a free tier that gives individual developers access to the AURI MCP Server and CLI. It includes SAST, SCA, secrets detection, and malicious package detection.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 57,
+  "url": "https://github.com/marketplace/endor-labs-agenthq-plugin"
+ },
+ {
+  "name": "Enterprise Github DLP",
+  "slug": "gamma-data-leak-prevention",
+  "publisher": "Gamma Networks",
+  "publisher_login": "Gamma-Networks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI powered enterprise ready cloud data discovery, data classification and data loss prevention platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Gamma uses AI & ML to identify credentials, sensitive data and sensitive files in Github repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/gamma-data-leak-prevention"
+ },
+ {
+  "name": "EvidentTrail",
+  "slug": "evidenttrail",
+  "publisher": "elvirus839",
+  "publisher_login": "elvirus839",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automate SOC 2 & ISO 27001 GitHub evidence. 60 seconds vs 20 hours of manual work. Audit-ready packs, drift detection",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early Access. Free during Early Access. Continuous SOC 2 + ISO 27001 evidence packs from GitHub. Pricing will be introduced later with advance notice.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/evidenttrail"
+ },
+ {
+  "name": "Evil Merge Detector",
+  "slug": "evil-merge-detector",
+  "publisher": "fimskiy",
+  "publisher_login": "fimskiy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Detect merge commits that introduce code not present in either parent branch",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For everyone — public and private repositories, unlimited PR scans, scan history dashboard.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/evil-merge-detector"
+ },
+ {
+  "name": "Extant DevSecOps",
+  "slug": "extant-devsecops",
+  "publisher": "Extant Security",
+  "publisher_login": "xtnt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Speed up your remediation cycles for security vulnerabilities with Extant DevSecOps pipeline tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Extant GitHub App will push tasks to your repo's Issues list at your request.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 96,
+  "url": "https://github.com/marketplace/extant-devsecops"
+ },
+ {
+  "name": "fuzzit.dev",
+  "slug": "fuzzit-dev",
+  "publisher": "fuzzit (now part of GitLab)",
+  "publisher_login": "fuzzitdev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Continuous Fuzzing for C/C++/Java/Golang/Rust & Swift integrated with your current CI/CD workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for OSS and public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 488,
+  "url": "https://github.com/marketplace/fuzzit-dev"
+ },
+ {
+  "name": "Garnet Secrets Scanner (deprecated)",
+  "slug": "garnet-scanner",
+  "publisher": "Garnet Labs",
+  "publisher_login": "garnet-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Real-time secrets detection, alerting and remediation in your PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community . Free tier for individual developers, small teams and open source projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/garnet-scanner"
+ },
+ {
+  "name": "GitGuardian",
+  "slug": "gitguardian",
+  "publisher": "GitGuardian",
+  "publisher_login": "GitGuardian",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Secrets visibility & intelligence platform, #1 security app on GitHub. Secures credentials behind code, machines & AI agents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free monitoring on public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 593541,
+  "url": "https://github.com/marketplace/gitguardian"
+ },
+ {
+  "name": "GitSentry.dev",
+  "slug": "gitsentry-dev",
+  "publisher": "Ayodeji Moronkeji",
+  "publisher_login": "d-beloved",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-powered security scanner for every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individual developers exploring AI-generated code risks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/gitsentry-dev"
+ },
+ {
+  "name": "GitSnitch App",
+  "slug": "gitsnitch-app",
+  "publisher": "GitSnitch App",
+  "publisher_login": "gitsnitchapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Real-time security alerts for your GitHub organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "GitSnitch Free Tier. Real-time security alerts for your GitHub organization.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/gitsnitch-app"
+ },
+ {
+  "name": "Greenlit.sh",
+  "slug": "greenlit-sh",
+  "publisher": "Greenlit.sh",
+  "publisher_login": "greenlit-sh",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Security gate for AI-generated code on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Every check, on public and private repos, free during the beta.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/greenlit-sh"
+ },
+ {
+  "name": "GuardRails",
+  "slug": "guardrails",
+  "publisher": "GuardRails",
+  "publisher_login": "guardrailsio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "GuardRails provides continuous security feedback for modern development teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. For teams that are just getting started. Paid plans and trials are available in the GuardRails dashboard.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3403,
+  "url": "https://github.com/marketplace/guardrails"
+ },
+ {
+  "name": "HackerOne for GitHub",
+  "slug": "hackerone-for-github",
+  "publisher": "HackerOne",
+  "publisher_login": "Hacker0x01",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "HackerOne streamlines workflow between security & development to speed response, track GitHub issues & remediate faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/hackerone-for-github"
+ },
+ {
+  "name": "Hackrate (Issues and Security Advisories)",
+  "slug": "hackrate-issues",
+  "publisher": "Hackrate",
+  "publisher_login": "hckrt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Create and sync GitHub Issues from Hackrate bug bounty reports, with automatic status updates on close/reopen",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "GitHub Issues Integration (Included). Create and sync GitHub Issues from Hackrate reports with repository allowlisting and close/reopen status sync",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/hackrate-issues"
+ },
+ {
+  "name": "HAIEC - No AI Testing AI - Deterministic AI Security and Assurance ",
+  "slug": "haiec-compliance",
+  "publisher": "Subodh Kc",
+  "publisher_login": "subodhkc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "HAIEC identify exposed capabilities, consequential actions, authorization boundaries, and Compliance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. HAIEC Compliance is a lightweight GitHub App that collects deterministic, read-only compliance evidence from repository metadata",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/haiec-compliance"
+ },
+ {
+  "name": "Heeler Application Security Platform",
+  "slug": "heeler-application-security-platform",
+  "publisher": "Heeler Security Inc",
+  "publisher_login": "heelerai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Runtime fixability-first SCA: know what’s exploitable, what’s safe to upgrade, and auto generate PRs for fixes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "List Pricing. Pricing is based on the number of contributing developers—those who have committed to a monitored private repository in the last 90 days. Contributions to public (open source) repositories are not counted in this definition.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 159,
+  "url": "https://github.com/marketplace/heeler-application-security-platform"
+ },
+ {
+  "name": "iacbot",
+  "slug": "iacbot",
+  "publisher": "Soluble (Lacework)",
+  "publisher_login": "soluble-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Identify and fix IaC problems in your PRs (Terraform, CloudFormation Kubernetes, and Helm)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 430,
+  "url": "https://github.com/marketplace/iacbot"
+ },
+ {
+  "name": "IAM Security Monitoring",
+  "slug": "iam-security-monitoring",
+  "publisher": "Cloudanix Security",
+  "publisher_login": "Cloudanix",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Ensures IAM Best practices are followed by your team to keep your source code safe. Alerts when there is violation detected",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer. It's a free plan which ensures that your Github accounts are secure and follow all the best practices.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 141,
+  "url": "https://github.com/marketplace/iam-security-monitoring"
+ },
+ {
+  "name": "Indent Access",
+  "slug": "indent-access",
+  "publisher": "Indent APIs",
+  "publisher_login": "indentapis",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "On-demand access for GitHub Teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Team Management. Manage GitHub teams access using the Indent platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/indent-access"
+ },
+ {
+  "name": "Integrity Gate",
+  "slug": "integrity-gate",
+  "publisher": "John Ryan",
+  "publisher_login": "Jvryan92",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Auto verify file integrity on every push. Integrity-Gate uses BLAKE3 cryptographic hash & a quantum-resistant signature",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Up to 100 seals - 1,000 verifications/month - Public repositories - Community support",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/integrity-gate"
+ },
+ {
+  "name": "Intruder.io",
+  "slug": "intruder-io",
+  "publisher": "Intruder",
+  "publisher_login": "intruder-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "The Intruder GitHub app lets you open GitHub issues for your security weaknesses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Intruder Pro or Verified plan. On the Intruder Pro and Verified plans, you get access to all our integrations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 441,
+  "url": "https://github.com/marketplace/intruder-io"
+ },
+ {
+  "name": "Janitor Sentinel",
+  "slug": "janitor-sentinel",
+  "publisher": "Janitor Security",
+  "publisher_login": "janitor-security",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Free structural firewall for AI-generated PRs. Security antipatterns, zombie deps. Your code never leaves your runner",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Local structural analysis for individual developers.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/janitor-sentinel"
+ },
+ {
+  "name": "JFrog App for GitHub",
+  "slug": "jfrog-for-github",
+  "publisher": "JFrog Ltd.",
+  "publisher_login": "jfrog",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "The JFrog GitHub App automates repo setup, scanning & security to boost velocity with enterprise-grade compliance in GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1084,
+  "url": "https://github.com/marketplace/jfrog-for-github"
+ },
+ {
+  "name": "Jit Security",
+  "slug": "jit-security",
+  "publisher": "Jit",
+  "publisher_login": "jitsecurity",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "The Only Open DevSecOps Orchestration Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. For Individuals and Small Teams looking to add Continuous Security with little to no-overhead.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 46,
+  "url": "https://github.com/marketplace/jit-security"
+ },
+ {
+  "name": "Kahu.app",
+  "slug": "kahu-app",
+  "publisher": "Kahu",
+  "publisher_login": "kahu-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Kahu is a Supply Chain Security Service that reduces the time and effort needed to vet dependency installation and updates",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Package Update Review. Human readable version of changes made to dependencies",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/kahu-app"
+ },
+ {
+  "name": "Kapspire",
+  "slug": "kapspire",
+  "publisher": "Kapspire",
+  "publisher_login": "Kapspire",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Welcome to the official Kapspire Github app page! Make sure to support us with a follow on everything! https://kaps.ml/media",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Kapspire. 🔔 Welcome to the official Kapspire Github app page! Make sure to support us by giving us a follow on everything! https://kaps.ml/media 🔔",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/kapspire"
+ },
+ {
+  "name": "Kawach.AI",
+  "slug": "kawach-ai",
+  "publisher": "Kawach.AI",
+  "publisher_login": "Kawach-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Kawach.AI is a GRC app which uses read only access to continuously monitor your compliance posture",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "General Plan. With Kawach.AI SaaS subscription, you'll have access to this integration.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/kawach-ai"
+ },
+ {
+  "name": "Kodem Security",
+  "slug": "kodem-security",
+  "publisher": "Kodem Security",
+  "publisher_login": "kodemsec",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Simpler AppSec awaits you",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Eliminate the false. Focus on the positive.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 99,
+  "url": "https://github.com/marketplace/kodem-security"
+ },
+ {
+  "name": "Kusari Inspector",
+  "slug": "kusari-inspector",
+  "publisher": "Kusari",
+  "publisher_login": "kusaridev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Supply chain security checks right in your PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both public and private repos",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 108,
+  "url": "https://github.com/marketplace/kusari-inspector"
+ },
+ {
+  "name": "Lightspin IaC",
+  "slug": "lightspin-iac",
+  "publisher": "Lightspin (Acquired by Cisco)",
+  "publisher_login": "lightspin-tech",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Scan IaC in your repository to detect security issues, prioritize risks, and prevent risky configurations before deployment",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Start For Free. 14 days trial, no credit card, no sales calls. Try our Next-Generation Cloud Security Platform to secure your organization from code to cloud.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/lightspin-iac"
+ },
+ {
+  "name": "LinuxPatch.com",
+  "slug": "linuxpatch-com",
+  "publisher": "LinuxPatch.com",
+  "publisher_login": "linuxpatch",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Linux Patch Management: One-click updates, AI-powered CVE reports, autopilot, server grouping, and health checks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Patch Management",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/linuxpatch-com"
+ },
+ {
+  "name": "LunaTrace by LunaSec",
+  "slug": "lunatrace-by-lunasec",
+  "publisher": "LunaSec",
+  "publisher_login": "lunasec-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find and fix security problems like Log4Shell automatically. Available Open Source or as a hosted SaaS powered by GitHub Apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Integrate LunaTrace with any of your Public GitHub repos for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 236,
+  "url": "https://github.com/marketplace/lunatrace-by-lunasec"
+ },
+ {
+  "name": "Mend Bolt",
+  "slug": "whitesource-bolt",
+  "publisher": "Mend.io",
+  "publisher_login": "mend",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Detect open source vulnerabilities in real time with suggested fixes for quick remediation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "WhiteSource Bolt. Unlimited number of repositories per user. Up to 5 scans per repo per day.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5563,
+  "url": "https://github.com/marketplace/whitesource-bolt"
+ },
+ {
+  "name": "Mendr App",
+  "slug": "mendr-app",
+  "publisher": "Mendr",
+  "publisher_login": "mendr-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Dependency fix pull requests, built and tested in a sandbox before you review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Mendr Free. 5 repositories, unlimited people, 5 free fixes on any model, then a monthly AI budget for fast models",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/mendr-app"
+ },
+ {
+  "name": "Microsoft Security DevOps Read Only",
+  "slug": "microsoft-security-devops-ro",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Microsoft Security DevOps Read Only: Connects GitHub repositories to Microsoft Security with read-only access",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is not a separate product for purchase. It does require usage of Microsoft Security.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 203,
+  "url": "https://github.com/marketplace/microsoft-security-devops-ro"
+ },
+ {
+  "name": "Microsoft Security DevOps Read-Write",
+  "slug": "microsoft-security-devops-read-write",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Microsoft Security DevOps Read-Write: Connects GitHub repositories to Microsoft Security with read-write access",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Microsoft Security DevOps Read-Write. This app is not a separate product for purchase. It does require usage of Microsoft Security.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 414,
+  "url": "https://github.com/marketplace/microsoft-security-devops-read-write"
+ },
+ {
+  "name": "Minder by Custcodian",
+  "slug": "minder-by-custcodian",
+  "publisher": "Custcodian",
+  "publisher_login": "custcodian",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "A supply chain security platform to enable continuous supply chain policy evaluation and remediation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for open source projects. Free for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/minder-by-custcodian"
+ },
+ {
+  "name": "Morningstar",
+  "slug": "icd-authorization-portal",
+  "publisher": "Leighton Dynamica",
+  "publisher_login": "leightonavantgardehaus",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "All-Domain Security Intelligence Quiddity System (IQX)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Licensed. A License contract represented by a legally binding arrangement grants deployment access to this application.  Contact us for information about integrations, plans and licensing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/icd-authorization-portal"
+ },
+ {
+  "name": "My Lenio",
+  "slug": "my-lenio",
+  "publisher": "mylenio-leni",
+  "publisher_login": "mylenio-leni",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "MyLenio is an all-in-one platform that allows your Small Business to get organized properly. HR + IT + Compliance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. No extra cost to integrate with Github",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/my-lenio"
+ },
+ {
+  "name": "NCM - NodeSource",
+  "slug": "ncm-nodesource",
+  "publisher": "NodeSource",
+  "publisher_login": "nodesource",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "NCM integration for GitHub securing your Pull Requests and Deployments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. NCM integration is available in the NodeSource free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 70,
+  "url": "https://github.com/marketplace/ncm-nodesource"
+ },
+ {
+  "name": "NShiftKey",
+  "slug": "nshiftkey",
+  "publisher": "naver-security",
+  "publisher_login": "naver-security",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "NShiftKey is an Github-based DevSecOps support system developed by Naver Security",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free for Personal and organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 141,
+  "url": "https://github.com/marketplace/nshiftkey"
+ },
+ {
+  "name": "OLYDI",
+  "slug": "olydi",
+  "publisher": "Olydi.com",
+  "publisher_login": "olydi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Exploit-gated code-security scans with SARIF, PR checks, and gate-verified fix PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free exploit-gated code-security scans with PR checks and SARIF upload",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/olydi"
+ },
+ {
+  "name": "olympix-notifier",
+  "slug": "olympix-notifier",
+  "publisher": "Olympix",
+  "publisher_login": "olympix",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "A notifier service for the Olympix toolsuite",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Olympix Proactive Security Tool Suite. Included with the enterprise plan offered by Olympix",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/olympix-notifier"
+ },
+ {
+  "name": "Onboardbase",
+  "slug": "onboardbase-secrets-manager",
+  "publisher": "Onboardbase",
+  "publisher_login": "Onboardbase",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Simple and secure storage for your team's environment configs, at every stage of development, synced across your infra",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Collaborate and start scaling with Onboardbase",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 56,
+  "url": "https://github.com/marketplace/onboardbase-secrets-manager"
+ },
+ {
+  "name": "OpenSCA SaaS OAuth",
+  "slug": "opensca-saas-oauth",
+  "publisher": "Xmirror Security",
+  "publisher_login": "XmirrorSecurity",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "OpenSCA is an open source solution to check your software for supply chain security risks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "OpenSCA SaaS OAuth. Authorize OpenSCA SaaS to access your public and repository information. 授权 OpenSCA SaaS 读取您的公开信息、仓库信息。",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/opensca-saas-oauth"
+ },
+ {
+  "name": "Ostorlab Security Scanner",
+  "slug": "ostorlab-security-scanner",
+  "publisher": "Ostorlab",
+  "publisher_login": "Ostorlab",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated security scanning with AI-powered fixes, view and fix vulnerabilities directly in your workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Ideal for individuals and small teams seeking basic security insights for their applications.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/ostorlab-security-scanner"
+ },
+ {
+  "name": "otto JavaScript Security",
+  "slug": "otto-client-side-security",
+  "publisher": "otto JavaScript Security",
+  "publisher_login": "otto-js-security",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Protect your application from client-side attacks and 3rd-party vulnerabilities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. 14-day free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/otto-client-side-security"
+ },
+ {
+  "name": "PackjGuard",
+  "slug": "packjguard",
+  "publisher": "Ossillate Inc.",
+  "publisher_login": "ossillate-inc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Hardens your repo, detects dependency confusion & typo-squatting attempts, blocks malicious/risky open-source dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. Perfect for protecting your open-source repos",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/packjguard"
+ },
+ {
+  "name": "Panaptico",
+  "slug": "panaptico",
+  "publisher": "Panaptico",
+  "publisher_login": "AlphaRora",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Panaptico provides comprehensive protection across your cloud infrastructure",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Panaptico Pricing. Free for personal and organizational accounts before upgrades",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/panaptico"
+ },
+ {
+  "name": "Panoptica GitHub",
+  "slug": "panoptica-github",
+  "publisher": "Panoptica",
+  "publisher_login": "cisco-panoptica",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Scan IaC in your repository to detect security issues, prioritize risks, and prevent risky configurations before deployment",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Free trial for Panoptica CNAPP",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 163,
+  "url": "https://github.com/marketplace/panoptica-github"
+ },
+ {
+  "name": "Paraxial.io",
+  "slug": "paraxial-io",
+  "publisher": "Paraxial.io",
+  "publisher_login": "paraxialio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Detect security problems in your code. Get actionable security feedback and prevent new vulnerabilities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Github App . There is no additional charge for the Paraxial.io Github App.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/paraxial-io"
+ },
+ {
+  "name": "patchd.dev",
+  "slug": "patchd-dev",
+  "publisher": "Lawal Afeez",
+  "publisher_login": "Afeez1131",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Security analysis for AI-generated code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Hobby. Available for personal use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/patchd-dev"
+ },
+ {
+  "name": "Phylum",
+  "slug": "phylum-io",
+  "publisher": "Phylum",
+  "publisher_login": "phylum-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automate software supply chain security to prevent malware, vulnerabilities, and other risks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individual or company accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 196,
+  "url": "https://github.com/marketplace/phylum-io"
+ },
+ {
+  "name": "PingSafe",
+  "slug": "pingsafe-ai",
+  "publisher": "PingSafe Pte Ltd",
+  "publisher_login": "PingSafe",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Cloud Security Loaded with Hacker Intelligence",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Fee Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/pingsafe-ai"
+ },
+ {
+  "name": "Precaution",
+  "slug": "precaution",
+  "publisher": "Secure Sauce",
+  "publisher_login": "securesauce",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find and fix potential security vulnerabilities in your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. For individuals seeking to secure their open source contributions.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/precaution"
+ },
+ {
+  "name": "PrecogsAI",
+  "slug": "precogsai",
+  "publisher": "Precogs AI",
+  "publisher_login": "PrecogsAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-native Autonomous Application Security — find and fix across Code, Binaries, and Data",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Perfect for developers experimenting with code security.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/precogsai"
+ },
+ {
+  "name": "prevent-public-repos-2025",
+  "slug": "prevent-public-repos-2025",
+  "publisher": "M. Miwa",
+  "publisher_login": "masa0902dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Let's prevent organization public repos even in 2025 with a free plan",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. Let's prevent organization public repos even in 2025 with a free plan!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/prevent-public-repos-2025"
+ },
+ {
+  "name": "Prisma Cloud Code Security",
+  "slug": "prisma-cloud-code-security",
+  "publisher": "PANW AppSec",
+  "publisher_login": "bridgecrewio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "A single tool for securing IaC, container images and open source software across all modern architectures and software supply",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Prisma Cloud Enterprise. Prisma Cloud Code Security is a part of any Prisma Cloud Enterprise plan based on credit consumption.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3278,
+  "url": "https://github.com/marketplace/prisma-cloud-code-security"
+ },
+ {
+  "name": "Puaro Security",
+  "slug": "puaro-security",
+  "publisher": "Puaro",
+  "publisher_login": "puaro-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-Powered Secret Detection & DevSecOps Security",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Puaro Security Plan. All platform features free for: 1 org · 5 users · 10 repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 48,
+  "url": "https://github.com/marketplace/puaro-security"
+ },
+ {
+  "name": "Public Repository Alerts",
+  "slug": "public-repository-alerts",
+  "publisher": "GitGlow",
+  "publisher_login": "GitGlowApp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Get alert notifications when one of your organisation repositories becomes public",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan to protect your organisations repositories from accidental exposure",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 141,
+  "url": "https://github.com/marketplace/public-repository-alerts"
+ },
+ {
+  "name": "QWED Security",
+  "slug": "qwed-security",
+  "publisher": "QWED",
+  "publisher_login": "QWED-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Deterministic security verification for PRs and releases. Emits proof-bound verdicts and blocks unsafe code from merging",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free for public and private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/qwed-security"
+ },
+ {
+  "name": "Rapticore Cloud",
+  "slug": "rapticore-cloud",
+  "publisher": "Rapticore, Inc.",
+  "publisher_login": "rapticore",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "IaC code review and remediation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for Rapticore customers. Rapticore Cloud is part of the Rapticore security platform and included for all customers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/rapticore-cloud"
+ },
+ {
+  "name": "RepoGuard-IfeCodes",
+  "slug": "repoguard-ifecodes",
+  "publisher": "ALADETAN-IFE",
+  "publisher_login": "ALADETAN-IFE",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Detects and blocks malicious commits, unauthorized pushes, and workflow-based re-infection across your GitHub repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full security scanning for all repositories at no cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/repoguard-ifecodes"
+ },
+ {
+  "name": "Rewind Backups for GitHub",
+  "slug": "backhub",
+  "publisher": "Rewind Backups for GitHub",
+  "publisher_login": "backhub",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated GitHub backups so you can recover fast, stay compliant, and never lose a line of code",
+  "pricing": "Gratuit + payant (dès 14 $/mois)",
+  "plans": [
+   {
+    "name": "Pro Plan - Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Enterprise - Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Individual Plan - Unlimited Repos & Storage",
+    "price": "$14",
+    "monthlyPriceInCents": 1400,
+    "isPaid": true
+   }
+  ],
+  "installations": 4649,
+  "url": "https://github.com/marketplace/backhub"
+ },
+ {
+  "name": "Ridvay Security Guard",
+  "slug": "ridvay-security-guard",
+  "publisher": "Ridvay.com",
+  "publisher_login": "ridvay-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-powered security reviews for your PRs. Catch vulnerabilities and secrets automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 100 free automated security scans per month for public and private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/ridvay-security-guard"
+ },
+ {
+  "name": "Runenv - inject secrets at runtime",
+  "slug": "runenv-inject-secrets-at-runtime",
+  "publisher": "jambo.team",
+  "publisher_login": "Jambo-company",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Stop sharing files. RunEnv injects secrets into memory at runtime",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "RunEnv. For individual users with up to 3 projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/runenv-inject-secrets-at-runtime"
+ },
+ {
+  "name": "RZ-SEC (Legacy)",
+  "slug": "rezonate-identity-security",
+  "publisher": "Rezonate",
+  "publisher_login": "Rezonate-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "deprecated version",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Integration. Free Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/rezonate-identity-security"
+ },
+ {
+  "name": "SafeDep",
+  "slug": "safedep",
+  "publisher": "SafeDep",
+  "publisher_login": "safedep",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "SafeDep scans open source packages for malicious code before they are introduced in your repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public repositories. Preview access for private repositories. Limits may apply in future for private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 175,
+  "url": "https://github.com/marketplace/safedep"
+ },
+ {
+  "name": "SAML.to",
+  "slug": "saml-to",
+  "publisher": "SAML.to",
+  "publisher_login": "saml-to",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Developer Friendly AWS Role Assumption",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Premium (Beta)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 56,
+  "url": "https://github.com/marketplace/saml-to"
+ },
+ {
+  "name": "Scantist DevSecOps",
+  "slug": "scantist-sca",
+  "publisher": "Scantist",
+  "publisher_login": "scantist",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Proactive vulnerability management and license compliance for your third-party components",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited number of repositories per user",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/scantist-sca"
+ },
+ {
+  "name": "Scuba Log Collector",
+  "slug": "scuba-log-collector",
+  "publisher": "vpartha-msft",
+  "publisher_login": "vpartha-msft",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Scuba log collection app for integrating git hub logs into Microsoft security products",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. Trial version for polling git hub logs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/scuba-log-collector"
+ },
+ {
+  "name": "Seal Security Bot",
+  "slug": "seal-security-bot",
+  "publisher": "Seal Security",
+  "publisher_login": "seal-community",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Seal helps you remediate open source vulnerabilities without enduring difficult upgrades",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 98,
+  "url": "https://github.com/marketplace/seal-security-bot"
+ },
+ {
+  "name": "Secure Code Warrior for GitHub",
+  "slug": "secure-code-warrior-for-github",
+  "publisher": "Secure Code Warrior",
+  "publisher_login": "SecureCodeWarrior",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Resolve vulnerabilities faster with highly relevant in-app secure coding learning",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is the only plan available",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1003,
+  "url": "https://github.com/marketplace/secure-code-warrior-for-github"
+ },
+ {
+  "name": "SecureFlag Knowledge Base",
+  "slug": "secureflag-knowledge-base",
+  "publisher": "SecureFlag",
+  "publisher_login": "secureflag",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Contextual software security training for issues and pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All features included",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 121,
+  "url": "https://github.com/marketplace/secureflag-knowledge-base"
+ },
+ {
+  "name": "Secureframe",
+  "slug": "secureframe",
+  "publisher": "Secureframe",
+  "publisher_login": "secureframe",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Streamline your security compliance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Secureframe. SOC 2 and ISO 27001 the smart way",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1752,
+  "url": "https://github.com/marketplace/secureframe"
+ },
+ {
+  "name": "Semgrep",
+  "slug": "semgrep-dev",
+  "publisher": "Semgrep",
+  "publisher_login": "semgrep",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Code scanning at ludicrous speed. Find bugs and reachable dependency vulnerabilities. Enforce standards on every commit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Semgrep Community. Semgrep Community for personal accounts and organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23711,
+  "url": "https://github.com/marketplace/semgrep-dev"
+ },
+ {
+  "name": "SGNL for GitHub",
+  "slug": "sgnl-for-github",
+  "publisher": "SGNLdusty",
+  "publisher_login": "SGNLdusty",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Control access to and actions in GitHub with context-based and CAEP-informed policies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "SGNL for GitHub - Contact SGNL for Pricing . Contact SGNL (https://sgnl.ai/demo) for custom pricing based on unique customer needs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/sgnl-for-github"
+ },
+ {
+  "name": "Sieve by Fendora",
+  "slug": "sieve-by-fendora",
+  "publisher": "Fendora",
+  "publisher_login": "fendora-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-powered security scanner for pull requests - filters noise so only real vulnerabilities reach your team",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to Sieve security scanning, unlimited PRs, and feedback-driven model improvement",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/sieve-by-fendora"
+ },
+ {
+  "name": "Sigil Security Bot",
+  "slug": "sigil-security-bot",
+  "publisher": "nomark-dev",
+  "publisher_login": "nomark-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automated security scanning for AI agent dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automated dependency scanning for pull requests",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/sigil-security-bot"
+ },
+ {
+  "name": "Silverfort - Secret Scannning",
+  "slug": "silverfort-secret-scannning",
+  "publisher": "Rezonate",
+  "publisher_login": "Rezonate-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Secret Scanning Integration to Silverfort Cloud Security Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Installations. Free for all users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/silverfort-secret-scannning"
+ },
+ {
+  "name": "Silverfort Security",
+  "slug": "rezonate-connector",
+  "publisher": "Rezonate",
+  "publisher_login": "Rezonate-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "GitHub integration provides real-time protection for your GitHub organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Integration. Support Integration for Rezonate Users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/rezonate-connector"
+ },
+ {
+  "name": "Snyk",
+  "slug": "snyk",
+  "publisher": "Snyk",
+  "publisher_login": "snyk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find, fix (and prevent!) known vulnerabilities in your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individuals and small organisations to stay secure.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 253966,
+  "url": "https://github.com/marketplace/snyk"
+ },
+ {
+  "name": "Socket Security",
+  "slug": "socket-security",
+  "publisher": "Socket",
+  "publisher_login": "SocketDev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Developer-first security platform that protects your code from both vulnerable and malicious dependencies",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Socket Free for personal and organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29243,
+  "url": "https://github.com/marketplace/socket-security"
+ },
+ {
+  "name": "solSentinel.io",
+  "slug": "solsentinel-io",
+  "publisher": "JoshontheWebb",
+  "publisher_login": "JoshontheWebb",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automatic Solidity security scanning for every pull request. Finds vulnerabilities, maps to SWC, references real exploits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Solsentinel.io. AI-powered Solana smart contract security scanner that audits every pull request for vulnerabilities, gas issues, and best practice violations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/solsentinel-io"
+ },
+ {
+  "name": "Sorena AI",
+  "slug": "sorena-ai-for-github",
+  "publisher": "Sorena AI",
+  "publisher_login": "sorenaio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-powered security, legal, governance, risk, and compliance workflow automations for organization assets",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Included with Sorena AI License. Connect GitHub to Sorena AI for governance, risk, and compliance workflows",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/sorena-ai-for-github"
+ },
+ {
+  "name": "StackHawk",
+  "slug": "stackhawk",
+  "publisher": "StackHawk, Inc.",
+  "publisher_login": "stackhawk",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find and fix application security bugs before they hit production",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for a single application and open source projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1310,
+  "url": "https://github.com/marketplace/stackhawk"
+ },
+ {
+  "name": "Stacksciences",
+  "slug": "stacksciences",
+  "publisher": "stackscientist",
+  "publisher_login": "stackscientist",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Stacksciences is providing a SaaS platform to secure your cloud deployments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free security overview of your clusters and docker images",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/stacksciences"
+ },
+ {
+  "name": "StepSecurity Actions Security",
+  "slug": "harden-runner-app",
+  "publisher": "StepSecurity",
+  "publisher_login": "step-security",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Stop CI/CD supply chain attacks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Harden Runner Community. Harden Runner Community for personal accounts and organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2258,
+  "url": "https://github.com/marketplace/harden-runner-app"
+ },
+ {
+  "name": "Sudoviz",
+  "slug": "sudoviz",
+  "publisher": "Sudoviz",
+  "publisher_login": "sudoviz",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Secure your software stack with next gen AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. SAST, SCA, and container scans ensure thorough security assessments, complemented by scheduled scans for ongoing protection. Advanced AI bots offer false positive analysis and remediation suggestions. The service supports 1,000 daily requests, features Single Sign-On (SSO) for easy access, and imposes no usage limits",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/sudoviz"
+ },
+ {
+  "name": "Superagent",
+  "slug": "brin-security-scanner",
+  "publisher": "Superagent",
+  "publisher_login": "superagent-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Superagent secures your repository. Free for open-source projects. Used by Firecrawl, Mastra, Paperclip",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Superagent OSS. Full access to Superagent's security features for personal and org accounts.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 192,
+  "url": "https://github.com/marketplace/brin-security-scanner"
+ },
+ {
+  "name": "Tenable Cloud Security",
+  "slug": "ermetic",
+  "publisher": "Tenable",
+  "publisher_login": "tenable",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Tenable's GitHub app brings you infrastructure-as-code (IaC) security, enabling your team to implement shift-left security",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Included with Service Subscription. The Tenable GitHub app is free for all Tenable license types, at no additional cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 721,
+  "url": "https://github.com/marketplace/ermetic"
+ },
+ {
+  "name": "ThreatKey",
+  "slug": "threatkey",
+  "publisher": "ThreatKey, Inc.",
+  "publisher_login": "ThreatKey",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Rapidly identify and remediate misconfigurations and security issues in SaaS and Cloud applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Professional. ThreatKey provides businesses with an additional layer of security for their development process. With our GitHub integration you get a single, continuous monitoring platform across all repositories, helping you to secure the configurations and settings that impact the security of your GitHub organization.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/threatkey"
+ },
+ {
+  "name": "Threatrix",
+  "slug": "threatrix",
+  "publisher": "Threatrix, Inc. ",
+  "publisher_login": "threatrix",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Audit quality, snippet level, open source security and license compliance in build-time with auto-remediation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for devs and small organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 45,
+  "url": "https://github.com/marketplace/threatrix"
+ },
+ {
+  "name": "Tracebit Community Edition",
+  "slug": "tracebit-community-edition",
+  "publisher": "Tracebit",
+  "publisher_login": "tracebit-com",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Tracebit Community Edition helps developers detect intrusions and supply-chain attacks across their GitHub workflows and pipe",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Tracebit Community Edition. Tracebit Community Edition is free forever",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 106,
+  "url": "https://github.com/marketplace/tracebit-community-edition"
+ },
+ {
+  "name": "Trend Micro Cloud One",
+  "slug": "trend-micro-cloud-one",
+  "publisher": "Trend Micro",
+  "publisher_login": "trendmicro",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Complete visibility and control of your applications' security at every stage of their lifecycle",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. You will need a free Trend Micro Cloud One account. No payment information is required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 263,
+  "url": "https://github.com/marketplace/trend-micro-cloud-one"
+ },
+ {
+  "name": "TrendAI Vision One™ Code Security",
+  "slug": "trendai-vision-one-code-security",
+  "publisher": "Trend Micro",
+  "publisher_login": "trendmicro",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "A third party integration tool used in conjunction with TrendAI Vision One™ to collect and analyze repository data",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. No payment is required but you must have a TrendAI Vision One Account(TM) (https://signin.v1.trendmicro.com/) to use this application.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 239,
+  "url": "https://github.com/marketplace/trendai-vision-one-code-security"
+ },
+ {
+  "name": "TrustInSoft CI",
+  "slug": "trustinsoft-ci",
+  "publisher": "TrustInSoft CI",
+  "publisher_login": "TrustInSoft-CI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Advanced C & C++ static analysis to detect and troubleshoot the most subtle issues in your source code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for OSS and public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/trustinsoft-ci"
+ },
+ {
+  "name": "Veracode Workflow App",
+  "slug": "veracode-workflow-app",
+  "publisher": "Veracode",
+  "publisher_login": "veracode",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Automate scans at scale by using our Veracode app to orchestrate scans across your entire portfolio",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free workflows for subscribed customer. Our tool is free but to run scans, customers do need to purchase a Veracode subscription.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2389,
+  "url": "https://github.com/marketplace/veracode-workflow-app"
+ },
+ {
+  "name": "Veritensor: AI & Data Security",
+  "slug": "veritensor-ai-data-security",
+  "publisher": "arsbr",
+  "publisher_login": "arsbr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "The all-in-one security scanner for AI. Detect malware in models, prompt injections in RAG data, and secrets in notebooks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community Edition. Full access to Veritensor's AI security scanner for public and private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/veritensor-ai-data-security"
+ },
+ {
+  "name": "Vigil-PR",
+  "slug": "vigil-pr",
+  "publisher": "Vamsi Krishna Papana",
+  "publisher_login": "KrishnaPapana",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "AI-aware PR scanner for secrets, hallucinated packages & OWASP issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full security scanning at no cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/vigil-pr"
+ },
+ {
+  "name": "Vouch.sh (EU)",
+  "slug": "vouch-sh-eu",
+  "publisher": "Vouch",
+  "publisher_login": "vouch-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Hardware-Backed Developer Credentials",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/vouch-sh-eu"
+ },
+ {
+  "name": "Vouch.sh (US)",
+  "slug": "vouch-sh-us",
+  "publisher": "Vouch",
+  "publisher_login": "vouch-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Hardware-Backed Developer Credentials",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/vouch-sh-us"
+ },
+ {
+  "name": "Vulnesis Resolve",
+  "slug": "vulnetix",
+  "publisher": "Vulnesis",
+  "publisher_login": "Vulnesis",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Make AppSec work at the scale you need",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Community allows GitHub repositories and scanning",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/vulnetix"
+ },
+ {
+  "name": "Xygeni Security",
+  "slug": "xygeni-security",
+  "publisher": "Xygeni",
+  "publisher_login": "xygeni",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Find, fix, and block vulnerabilities, secrets, misconfigurations, malware & supply chain attacks in your code and pipelines",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "7 Days Free. Explore Xygeni’s features and see how effortlessly you can secure your code, dependencies, and pipelines.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/xygeni-security"
+ },
+ {
+  "name": "Xygeni Sensor",
+  "slug": "xygeni-sensor",
+  "publisher": "Xygeni",
+  "publisher_login": "xygeni",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Xygeni Sensor monitors user actions in GitHub to identify unusual behavior",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FreePlan. Xygeni Sensor is free. You need a subscription to Xygeni platform.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/xygeni-sensor"
+ },
+ {
+  "name": "Zscaler IaC Scan",
+  "slug": "zscaler-iac-scan",
+  "publisher": "Zscaler CWP",
+  "publisher_login": "ZscalerCWP",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Security",
+    "slug": "security"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Security",
+   "slug": "security"
+  },
+  "description": "Zscaler IaC scan App for GitHub enables developers to identify security misconfigurations in their Infrastructure-as-Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Zscaler-CWP-Plan. Zscaler-CWP-Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/zscaler-iac-scan"
+ }
+]
