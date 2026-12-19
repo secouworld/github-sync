@@ -4684,6 +4684,39 @@
   "url": "https://github.com/marketplace/mesrai-app"
  },
  {
+  "name": "Metabob-app",
+  "slug": "metabob-app",
+  "publisher": "Metabob",
+  "publisher_login": "MetabobProject",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered code review and analysis tool for Python",
+  "pricing": "Payant (dès 20 $/mois)",
+  "plans": [
+   {
+    "name": "Enterprise. Identify critical issues with our AI assistant",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   }
+  ],
+  "installations": 2832,
+  "url": "https://github.com/marketplace/metabob-app"
+ },
+ {
   "name": "Microsoft Copilot app",
   "slug": "microsoft-copilot-app",
   "publisher": "Microsoft",

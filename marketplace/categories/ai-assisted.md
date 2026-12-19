@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — AI Assisted
 
-252 applications dont AI Assisted est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+253 applications dont AI Assisted est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -150,6 +150,7 @@
 | Membrane | Membrane | Connect your GitHub with a growing number of apps | Gratuit | [Page officielle](https://github.com/marketplace/integration-app) |
 | Mermaid Diagram Sync | Mermaid | Automatically synchronizes Mermaid diagrams with code changes | Gratuit | [Page officielle](https://github.com/marketplace/mermaid-diagram-sync) |
 | Mesrai App | Mesrai | Mesrai is an intelligent PR Review Pilot that automates code analysis, catches edge cases, and accelerates ship time | Gratuit | [Page officielle](https://github.com/marketplace/mesrai-app) |
+| Metabob-app | Metabob | AI-powered code review and analysis tool for Python | Payant (dès 20 $/mois) | [Page officielle](https://github.com/marketplace/metabob-app) |
 | Microsoft Copilot app | Microsoft | Turn ideas into working software using natural language. Describe what you need, and Copilot builds it | Gratuit | [Page officielle](https://github.com/marketplace/microsoft-copilot-app) |
 | Microsoft Security Context | Microsoft Cloud Security | Microsoft Security Context | Gratuit | [Page officielle](https://github.com/marketplace/microsoft-security-context) |
 | Miro Agent App | Miro | Miro Agentic Integration with Github | Gratuit | [Page officielle](https://github.com/marketplace/miro-agent-app) |
