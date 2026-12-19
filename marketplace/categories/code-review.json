@@ -1,0 +1,5235 @@
+[
+ {
+  "name": "2review.app",
+  "slug": "2review-app",
+  "publisher": "Henning Hall",
+  "publisher_login": "henninghall",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Lists pull requests awaiting your review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Yes you heard right, it is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/2review-app"
+ },
+ {
+  "name": "aislop — AI Code Quality Gate",
+  "slug": "aislop-ai-code-quality-gate",
+  "publisher": "Scan AI Slop — AI Code Quality Gate",
+  "publisher_login": "scanaislop",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Deterministic PR quality gate for AI-generated code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer. Quality gates on unlimited public repositories. PR score checks, the README score badge, and the full deterministic rule set. Same engine, no limits on public code",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/aislop-ai-code-quality-gate"
+ },
+ {
+  "name": "Announcement Drafter",
+  "slug": "repo-st",
+  "publisher": "Philip Gai",
+  "publisher_login": "philip-gai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A bot for drafting and publishing new GitHub discussions using pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. You're welcome 😊 Please consider sponsoring!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/repo-st"
+ },
+ {
+  "name": "AnyLint",
+  "slug": "anylint",
+  "publisher": "Hell.sh",
+  "publisher_login": "hell-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code linting on all your commits without any configuration needed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 232,
+  "url": "https://github.com/marketplace/anylint"
+ },
+ {
+  "name": "AppMap",
+  "slug": "get-appmap",
+  "publisher": "AppMap",
+  "publisher_login": "getappmap",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Runtime Code Review",
+  "pricing": "Payant (dès 15 $/mois)",
+  "plans": [
+   {
+    "name": "Teams. Improve team code review process, gain insights into runtime performance and security",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   }
+  ],
+  "installations": 182,
+  "url": "https://github.com/marketplace/get-appmap"
+ },
+ {
+  "name": "ApprovalOps",
+  "slug": "approvalops",
+  "publisher": "StormWrought Limited",
+  "publisher_login": "stormwrought",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Approval evidence for pull request reviewers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free approval evidence for connected GitHub repositories, with 30 PR analyses per month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/approvalops"
+ },
+ {
+  "name": "ApproveMan",
+  "slug": "approveman",
+  "publisher": "Tianhao Zhou",
+  "publisher_login": "tianhaoz95",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatic pull request approval for changes in safe locations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Preview). Thanks for trying it out! More capabilities are being added! Contribution and feedback are welcome ;)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 65,
+  "url": "https://github.com/marketplace/approveman"
+ },
+ {
+  "name": "Aspect Workflows",
+  "slug": "aspect-workflows-bot",
+  "publisher": "Aspect Build",
+  "publisher_login": "aspect-build",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Aspect Workflows GitHub App delivers build and test results directly to pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Aspect Workflows GitHub App requires a subscription to Aspect Workflows",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 47,
+  "url": "https://github.com/marketplace/aspect-workflows-bot"
+ },
+ {
+  "name": "Automate Branch Rules",
+  "slug": "automate-branch-rules",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Bulk update the branch protection rules for 1 or all repositories across the organizations in one go",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automate branch rules",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 82,
+  "url": "https://github.com/marketplace/automate-branch-rules"
+ },
+ {
+  "name": "Axolo for Slack",
+  "slug": "axolo-for-slack",
+  "publisher": "Axolo",
+  "publisher_login": "axolo-co",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Slack Collaboration app for Pull Requests. Reduce pick-up time & organize daily standups around open PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Perfect plan for small team",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1465,
+  "url": "https://github.com/marketplace/axolo-for-slack"
+ },
+ {
+  "name": "badging-bot",
+  "slug": "badging-bot",
+  "publisher": "Badging by CHAOSS",
+  "publisher_login": "badging",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A GitHub App that helps to coordinate the workflow of the D&I Badging by CHAOSSProj",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is free for use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/badging-bot"
+ },
+ {
+  "name": "Baz AI Code Review",
+  "slug": "baz-review",
+  "publisher": "Baz",
+  "publisher_login": "baz-scm",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI agents that learn from past reviews to guide code review, surface risks, and help your team merge with confidence",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. On-demand summarizations and reviews",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1565,
+  "url": "https://github.com/marketplace/baz-review"
+ },
+ {
+  "name": "BDiff",
+  "slug": "bdiff",
+  "publisher": "BDiff",
+  "publisher_login": "BDiff",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Accurate, block-aware, and language-independent code diff tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "BDiff Free Plan. BDiff is open-source and is licensed under Mulan PubL v2 (http://license.coscl.org.cn/MulanPubL-2.0) and you can use BDiff according to the terms and conditions of the Mulan PubL v2.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/bdiff"
+ },
+ {
+  "name": "Binomial Network",
+  "slug": "binomial-network",
+  "publisher": "NaviVision LLC",
+  "publisher_login": "NaviVision",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Engineering intelligence in an AI world",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try Binomial on a small repository footprint.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/binomial-network"
+ },
+ {
+  "name": "Bito's AI Code Review Agent",
+  "slug": "bito-s-ai-code-review-agent",
+  "publisher": "Bito",
+  "publisher_login": "gitbito",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Contextual feedback, summaries, and 1-click suggestions in every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. No credit card required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10366,
+  "url": "https://github.com/marketplace/bito-s-ai-code-review-agent"
+ },
+ {
+  "name": "Branch Guard",
+  "slug": "branch-guard",
+  "publisher": "Olawale Lawal",
+  "publisher_login": "lawale",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Deployment Protection Rules",
+    "slug": "deployment-protection-rules"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Define rules in YAML to enforce file checks, require approvals and gate merges based on which files changed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/branch-guard"
+ },
+ {
+  "name": "Branchboard",
+  "slug": "branchboard",
+  "publisher": "Branchboard",
+  "publisher_login": "branchboard",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Collaborative diagramming documentation for developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free-to-use installation for Branchboard",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/branchboard"
+ },
+ {
+  "name": "Brandlint",
+  "slug": "brandlint",
+  "publisher": "Zero One Labs",
+  "publisher_login": "zeronelabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI reviewer that catches off-brand copy in your PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For hobby projects and solo devs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/brandlint"
+ },
+ {
+  "name": "Buoy",
+  "slug": "buoy-design",
+  "publisher": "Buoy",
+  "publisher_login": "ahoybuoy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Keeps AI-written UI on the colors, spacing and components your app already uses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full Pro features free for early adopters. Limited spots.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/buoy-design"
+ },
+ {
+  "name": "butterb0t",
+  "slug": "butterb0t",
+  "publisher": "Stefano Regosa",
+  "publisher_login": "stefano-regosa-deel",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "butterb0t automatically add your deploy url to every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. Butter Robot is a nearly-sentient machine, originally created for the sole purpose of passing you deploy link inside every pull request..",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/butterb0t"
+ },
+ {
+  "name": "Check Group",
+  "slug": "check-group",
+  "publisher": "GitHub Superpower",
+  "publisher_login": "GitHubSuperpower",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Groups CI checks based on sub-projects for monorepo projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Preview). Thanks for trying it out! More capabilities are being added!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/check-group"
+ },
+ {
+  "name": "Cloud Browser",
+  "slug": "cloud-browser",
+  "publisher": "Anton Astafiev",
+  "publisher_login": "mahairod",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Cloud-enabled shared browser session",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free try plan. This is a preparatory usage conditions",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cloud-browser"
+ },
+ {
+  "name": "Code Genius Testing | React",
+  "slug": "code-genius-code-coverage",
+  "publisher": "Code Genius AI",
+  "publisher_login": "Code-Genius-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Our app creates unit tests at the PR (Pull Request) time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Code Genius Pro. Our AI-powered bot is designed to simplify your development process by automating the creation of unit tests.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/code-genius-code-coverage"
+ },
+ {
+  "name": "CODE INPUT",
+  "slug": "code-input",
+  "publisher": "Code Input",
+  "publisher_login": "code-input",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Stop pulling branches to fix conflicts: Browser-based merge resolution and advanced CODEOWNERS",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 61,
+  "url": "https://github.com/marketplace/code-input"
+ },
+ {
+  "name": "Code Review AI",
+  "slug": "code-review-ai",
+  "publisher": "Code Review AI",
+  "publisher_login": "Code-Review-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-powered code checking and improvement suggestions right in your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Ideal for individual users or small teams with limited needs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 468,
+  "url": "https://github.com/marketplace/code-review-ai"
+ },
+ {
+  "name": "Code Review Doctor",
+  "slug": "django-doctor",
+  "publisher": "code-review-doctor",
+  "publisher_login": "code-review-doctor",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Catch more Python and Django bugs during code review",
+  "pricing": "Gratuit + payant (dès 49 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Organization",
+    "price": "$49",
+    "monthlyPriceInCents": 4900,
+    "isPaid": true
+   },
+   {
+    "name": "Unlimited",
+    "price": "$99",
+    "monthlyPriceInCents": 9900,
+    "isPaid": true
+   }
+  ],
+  "installations": 3168,
+  "url": "https://github.com/marketplace/django-doctor"
+ },
+ {
+  "name": "Code Reviewr",
+  "slug": "code-reviewr",
+  "publisher": "Jan Willem de Birk",
+  "publisher_login": "sousvidal",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI Code Reviews For People Who Ship",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Perfect for side projects, open source, and kicking the tyres.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/code-reviewr"
+ },
+ {
+  "name": "Code Vault Sync",
+  "slug": "code-vault-sync",
+  "publisher": "The Code Registry",
+  "publisher_login": "The-Code-Registry",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "This app makes it easier to sync the contents of a repository into a code vault on The Code Registry",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free account with demo project. We offer everyone a free account with a demo project to explore our platform",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 158,
+  "url": "https://github.com/marketplace/code-vault-sync"
+ },
+ {
+  "name": "CodeChamp.app",
+  "slug": "codechamp-app",
+  "publisher": "Slobodan Stanic",
+  "publisher_login": "sloba88",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Gamified PR review leaderboard for engineering teams. Score reviewers, earn badges, and crown a weekly top reviewer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for teams with up to 10 active reviewers. Full leaderboard, all 8 badges, weekly Slack digest.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/codechamp-app"
+ },
+ {
+  "name": "CodeKickBot",
+  "slug": "pull-metrics",
+  "publisher": "useatom",
+  "publisher_login": "useatom",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Pull Request reminders for Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Squash all your pull requests NOW!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 269,
+  "url": "https://github.com/marketplace/pull-metrics"
+ },
+ {
+  "name": "CodeMouseAI",
+  "slug": "codemouseai",
+  "publisher": "Squidcode LLC",
+  "publisher_login": "squidcode",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code reviews for every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free to Install. Install CodeMouse free. 14-day trial, then $10/month — billing managed at  codemouse.ai",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 70,
+  "url": "https://github.com/marketplace/codemouseai"
+ },
+ {
+  "name": "Codesherlock.ai",
+  "slug": "codesherlock-ai",
+  "publisher": "Fintech Global Center",
+  "publisher_login": "FintechGlobalCenter",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI powered Git pull request review and code editor analysis platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. About 10 - 15 PR Reviews under the free plan ( translates to about 150,000 tokens )",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 205,
+  "url": "https://github.com/marketplace/codesherlock-ai"
+ },
+ {
+  "name": "CodeSnifAI",
+  "slug": "codesnifai",
+  "publisher": "CodeSnifAI",
+  "publisher_login": "codesnifai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Stop merging code you don't fully understand",
+  "pricing": "Payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Pro. AI-powered code intelligence for pull requests and repositories so teams ship faster with clearer architecture insight,and security-aware reviews.",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 323,
+  "url": "https://github.com/marketplace/codesnifai"
+ },
+ {
+  "name": "codespect.io",
+  "slug": "codespect-io",
+  "publisher": "codespect.io",
+  "publisher_login": "codespect-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-powered code reviews and pull request summaries to improve code quality and speed up reviews",
+  "pricing": "Gratuit + payant (dès 9 $/mois)",
+  "plans": [
+   {
+    "name": "Public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Private repositories",
+    "price": "$9",
+    "monthlyPriceInCents": 900,
+    "isPaid": true
+   },
+   {
+    "name": "Private repositories for teams",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 167,
+  "url": "https://github.com/marketplace/codespect-io"
+ },
+ {
+  "name": "CodeSync Playback",
+  "slug": "codesync-playback",
+  "publisher": "CodeSync",
+  "publisher_login": "codesyncapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Modernizing code management, we blend playback tech with IDE convenience for a groundbreaking approach to code reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. View Playback of Pull Request Code Changes",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/codesync-playback"
+ },
+ {
+  "name": "CodeThreat Cloud",
+  "slug": "codethreat-cloud",
+  "publisher": "CodeThreat",
+  "publisher_login": "CodeThreat",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "CodeThreat statically tests your code and helps you locate, prioritize and mitigate security weaknesses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. scan open-source projects, offering essential security analysis.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 227,
+  "url": "https://github.com/marketplace/codethreat-cloud"
+ },
+ {
+  "name": "Commentor",
+  "slug": "commentor",
+  "publisher": "BAM",
+  "publisher_login": "bamlab",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Get the most out of your code reviews. Commentor gathers your code review comments and allow you to analyze them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. The basic features of Commentor allowing you to gather and analyse your code reviews comments !",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 81,
+  "url": "https://github.com/marketplace/commentor"
+ },
+ {
+  "name": "Commit Graph",
+  "slug": "commit-graph-by-mergebase",
+  "publisher": "MergeBase",
+  "publisher_login": "mergebase",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "See all of your branches and tags at once!  Similar to \"git log --graph --date-order --all\"",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Always free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 407,
+  "url": "https://github.com/marketplace/commit-graph-by-mergebase"
+ },
+ {
+  "name": "Commit Karma",
+  "slug": "commit-karma",
+  "publisher": "Justin Chase",
+  "publisher_login": "justinmchase",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Commit Karma calculates a users Pull Request to Code Review ratio and adds a PR Check noting the users Commit Karma rating",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Karma Based. Give back to the community in your own way.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/commit-karma"
+ },
+ {
+  "name": "CommitCheck",
+  "slug": "commitcheck",
+  "publisher": "Commit Check",
+  "publisher_login": "CommitCheckApp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "CommitCheck ensures your commit messages are consistent and contain all required information",
+  "pricing": "Gratuit + payant (dès 25 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Private Repos",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   }
+  ],
+  "installations": 1241,
+  "url": "https://github.com/marketplace/commitcheck"
+ },
+ {
+  "name": "Contour Documentation",
+  "slug": "contour-documentation",
+  "publisher": "Contour",
+  "publisher_login": "contour-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Contour makes it easy for developers to write documentation that always stays up to date",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 103,
+  "url": "https://github.com/marketplace/contour-documentation"
+ },
+ {
+  "name": "CR.GPT",
+  "slug": "cr-gpt",
+  "publisher": "小安",
+  "publisher_login": "anc95",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code review robot powered by ChatGPT",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. No fee.  If you like this, and you are happy, buy me a coffee https://www.buymeacoffee.com/anc95",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2574,
+  "url": "https://github.com/marketplace/cr-gpt"
+ },
+ {
+  "name": "Crocotaste",
+  "slug": "crocotaste",
+  "publisher": "Crocotaste",
+  "publisher_login": "crocotaste",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI design reviews on your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install it and your first 3 reviews are free, no card needed. More reviews whenever your team needs them and never a charge for going over.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/crocotaste"
+ },
+ {
+  "name": "cubic · AI code reviews for complex codebases",
+  "slug": "cubic-ai-code-reviews",
+  "publisher": "cubic.dev",
+  "publisher_login": "mrge-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code reviews for complex codebases",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12407,
+  "url": "https://github.com/marketplace/cubic-ai-code-reviews"
+ },
+ {
+  "name": "Datadog",
+  "slug": "datadog",
+  "publisher": "Datadog, Inc.",
+  "publisher_login": "DataDog",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Connect your GitHub Account to Datadog to enable source code-related features and collect advanced telemetry",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect your GitHub Organization or Personal Account to Datadog to enable source code-related features and collect advanced telemetry.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12025,
+  "url": "https://github.com/marketplace/datadog"
+ },
+ {
+  "name": "DepChecker Bot",
+  "slug": "depchecker-bot",
+  "publisher": "Ryan Yost",
+  "publisher_login": "ryanjyost",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Find and fix npm dependency issues during code reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get npm dependency info right in your pull requests.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 220,
+  "url": "https://github.com/marketplace/depchecker-bot"
+ },
+ {
+  "name": "Devoro for Slack",
+  "slug": "devoro-for-slack",
+  "publisher": "devoro-team",
+  "publisher_login": "devoro-team",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Cut your code review time in half. Collaborate better on PRs with your team—deliver higher quality code, faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For ambitious teams looking to speed up their code delivery.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/devoro-for-slack"
+ },
+ {
+  "name": "DevReplay",
+  "slug": "dev-replay",
+  "publisher": "Yuki Ueda",
+  "publisher_login": "Ikuyadeu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Replay your code development by your own rules",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Currently this app is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 62,
+  "url": "https://github.com/marketplace/dev-replay"
+ },
+ {
+  "name": "DiffLens",
+  "slug": "difflens",
+  "publisher": "DiffLens",
+  "publisher_login": "difflens",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Create language aware diffs on your PRs. Review changes intuitively, identify refactors & align relevant code changes easily",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Individual. FREE for a limited time!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 59,
+  "url": "https://github.com/marketplace/difflens"
+ },
+ {
+  "name": "Diffy - Enhanced Jupyter Notebook Diffs and Reviews",
+  "slug": "diffy-notebook-reviews",
+  "publisher": "Squared Technologies Inc.",
+  "publisher_login": "squaredtechnologies",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Intuitive diffs and reviews for Jupyter Notebooks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for use with public repositories and for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/diffy-notebook-reviews"
+ },
+ {
+  "name": "DontMergeMeYet",
+  "slug": "dontmergemeyet",
+  "publisher": "Thomas Levesque",
+  "publisher_login": "thomaslevesque",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Adds an \"in progress\" status on a pull request to avoid merging it prematurely",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free, enjoy!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 48,
+  "url": "https://github.com/marketplace/dontmergemeyet"
+ },
+ {
+  "name": "Dpulls",
+  "slug": "dpulls",
+  "publisher": "Dpulls",
+  "publisher_login": "dpulls",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Mark a pull request as depending on another",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open source. Free for public and personal projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 180,
+  "url": "https://github.com/marketplace/dpulls"
+ },
+ {
+  "name": "DryRun Security",
+  "slug": "dryrun-security-app",
+  "publisher": "DryRun Security",
+  "publisher_login": "DryRunSecurity",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Spot risky code changes before they merge. Scale your AppSec program's impact with real-time insights",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The cost is free to use this tool",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 512,
+  "url": "https://github.com/marketplace/dryrun-security-app"
+ },
+ {
+  "name": "DuneBot",
+  "slug": "dunebot",
+  "publisher": "Frank",
+  "publisher_login": "fr12k",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "DuneBot enables controlled, flexible, and scalable Pull Request management",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/dunebot"
+ },
+ {
+  "name": "Enlightn for Laravel",
+  "slug": "enlightn-for-laravel",
+  "publisher": "Enlightn",
+  "publisher_login": "enlightn",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Scan Laravel app pull requests for security flaws, performance issues and code smells",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 306,
+  "url": "https://github.com/marketplace/enlightn-for-laravel"
+ },
+ {
+  "name": "FixCache",
+  "slug": "fixcache",
+  "publisher": "Aavash Shrestha",
+  "publisher_login": "aavshr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Track bug-prone files from git commit history",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free pricing plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/fixcache"
+ },
+ {
+  "name": "Flowver - BPMN & DMN Diff Review",
+  "slug": "flowver-bpmn-dmn-diff-review",
+  "publisher": "Flowver",
+  "publisher_login": "flowver-org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Catch process and decision model changes with visual BPMN/DMN diffs on pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "14-day Free Trial. All features available for up to 5 seats",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/flowver-bpmn-dmn-diff-review"
+ },
+ {
+  "name": "Friendly Fire Pull Requests",
+  "slug": "friendly-fire-pr-assignment",
+  "publisher": "Renegade Otter",
+  "publisher_login": "renegade-otter",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Assign code reviewers, notify them via Slack directly, send out reminders, and configure reviewer file patterns",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Unlimited. Free and with no usage limits - no catch, no SLAs, and no free support.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/friendly-fire-pr-assignment"
+ },
+ {
+  "name": "GitClear",
+  "slug": "gitclear",
+  "publisher": "GitClear",
+  "publisher_login": "gitclear",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Review PRs up to 40% faster. Pinpoint highest tech debt directories. Most engineer-friendly Developer Analytic velocity stats",
+  "pricing": "Gratuit + payant (dès 12 $/mois)",
+  "plans": [
+   {
+    "name": "Starter",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$12",
+    "monthlyPriceInCents": 1200,
+    "isPaid": true
+   },
+   {
+    "name": "Elite",
+    "price": "$26",
+    "monthlyPriceInCents": 2600,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   }
+  ],
+  "installations": 2096,
+  "url": "https://github.com/marketplace/gitclear"
+ },
+ {
+  "name": "GitMe Developer Analytics",
+  "slug": "gitme-ai-effort",
+  "publisher": "GitMe Performance Tracking",
+  "publisher_login": "GitMeApp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-measured developer productivity. Alternative to GitPrime, Pluralsight Flow, Code Climate Velocity, Waydev, Git Prime",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FREE. Try GitMe with a Free Balance Top-Up",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/gitme-ai-effort"
+ },
+ {
+  "name": "GitNotifier for Slack",
+  "slug": "gitnotifier-for-slack",
+  "publisher": "GitNotifier",
+  "publisher_login": "gitnotifier-labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Get your Pull Request Github notifications into your Slack DMs · Reduce noise & Increase Productivity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Get started with our Free Plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/gitnotifier-for-slack"
+ },
+ {
+  "name": "GitRev Game",
+  "slug": "gitrev-game",
+  "publisher": "jk",
+  "publisher_login": "jaykay9999",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Turn code reviews into quests with GitRev Game! Earn points, level up, and bag badges. Code smarter, faster, and have fun",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Enjoy core features like AI-ranked issues and pull requests, earn points for completed tasks, and level up your coding skills. Start your quest today and transform your code review process into an exciting journey",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 75,
+  "url": "https://github.com/marketplace/gitrev-game"
+ },
+ {
+  "name": "gitStream by LinearB",
+  "slug": "gitstream-by-linearb",
+  "publisher": "LinearB",
+  "publisher_login": "linear-b",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "gitStream automates how code gets merged from the individual to the main branch with a clear set of repo-level rules",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for all teams and developers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1550,
+  "url": "https://github.com/marketplace/gitstream-by-linearb"
+ },
+ {
+  "name": "Graphite.dev",
+  "slug": "graphite-dev",
+  "publisher": "Graphite",
+  "publisher_login": "withgraphite",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code review for fast moving teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Supercharge your code review experience.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 62571,
+  "url": "https://github.com/marketplace/graphite-dev"
+ },
+ {
+  "name": "Guide Bot",
+  "slug": "guide-bot",
+  "publisher": "review-bots",
+  "publisher_login": "review-bots",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Bot asks people to fill in details for issues and pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 76,
+  "url": "https://github.com/marketplace/guide-bot"
+ },
+ {
+  "name": "heyGRC",
+  "slug": "heygrc",
+  "publisher": "Better ISMS",
+  "publisher_login": "better-isms",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Compliance review for pull requests. Cites the specific control at the diff. Runs alongside your reviewer, never blocks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Install free. Free for public repositories and 25 private reviews a month. Every new install starts with a 14-day trial of unlimited reviews, no credit card. Paid plans are billed on heygrc.com.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/heygrc"
+ },
+ {
+  "name": "Hiphops.io",
+  "slug": "hiphops-io",
+  "publisher": "Hiphops",
+  "publisher_login": "hiphops-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatic pull request review, analysis, labelling. Understands if pull requests are fix, maintenance, or enhancement",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Analyze and label PRs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 84,
+  "url": "https://github.com/marketplace/hiphops-io"
+ },
+ {
+  "name": "Hyrax",
+  "slug": "hyrax-app",
+  "publisher": "Hyrax",
+  "publisher_login": "hyrax-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code review that writes the fix",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 1 private repo, a monthly mini audit, 5 findings, and up to 5 fixes at no cost. No card required. Pro ($30/mo) and   Team ($200/mo flat, unlimited repos and seats) are billed at hyrax.dev.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 240,
+  "url": "https://github.com/marketplace/hyrax-app"
+ },
+ {
+  "name": "In Solidarity",
+  "slug": "in-solidarity",
+  "publisher": "Justin Poehnelt",
+  "publisher_login": "jpoehnelt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Add inclusive language status checks and annotations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is a free app!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 166,
+  "url": "https://github.com/marketplace/in-solidarity"
+ },
+ {
+  "name": "Insight Code Accessibility",
+  "slug": "insight-code-accessibility",
+  "publisher": "SignForDeaf",
+  "publisher_login": "signfordeaf",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "WCAG Code Accessibility",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "API Plan. API Usage Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/insight-code-accessibility"
+ },
+ {
+  "name": "Keploy Navigator",
+  "slug": "keploy-navigator",
+  "publisher": "Phixen",
+  "publisher_login": "Phixen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "The GitHub bot that automates testing, in your codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for Opensource Projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49,
+  "url": "https://github.com/marketplace/keploy-navigator"
+ },
+ {
+  "name": "KiHub for KiCad",
+  "slug": "kihub-for-kicad",
+  "publisher": "KiHub Platform",
+  "publisher_login": "KiHub-Platform",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Hardware review platform for KiCad projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full KiCad design review workspace for personal projects and teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 55,
+  "url": "https://github.com/marketplace/kihub-for-kicad"
+ },
+ {
+  "name": "KintsugiBot",
+  "slug": "kintsugibot",
+  "publisher": "Suh0161",
+  "publisher_login": "Suh0161",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI bot that fixes GitHub issues automatically — investigates, writes code, runs tests, opens PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 10 issues/month, public repos only",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/kintsugibot"
+ },
+ {
+  "name": "Korekt AI",
+  "slug": "korekt-ai",
+  "publisher": "Korekt AI",
+  "publisher_login": "korekt-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review for every PR. Severity analysis, complexity scoring, ticket compliance, and inline comments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. 1-month free trial with $5 AI credits. Plans from $24/dev/month after trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/korekt-ai"
+ },
+ {
+  "name": "LGTM PR Review",
+  "slug": "lgtm-pr-review",
+  "publisher": "KeatonShawhan",
+  "publisher_login": "KeatonShawhan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review on every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-powered code review on every pull request. Bring your own Anthropic API key.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/lgtm-pr-review"
+ },
+ {
+  "name": "Linear Code",
+  "slug": "linear-code",
+  "publisher": "Linear",
+  "publisher_login": "linear",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Review code and manage pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Linear. This integration is available to all users on Linear plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 321781,
+  "url": "https://github.com/marketplace/linear-code"
+ },
+ {
+  "name": "LlamaPReview",
+  "slug": "llamapreview",
+  "publisher": "Jet Xu",
+  "publisher_login": "JetXu-LLM",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Open-source pull request review for public GitHub repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Advanced Edition. Enhanced AI review with rich diagrams and inline suggestions - free for public repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 578,
+  "url": "https://github.com/marketplace/llamapreview"
+ },
+ {
+  "name": "Looks Good To Meow",
+  "slug": "looks-good-to-meow",
+  "publisher": "Tarin Agarwal",
+  "publisher_login": "tarinagarwal",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "LGTM (Looks Good To Meow) — AI-powered code review platform for GitHub PRs. 6 specialist agents, BYOK, CLI, and auto-review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 10 AI code reviews per month with 6 specialist agents",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/looks-good-to-meow"
+ },
+ {
+  "name": "Lyxor AI Reviewer",
+  "slug": "lyxor-ai-reviewer",
+  "publisher": "P99soft",
+  "publisher_login": "p99softadmin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Lyxor is an AI-powered PR review platform integrating GitHub and Jira to improve code quality, productivity, and delivery",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with AI-powered code reviews at no cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 42,
+  "url": "https://github.com/marketplace/lyxor-ai-reviewer"
+ },
+ {
+  "name": "MatrixReview",
+  "slug": "matrixreview",
+  "publisher": "Alexander Sucala",
+  "publisher_login": "alexandersucala",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review from your docs and code. Enforces your policies on every PR with citations. Not generic best practices. Yours",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta Plan. Free for the first month of beta testing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/matrixreview"
+ },
+ {
+  "name": "MergEase",
+  "slug": "mergease",
+  "publisher": "MergEase",
+  "publisher_login": "MergEase",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Improved diff tool! Makes manual code reviews faster, displays moved code blocks and highlights only the real code changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Free for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 189,
+  "url": "https://github.com/marketplace/mergease"
+ },
+ {
+  "name": "MergeMe App",
+  "slug": "mergeme-app",
+  "publisher": "MergeMe",
+  "publisher_login": "mergeme-org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Mirror pull requests into Slack as one updating card per PR. No notification spam, broken @mentions, or tab juggling",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for small teams: up to 5 mapped developers and 1 channel mapping. Sign in at mergeme.dev to finish setup.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/mergeme-app"
+ },
+ {
+  "name": "Mergestorm Vortex",
+  "slug": "mergestorm-vortex",
+  "publisher": "Mergestorm, Inc.",
+  "publisher_login": "mergestorm",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review on every pull request, from Mergestorm, the software factory for your AI agents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 40 credits a month on public repos, plus a 14-day private repo trial. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 138,
+  "url": "https://github.com/marketplace/mergestorm-vortex"
+ },
+ {
+  "name": "MicroReview – AI Code Review",
+  "slug": "microreview-ai-code-review",
+  "publisher": "kumarpankaj2315",
+  "publisher_login": "kumarpankaj2315",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review on every pull request — catches bugs and secrets, scores risk 0–100, and can block risky merges. Per repo, not",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free to install. AI code review on every pull request — catches bugs and secrets, scores risk 0–100, and blocks risky merges. Per repo, not per seat",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/microreview-ai-code-review"
+ },
+ {
+  "name": "Mo Check",
+  "slug": "mo-check",
+  "publisher": "Motionode",
+  "publisher_login": "motionode",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Mo flags PRs that conflict with approved Slack decisions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Mo. Free to install. Start at https://hey-mo.io — Slack sign-up and billing there.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/mo-check"
+ },
+ {
+  "name": "NinchiApp",
+  "slug": "ninchiapp",
+  "publisher": "Jonathan Bethune",
+  "publisher_login": "jbethune777",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Verifying Human Accountability for LLM-Generated Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Ninchi Free. Ninchi - Human Accountability for LLM-Generated Work",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/ninchiapp"
+ },
+ {
+  "name": "Notebook Reviews Done Right",
+  "slug": "gitnotebooks",
+  "publisher": "DiffEnder",
+  "publisher_login": "DiffEnder",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Review tool for Jupyter Notebooks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free installation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 730,
+  "url": "https://github.com/marketplace/gitnotebooks"
+ },
+ {
+  "name": "Octopus Code Review",
+  "slug": "octopus-code-review",
+  "publisher": "Octopus",
+  "publisher_login": "octopusreview",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-powered code review with full codebase context using RAG and vector search for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with $150 in free credits for AI-powered code reviews with full codebase context",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 305,
+  "url": "https://github.com/marketplace/octopus-code-review"
+ },
+ {
+  "name": "One Horizon App",
+  "slug": "one-horizon-app",
+  "publisher": "One Horizon",
+  "publisher_login": "onehorizonai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "See all your team's PRs in one place. Track reviews, get analytics, find bottlenecks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use for free with One Horizon",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/one-horizon-app"
+ },
+ {
+  "name": "OneSidebar",
+  "slug": "onesidebar",
+  "publisher": "OneSidebar",
+  "publisher_login": "OneSidebar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "OneSidebar is a browser extension for navigating GitHub, with a sidebar",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The basic version is free forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/onesidebar"
+ },
+ {
+  "name": "pairbot",
+  "slug": "pairbot",
+  "publisher": "pairbot",
+  "publisher_login": "pairbot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Close more issues, ship more features, and pair program with others",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Ship more features and squash more bugs on your open-source project.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/pairbot"
+ },
+ {
+  "name": "Paul The Alien",
+  "slug": "paul-the-alien",
+  "publisher": "Brendan Kamp",
+  "publisher_login": "Spazzy757",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Paul is a Github Bot that helps with your Git workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open. Its an Open Source Fun App",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 44,
+  "url": "https://github.com/marketplace/paul-the-alien"
+ },
+ {
+  "name": "Penqwin",
+  "slug": "penqwin",
+  "publisher": "Doops",
+  "publisher_login": "doopstech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Autonomous Engineering Documentation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free plan to get started with",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/penqwin"
+ },
+ {
+  "name": "Pervaziv AI Code Review",
+  "slug": "pervaziv-ai-code-review",
+  "publisher": "Pervaziv AI",
+  "publisher_login": "pervaziv",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Scan code for security issues and generate code fixes using Gen AI. Automate code review with real-time debugging assistance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Code Review Plan. Code Review Feature is bundled with your paid Pervaziv AI subscription and is offered for free when you have an active plan with Pervaziv AI.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/pervaziv-ai-code-review"
+ },
+ {
+  "name": "PhantomCop",
+  "slug": "phantomcop",
+  "publisher": "wittles",
+  "publisher_login": "wittles2324",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Show bugs in Pull Request review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free, just try it.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/phantomcop"
+ },
+ {
+  "name": "PR Quorum",
+  "slug": "pr-quorum",
+  "publisher": "PR Quorum",
+  "publisher_login": "PRQuorum",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A panel of specialized AI reviewers on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Panel reviews on public repositories, free. Plans for private repositories and teams are available at prquorum.com/pricing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/pr-quorum"
+ },
+ {
+  "name": "PR Valet",
+  "slug": "pr-valet",
+  "publisher": "PRValet",
+  "publisher_login": "PRValet",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatically merge your pull requests when all tests have passed",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free 30",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 59,
+  "url": "https://github.com/marketplace/pr-valet"
+ },
+ {
+  "name": "PRcade Reviews",
+  "slug": "prcade-reviews",
+  "publisher": "PRcade",
+  "publisher_login": "prcade-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Track your team's review times and see where you place on the leaderboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for Small Teams. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/prcade-reviews"
+ },
+ {
+  "name": "PRFlow for Slack",
+  "slug": "prflow-for-slack",
+  "publisher": "PRFlow Labs",
+  "publisher_login": "PRFlowLabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "One Slack message per pull request, edited in place until it merges",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Perfect for small teams - every feature included",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/prflow-for-slack"
+ },
+ {
+  "name": "PRHero",
+  "slug": "prhero",
+  "publisher": "prhero",
+  "publisher_login": "prhero",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A better way to review pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Personal. Free plan for personal use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/prhero"
+ },
+ {
+  "name": "Prizm Pulse",
+  "slug": "prizm-pulse",
+  "publisher": "DQLABS",
+  "publisher_login": "DQLabs-Inc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "GitHub app for Prizm that tracks impacted assets on PR merge by analyzing model changes for lineage and root cause analysis",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Prizm Pulse Draft Plan . Prizm Pulse Draft Plan for Development",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/prizm-pulse"
+ },
+ {
+  "name": "PRLint Reloaded",
+  "slug": "prlintreloaded",
+  "publisher": "Maor Rozenfeld",
+  "publisher_login": "maor-rozenfeld",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Validate PR titles and other metadata using regular expressions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. PRLintReloaded is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 157,
+  "url": "https://github.com/marketplace/prlintreloaded"
+ },
+ {
+  "name": "PRMergeSafe",
+  "slug": "prmergesafe",
+  "publisher": "PRMergeSafe",
+  "publisher_login": "prmergesafe",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code review focused on merge safety. Catches breaking changes, security risks, and logic errors. No style nits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 15 PR reviews per month. Same AI quality as paid plans. No credit card.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/prmergesafe"
+ },
+ {
+  "name": "prplex",
+  "slug": "prplex",
+  "publisher": "fsck.ai",
+  "publisher_login": "fsck-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Accelerate your code reviews and find more defects using cutting-edge AI to identify potential problems in your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for open-source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/prplex"
+ },
+ {
+  "name": "PRsage",
+  "slug": "prsage",
+  "publisher": "Jayesh Khuman",
+  "publisher_login": "Bunny099",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "PRsage is your pull request reviewer helping you catch issues early and ship cleaner, more reliable code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automated pull request reviews with structured feedback and iteration tracking.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/prsage"
+ },
+ {
+  "name": "Pull Assistant",
+  "slug": "pull-assistant",
+  "publisher": "Pull Assistant",
+  "publisher_login": "pullassistant",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Pull Assistant analyses pull requests and provides the optimal way to perform code reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Lite",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2182,
+  "url": "https://github.com/marketplace/pull-assistant"
+ },
+ {
+  "name": "Pull Request Size Labels and Jira Links",
+  "slug": "size-labels-and-jira-links",
+  "publisher": "Sree Teja",
+  "publisher_login": "sreeteja06",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatically label your Pull Requests by Size, Code Review Actions and also link Jira",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/size-labels-and-jira-links"
+ },
+ {
+  "name": "Pull Requests Robot",
+  "slug": "mergebot-pr",
+  "publisher": "Pull Requests Robot",
+  "publisher_login": "pull-requests-robot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "ChatOps over Github pull requests and issues using slash commands",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 47,
+  "url": "https://github.com/marketplace/mergebot-pr"
+ },
+ {
+  "name": "Pull Review for Slack",
+  "slug": "pull-review-for-slack",
+  "publisher": "Pull Review",
+  "publisher_login": "thepullreview",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Slack bot for GitHub pull request code review. One updating message per PR — track code review status in real time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone — all core features included",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/pull-review-for-slack"
+ },
+ {
+  "name": "PullApprove v3",
+  "slug": "pullapprove",
+  "publisher": "Dropseed",
+  "publisher_login": "dropseed",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code review assignment and custom workflows for teams",
+  "pricing": "Payant (dès 4 $/mois)",
+  "plans": [
+   {
+    "name": "Team",
+    "price": "$4",
+    "monthlyPriceInCents": 400,
+    "isPaid": true
+   },
+   {
+    "name": "Organization",
+    "price": "$6",
+    "monthlyPriceInCents": 600,
+    "isPaid": true
+   }
+  ],
+  "installations": 524,
+  "url": "https://github.com/marketplace/pullapprove"
+ },
+ {
+  "name": "PullFlow",
+  "slug": "pullflow",
+  "publisher": "PullFlow",
+  "publisher_login": "pullflow",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-enhanced code review collaboration across GitHub, Slack & VS Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to start. Always free for open source projects, startups, and small dev teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 411,
+  "url": "https://github.com/marketplace/pullflow"
+ },
+ {
+  "name": "PullNotify",
+  "slug": "pullnotify",
+  "publisher": "PullNotify",
+  "publisher_login": "pullnotify",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Improved review dashboards, team statistics and realtime Slack notifications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All Stats + Slack notifications",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 61,
+  "url": "https://github.com/marketplace/pullnotify"
+ },
+ {
+  "name": "Pullpo for Slack",
+  "slug": "pullpo-for-slack",
+  "publisher": "Pullpo",
+  "publisher_login": "pullpo-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "PR collaboration | DORA metrics | DevEx Surveys",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Rocket. For small and ambitious teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 232,
+  "url": "https://github.com/marketplace/pullpo-for-slack"
+ },
+ {
+  "name": "PullRequest",
+  "slug": "pullrequest",
+  "publisher": "PullRequest",
+  "publisher_login": "PullRequestInc",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Expert On-Demand Code Review as a Service",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Code Quality and Review Metrics. Get access to our free metrics and reporting for your team's development process.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2757,
+  "url": "https://github.com/marketplace/pullrequest"
+ },
+ {
+  "name": "pulls",
+  "slug": "runprbot",
+  "publisher": "pulls",
+  "publisher_login": "runpulls",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automate Pull Request sharing in Slack, keep them in sync, and much more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "prbot. Merge Faster to Ship Faster",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/runprbot"
+ },
+ {
+  "name": "PullZ App",
+  "slug": "pullz-app",
+  "publisher": "Vincent Duong",
+  "publisher_login": "vinceduong",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Integration for slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/pullz-app"
+ },
+ {
+  "name": "Rams Design Review",
+  "slug": "rams-design-review",
+  "publisher": "Rams",
+  "publisher_login": "rams-design",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A design review on every pull request, with one-click fixes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install free and get design reviews on your pull requests. Private repos and team volume are on paid plans at rams.ai/pricing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 191,
+  "url": "https://github.com/marketplace/rams-design-review"
+ },
+ {
+  "name": "Recurse ML",
+  "slug": "recurse-ml",
+  "publisher": "Recurse ML",
+  "publisher_login": "Recurse-ML",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Find bugs that tests and static analysers miss",
+  "pricing": "Payant (dès 25 $/mois)",
+  "plans": [
+   {
+    "name": "14-day free trial. Access to Recurse ML analysis in your PR's and CLI. Priced per user (i.e. PR author and/or CLI login).",
+    "price": "$25",
+    "monthlyPriceInCents": 2500,
+    "isPaid": true
+   }
+  ],
+  "installations": 248,
+  "url": "https://github.com/marketplace/recurse-ml"
+ },
+ {
+  "name": "RepoProfiler",
+  "slug": "repoprofiler",
+  "publisher": "Vibinex",
+  "publisher_login": "vibinex",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Get context for your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. The app is available under a free plan, with limited functionality",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/repoprofiler"
+ },
+ {
+  "name": "Revieko – Architecture Drift Radar",
+  "slug": "revieko-architecture-drift-radar",
+  "publisher": "synqratech",
+  "publisher_login": "synqratech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Architecture governance for code: drift detection + hotspots in every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for Individuals & Small Teams. Free architecture drift detection for personal projects and small teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/revieko-architecture-drift-radar"
+ },
+ {
+  "name": "Review Dino",
+  "slug": "review-dino",
+  "publisher": "Anna Kosolapova",
+  "publisher_login": "kosanna",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "PR reviews reminder for teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free of charge",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/review-dino"
+ },
+ {
+  "name": "Review My Code",
+  "slug": "raiden-safecodecore",
+  "publisher": "Seif Eddine BEL HADJ ALI",
+  "publisher_login": "SeifBh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI-powered code review tool that enhances code quality and security to ensure safe development practices",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get summary and release notes for each Pull request.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/raiden-safecodecore"
+ },
+ {
+  "name": "Review Notebook App",
+  "slug": "review-notebook-app",
+  "publisher": "ReviewNB",
+  "publisher_login": "ReviewNB",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Code Review & Collaboration for Jupyter Notebooks",
+  "pricing": "Gratuit + payant (dès 79 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Team",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$249",
+    "monthlyPriceInCents": 24900,
+    "isPaid": true
+   }
+  ],
+  "installations": 11746,
+  "url": "https://github.com/marketplace/review-notebook-app"
+ },
+ {
+  "name": "revuers",
+  "slug": "revuers",
+  "publisher": "Jing Guan",
+  "publisher_login": "yogykwan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Peer code review tool for programming courses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free and open for everyone.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 344,
+  "url": "https://github.com/marketplace/revuers"
+ },
+ {
+  "name": "Rezensent App",
+  "slug": "rezensent-app",
+  "publisher": "Markus Wolf",
+  "publisher_login": "KnisterPeter",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "The app splits pull requests into multiple smaller ones for easier reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The app could be used free of charge",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/rezensent-app"
+ },
+ {
+  "name": "RiftCheck",
+  "slug": "riftcheck",
+  "publisher": "RiftCheck",
+  "publisher_login": "RiftCheck",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Detects breaking API contract changes in every PR. Notifies your team before anything breaks",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. API contract change detection for your repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/riftcheck"
+ },
+ {
+  "name": "RoastMyCode.ai",
+  "slug": "roastmycode-ai",
+  "publisher": "Josiah Bryan",
+  "publisher_login": "josiahbryan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Brutally honest AI code reviews - genuinely funny, actually helpful, your code gets a letter grade and a roast",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited public repo scans. 3 private repo scans per month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/roastmycode-ai"
+ },
+ {
+  "name": "sbom.sh - Easy creating, vuln scanning and sharing of SBOMs.",
+  "slug": "sbom-sh-easy-creating-vuln-scanning-and-sharing-of-sboms",
+  "publisher": "CodeNotary",
+  "publisher_login": "codenotary",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "sbom.sh - Simplify SBOM Management and sharing incl. vuln-scanning with GitHub Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited public and private personal repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/sbom-sh-easy-creating-vuln-scanning-and-sharing-of-sboms"
+ },
+ {
+  "name": "SemanticDiff.com",
+  "slug": "semanticdiff-com",
+  "publisher": "Sysmagine GmbH",
+  "publisher_login": "Sysmagine",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Language aware diff that hides irrelevant changes, detects moved code, and highlights refactorings",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source projects and small private projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 632,
+  "url": "https://github.com/marketplace/semanticdiff-com"
+ },
+ {
+  "name": "Sentinelus",
+  "slug": "sentinelus",
+  "publisher": "sentinelus",
+  "publisher_login": "sentinelus",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "The ready-made integration for your github project that will help you improve the quality and reliability of your",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Limited usage - 100 PRs for month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/sentinelus"
+ },
+ {
+  "name": "ShipGuarde",
+  "slug": "shipguarde",
+  "publisher": "Shubham Shrivastav",
+  "publisher_login": "shubham-shrivastava",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "A panel of AI examiners reviews your code and drives your real UI on every PR, then clears the release to ship",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to install. AI code review and visual QA on the pull requests you flag, ending in one signed verdict you can gate merges on.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/shipguarde"
+ },
+ {
+  "name": "Snipara",
+  "slug": "snipara",
+  "publisher": "Snipara",
+  "publisher_login": "Snipara",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Source-grounded PR Answer Packs that give AI coding agents the right repo context before review or implementation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Start with Snipara PR Answer Packs for a limited number of GitHub repositories and pull requests. The free plan lets teams test PR-scoped repository context, GitHub Check Run delivery, and dashboard visibility before upgrading to higher-volume team plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/snipara"
+ },
+ {
+  "name": "Softagram",
+  "slug": "softagram",
+  "publisher": "Softagram",
+  "publisher_login": "softagram",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Make AI agents and humans more efficient when working with complex code",
+  "pricing": "Payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Impact analysis. Full access for everyone in the team, priced by active developers in selected repositories",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 260,
+  "url": "https://github.com/marketplace/softagram"
+ },
+ {
+  "name": "SonarQube Agent",
+  "slug": "sonarqube-agent",
+  "publisher": "Sonar",
+  "publisher_login": "SonarSource",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automated, AI-powered code verification and issue remediation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free / Open Source. For projects to deliver cleaner, safer code",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 638,
+  "url": "https://github.com/marketplace/sonarqube-agent"
+ },
+ {
+  "name": "Sourcery",
+  "slug": "sourcery-ai",
+  "publisher": "Sourcery",
+  "publisher_login": "sourcery-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI code reviews and security scanning",
+  "pricing": "Gratuit + payant (dès 15 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$30",
+    "monthlyPriceInCents": 3000,
+    "isPaid": true
+   }
+  ],
+  "installations": 75101,
+  "url": "https://github.com/marketplace/sourcery-ai"
+ },
+ {
+  "name": "SourceSpy",
+  "slug": "sourcespy",
+  "publisher": "SourceSpy",
+  "publisher_login": "SourceSpyTeam",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatically creates documentation for your project",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automatically creates documentation for your project",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 158,
+  "url": "https://github.com/marketplace/sourcespy"
+ },
+ {
+  "name": "Sprkl Reviewer",
+  "slug": "sprkl-reviewer",
+  "publisher": "sprkl-dev",
+  "publisher_login": "sprkl-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Shorten code reviews. Get a clear view of your Pull Request context and impact before reading a single line of code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free . Free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/sprkl-reviewer"
+ },
+ {
+  "name": "Stacked Pull Requests",
+  "slug": "stacked-pull-requests",
+  "publisher": "StackedPR",
+  "publisher_login": "stackedpr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Ensure bite sized Code Reviews with Stacked Pull Requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 153,
+  "url": "https://github.com/marketplace/stacked-pull-requests"
+ },
+ {
+  "name": "State Backed Machine Visualizer",
+  "slug": "state-backed-machine-visualizer",
+  "publisher": "State Backed",
+  "publisher_login": "statebacked",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Add PR comments visualizing added or changed XState state machines",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/state-backed-machine-visualizer"
+ },
+ {
+  "name": "Striffs",
+  "slug": "striffs",
+  "publisher": "HADI Technology",
+  "publisher_login": "hadi-technology",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Catch spec drift: checks every pull request against your specs, AGENTS.md and architecture docs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Every public repository, free forever. Private repositories are billed separately at striff.io/pricing.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/striffs"
+ },
+ {
+  "name": "StructuredBot",
+  "slug": "structuredbot",
+  "publisher": "Structured Labs",
+  "publisher_login": "StructuredLabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "StructuredBot automates dbt reviews, aligning metrics and improving code quality for consistent, reliable business insights",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Begin your journey towards DBT project perfection.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/structuredbot"
+ },
+ {
+  "name": "Submit Queue",
+  "slug": "submit-queue",
+  "publisher": "Cirrus Labs",
+  "publisher_login": "cirruslabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Block PR merges until base branch is green",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/submit-queue"
+ },
+ {
+  "name": "SuperAGI",
+  "slug": "superagi",
+  "publisher": "SuperAGI",
+  "publisher_login": "superagi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Ship cleaner code faster. AI-powered PR reviews that catch bugs, flag risks, and suggest fixes instantly",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to install and use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/superagi"
+ },
+ {
+  "name": "sweetr.dev",
+  "slug": "sweetr-dev",
+  "publisher": "sweetr.dev",
+  "publisher_login": "sweetr-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Developer Productivity - DORA Metrics - Git Analytics - DX Automations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free forever for non-commercial open-source projects. Pricing coming soon for organizations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/sweetr-dev"
+ },
+ {
+  "name": "TakeMyApproval",
+  "slug": "takemyapproval",
+  "publisher": "Malu Decks",
+  "publisher_login": "maludecks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "a bot that automatically adds a GIF to your PR whenever it gets an approval ✅",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free to use. Free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/takemyapproval"
+ },
+ {
+  "name": "Task list completed",
+  "slug": "task-list-completed",
+  "publisher": "Andrew Stilliard",
+  "publisher_login": "stilliard",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "PR check to make sure all tasklists / tick boxes are checked in the PR body",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Open source & free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1345,
+  "url": "https://github.com/marketplace/task-list-completed"
+ },
+ {
+  "name": "TestDriver",
+  "slug": "testdriverai",
+  "publisher": "TestDriver.ai",
+  "publisher_login": "testdriverai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI QA Engineer for Every Pull Request. Automatically Run Tests and Catch Bugs",
+  "pricing": "Gratuit + payant (dès 20 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$20",
+    "monthlyPriceInCents": 2000,
+    "isPaid": true
+   }
+  ],
+  "installations": 562,
+  "url": "https://github.com/marketplace/testdriverai"
+ },
+ {
+  "name": "Toast for Slack",
+  "slug": "toast-for-slack",
+  "publisher": "Toast",
+  "publisher_login": "toast-ninja",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Team Stats, Pull Request notifications and focused reminders for Slack",
+  "pricing": "Gratuit + payant (dès 39 $/mois)",
+  "plans": [
+   {
+    "name": "Free for small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Startup",
+    "price": "$39",
+    "monthlyPriceInCents": 3900,
+    "isPaid": true
+   },
+   {
+    "name": "Growth",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$399",
+    "monthlyPriceInCents": 39900,
+    "isPaid": true
+   }
+  ],
+  "installations": 2105,
+  "url": "https://github.com/marketplace/toast-for-slack"
+ },
+ {
+  "name": "Todo PR Checker",
+  "slug": "todo-pr-checker",
+  "publisher": "NikkelM",
+  "publisher_login": "NikkelM-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Checks Pull Request changes for TODO style action items and reports them in a comment with embedded code snippets",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "It's Free!. Todo PR Checker is free for personal use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/todo-pr-checker"
+ },
+ {
+  "name": "TuringMind AI - Code Reviewer",
+  "slug": "turingmind-ai-code-reviewer",
+  "publisher": "Sudoviz",
+  "publisher_login": "sudoviz",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Expose Edge Cases Buried Deep in Your Code",
+  "pricing": "Gratuit + payant (dès 9 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Vibe Check",
+    "price": "$9",
+    "monthlyPriceInCents": 900,
+    "isPaid": true
+   },
+   {
+    "name": "Starter",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$99",
+    "monthlyPriceInCents": 9900,
+    "isPaid": true
+   }
+  ],
+  "installations": 131,
+  "url": "https://github.com/marketplace/turingmind-ai-code-reviewer"
+ },
+ {
+  "name": "Tzylo",
+  "slug": "tzylo",
+  "publisher": "Tzylo",
+  "publisher_login": "tzylo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Automatic PR code review and living documentation for every pull request. Zero configuration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access during beta. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/tzylo"
+ },
+ {
+  "name": "Uncode Review",
+  "slug": "uncode-review",
+  "publisher": "Uncode",
+  "publisher_login": "uncodedev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "PR notifications and insights that your team won't mute",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (beta). Smart pull request notifications your team wont mute",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/uncode-review"
+ },
+ {
+  "name": "Veriva-AI",
+  "slug": "veriva-ai",
+  "publisher": "falden-fixtures",
+  "publisher_login": "falden-fixtures",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "The verification layer for AI-generated code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Hobby. For open source projects and small founder teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/veriva-ai"
+ },
+ {
+  "name": "Viezly",
+  "slug": "viezly",
+  "publisher": "Viezly",
+  "publisher_login": "viezly",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Visualize file dependencies and split big code changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Personal",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 286,
+  "url": "https://github.com/marketplace/viezly"
+ },
+ {
+  "name": "WHISPER AI CODE REVIEWER",
+  "slug": "whisper-ai-code-reviewer",
+  "publisher": "Whisper ",
+  "publisher_login": "Whisper-cli",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "AI Code and PR Reviewer With Full Context Of Your Codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Whisper Cloud. Simple per-seat pricing for your entire team",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 62,
+  "url": "https://github.com/marketplace/whisper-ai-code-reviewer"
+ },
+ {
+  "name": "WhyLog - Decision Capture",
+  "slug": "whylog-decision-capture",
+  "publisher": "Zain Tariq",
+  "publisher_login": "ZainAliT",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "Capture the why behind every PR so your team never loses context again",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Get started for free. Capture decisions on up to 3 repositories with core PR monitoring, Slack notifications, and semantic search no credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/whylog-decision-capture"
+ },
+ {
+  "name": "WIP",
+  "slug": "wip",
+  "publisher": "Work In Progress",
+  "publisher_login": "wip",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Code review",
+   "slug": "code-review"
+  },
+  "description": "DO NOT MERGE – as a service",
+  "pricing": "Gratuit + payant (dès 1 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$1",
+    "monthlyPriceInCents": 100,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   }
+  ],
+  "installations": 9593,
+  "url": "https://github.com/marketplace/wip"
+ }
+]
