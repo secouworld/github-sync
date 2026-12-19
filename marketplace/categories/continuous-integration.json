@@ -1,0 +1,3129 @@
+[
+ {
+  "name": "AccessLint",
+  "slug": "accesslint",
+  "publisher": "AccessLint",
+  "publisher_login": "AccessLint",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Find accessibility issues in your pull requests",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Hobbyist",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Starter",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   },
+   {
+    "name": "Pro",
+    "price": "$349",
+    "monthlyPriceInCents": 34900,
+    "isPaid": true
+   }
+  ],
+  "installations": 5461,
+  "url": "https://github.com/marketplace/accesslint"
+ },
+ {
+  "name": "Appcircle Mobile CI/CD",
+  "slug": "appcircle-mobile-ci-cd",
+  "publisher": "Appcircle.io",
+  "publisher_login": "appcircleio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Appcircle is a mobile CI/CD platform that provides a fully automated environment to manage mobile app lifecycle end-to-end",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. If you have a hobby project, or a small project",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5647,
+  "url": "https://github.com/marketplace/appcircle-mobile-ci-cd"
+ },
+ {
+  "name": "Argos Visual Testing",
+  "slug": "argos-ci",
+  "publisher": "Argos",
+  "publisher_login": "argos-ci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Stop visual regressions, not releases",
+  "pricing": "Payant (dès 100 $/mois)",
+  "plans": [
+   {
+    "name": "Pro S",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   },
+   {
+    "name": "Pro M",
+    "price": "$300",
+    "monthlyPriceInCents": 30000,
+    "isPaid": true
+   },
+   {
+    "name": "Pro L",
+    "price": "$500",
+    "monthlyPriceInCents": 50000,
+    "isPaid": true
+   },
+   {
+    "name": "Pro XL",
+    "price": "$1,000",
+    "monthlyPriceInCents": 100000,
+    "isPaid": true
+   }
+  ],
+  "installations": 2663,
+  "url": "https://github.com/marketplace/argos-ci"
+ },
+ {
+  "name": "Aviator",
+  "slug": "mergequeue",
+  "publisher": "Aviator",
+  "publisher_login": "aviator-co",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automates merge workflows for Github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. No payment required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4656,
+  "url": "https://github.com/marketplace/mergequeue"
+ },
+ {
+  "name": "AWS Connector for Europe (Milan)",
+  "slug": "aws-connector-for-europe-milan",
+  "publisher": "AWS CodeConnections",
+  "publisher_login": "AWS-CodeConnections",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Enables AWS services to get notified on repository events, and download source code to build, test and deploy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 314,
+  "url": "https://github.com/marketplace/aws-connector-for-europe-milan"
+ },
+ {
+  "name": "AWS Connector for GitHub",
+  "slug": "aws-connector-for-github",
+  "publisher": "AWS CodeConnections",
+  "publisher_login": "AWS-CodeConnections",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Enables AWS services to get notified on repository events, and download source code to build, test and deploy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 299403,
+  "url": "https://github.com/marketplace/aws-connector-for-github"
+ },
+ {
+  "name": "AWS Connector for GovCloud",
+  "slug": "aws-connector-for-govcloud",
+  "publisher": "AWS CodeConnections",
+  "publisher_login": "AWS-CodeConnections",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Enables AWS services to get notified on repository events, and download source code to build, test and deploy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 198,
+  "url": "https://github.com/marketplace/aws-connector-for-govcloud"
+ },
+ {
+  "name": "axe Linter",
+  "slug": "axe-linter",
+  "publisher": "Deque Systems Inc.",
+  "publisher_login": "dequelabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Powered by Deque Systems, helps you automatically find and fix accessibility issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for personal open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 583,
+  "url": "https://github.com/marketplace/axe-linter"
+ },
+ {
+  "name": "Azure DevOps ELM",
+  "slug": "azure-devops-enterprise-live-migrations",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Allows migrations from Azure DevOps to GitHub Enterprise",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/azure-devops-enterprise-live-migrations"
+ },
+ {
+  "name": "Azure Pipelines",
+  "slug": "azure-pipelines",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Continuously build, test, and deploy to any platform and cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 388807,
+  "url": "https://github.com/marketplace/azure-pipelines"
+ },
+ {
+  "name": "Azure Pipelines (OAuth)",
+  "slug": "azure-pipelines-oauth",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Continuously build, test, and deploy to any platform and cloud",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 137611,
+  "url": "https://github.com/marketplace/azure-pipelines-oauth"
+ },
+ {
+  "name": "BPFCompat by Kernel Guard",
+  "slug": "bpfcompat-by-kernel-guard",
+  "publisher": "Kernel Guard",
+  "publisher_login": "Kernel-Guard",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Validate compiled eBPF artifacts across real Linux kernels before release",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Free access for open-source and early-stage eBPF projects to validate compiled eBPF artifacts across real Linux kernel targets and view compatibility results in GitHub Checks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/bpfcompat-by-kernel-guard"
+ },
+ {
+  "name": "Buddy",
+  "slug": "buddy",
+  "publisher": "Buddy",
+  "publisher_login": "buddy-works",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "One-click delivery automation for Web Developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 5 projects, 1 GB RAM, 1x concurrency",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 349,
+  "url": "https://github.com/marketplace/buddy"
+ },
+ {
+  "name": "build2 stage CI",
+  "slug": "build2-stage-ci",
+  "publisher": "The build2 project",
+  "publisher_login": "build2",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Trigger build2 stage CI on branch push and pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free service with no guarantees or warranties of any kind.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/build2-stage-ci"
+ },
+ {
+  "name": "build2 stage CI - warnings as errors",
+  "slug": "build2-stage-ci-warnings-as-errors",
+  "publisher": "The build2 project",
+  "publisher_login": "build2",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Trigger build2 stage CI on branch push and pull request treating warnings as errors",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free service with no guarantees or warranties of any kind.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/build2-stage-ci-warnings-as-errors"
+ },
+ {
+  "name": "Buildalon",
+  "slug": "buildalon",
+  "publisher": "Buildalon",
+  "publisher_login": "buildalon",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Build, test, and deploy Unity apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automate your Unity builds for free in minutes.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 145,
+  "url": "https://github.com/marketplace/buildalon"
+ },
+ {
+  "name": "BuildBuddy.io",
+  "slug": "buildbuddy-io",
+  "publisher": "BuildBuddy",
+  "publisher_login": "buildbuddy-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "BuildBuddy is enterprise Bazel — the open source build system that allows you to build and test software 10x faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Helping individual developers, teams, and open source projects view, debug, analyze, and speed up their Bazel builds.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/buildbuddy-io"
+ },
+ {
+  "name": "BuildJet",
+  "slug": "buildjet",
+  "publisher": "BuildJet",
+  "publisher_login": "BuildJet",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Managed high-performance runners for Github Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Per minute billing). Per minute billing & 3000 Free trial minutes",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2804,
+  "url": "https://github.com/marketplace/buildjet"
+ },
+ {
+  "name": "Buildless",
+  "slug": "buildless",
+  "publisher": "elide",
+  "publisher_login": "elide-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Lightning fast build caching",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Public Beta. Access to 5GB of free cache space during our public beta period",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/buildless"
+ },
+ {
+  "name": "buildnote",
+  "slug": "buildnote",
+  "publisher": "buildnote.io",
+  "publisher_login": "buildnote",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Seamless documentation for your software delivery pipelines",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free buildnote plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/buildnote"
+ },
+ {
+  "name": "BuildPulse",
+  "slug": "buildpulse",
+  "publisher": "BuildPulse, LLC",
+  "publisher_login": "BuildPulseLLC",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Faster, cheaper runners for GitHub Actions, CircleCI and Semaphore, with flaky tests detected and quarantined on every run",
+  "pricing": "Gratuit + payant (dès 119 $/mois)",
+  "plans": [
+   {
+    "name": "Developer",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Startup",
+    "price": "$119",
+    "monthlyPriceInCents": 11900,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$299",
+    "monthlyPriceInCents": 29900,
+    "isPaid": true
+   },
+   {
+    "name": "Growth",
+    "price": "$599",
+    "monthlyPriceInCents": 59900,
+    "isPaid": true
+   }
+  ],
+  "installations": 396,
+  "url": "https://github.com/marketplace/buildpulse"
+ },
+ {
+  "name": "CAST Highlight GitHub Automator",
+  "slug": "gitrepofetcher",
+  "publisher": "JKM-CAST",
+  "publisher_login": "JKM-CAST",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automation tool to clone repositories locally",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/gitrepofetcher"
+ },
+ {
+  "name": "Celesto CI",
+  "slug": "celesto-ci",
+  "publisher": "Celesto AI",
+  "publisher_login": "CelestoAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Cheaper GitHub Actions runners on fresh Linux microVMs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free install, pay per minute. Free to install. Runner minutes are billed by Celesto from prepaid credit, starting with a $5 trial.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 320,
+  "url": "https://github.com/marketplace/celesto-ci"
+ },
+ {
+  "name": "Chart Preview",
+  "slug": "chart-preview",
+  "publisher": "Chart-Preview",
+  "publisher_login": "chart-preview",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Deploy Helm chart preview environments on every PR. Automatic cleanup. No cluster to manage",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with ephemeral Helm chart preview environments",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/chart-preview"
+ },
+ {
+  "name": "Check Run Reporter",
+  "slug": "check-run-reporter",
+  "publisher": "Check Run Reporter",
+  "publisher_login": "check-run-reporter",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "See your test and style results without leaving GitHub. Works with any CI service. Supports JUnit, Checkstyle, and more",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Ephemeral",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 937,
+  "url": "https://github.com/marketplace/check-run-reporter"
+ },
+ {
+  "name": "CICube -  AI DevOps Agents",
+  "slug": "cicube-github-actions-monitoring",
+  "publisher": "CI Cube",
+  "publisher_login": "CI-Cube",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI DevOps Platform for Enterprise Devops Teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Essential - Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Enterprise - Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/cicube-github-actions-monitoring"
+ },
+ {
+  "name": "CircleCI",
+  "slug": "circleci",
+  "publisher": "CircleCI",
+  "publisher_login": "circleci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Ship trusted code with confidence. Fast feedback, flexible execution, and enterprise-grade security",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 429274,
+  "url": "https://github.com/marketplace/circleci"
+ },
+ {
+  "name": "Cirun.io",
+  "slug": "cirun-io",
+  "publisher": "Aktech Labs",
+  "publisher_login": "AktechLabs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "GitHub Actions on your Cloud - Run Self-Hosted Runners on AWS, GCP, Azure, DigitalOcean, Oracle or OpenStack",
+  "pricing": "Gratuit + payant (dès 29 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Startup",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$99",
+    "monthlyPriceInCents": 9900,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise Plus",
+    "price": "$499",
+    "monthlyPriceInCents": 49900,
+    "isPaid": true
+   }
+  ],
+  "installations": 730,
+  "url": "https://github.com/marketplace/cirun-io"
+ },
+ {
+  "name": "Cloud 66 Skycap",
+  "slug": "cloud-66-skycap",
+  "publisher": "Cloud 66",
+  "publisher_login": "cloud66",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Skycap is a container native CI/CD tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Skycap Pricing. Pay-as-you-go",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cloud-66-skycap"
+ },
+ {
+  "name": "CloudBurn",
+  "slug": "cloudburn-io",
+  "publisher": "Towards the Cloud",
+  "publisher_login": "towardsthecloud",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Instant AWS cost analysis for CDK and Terraform in Pull Requests. Catch expensive changes before they reach production",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Free forever for 1 repository. Perfect for individual developers and open-source projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/cloudburn-io"
+ },
+ {
+  "name": "CodeRocket Deploy",
+  "slug": "coderocket-deploy",
+  "publisher": "Michael Graham",
+  "publisher_login": "mlgraham",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI-powered CI/CD setup in 60 seconds. Connect your repo, get production-ready GitHub Actions workflows instantly",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-powered CI/CD workflow generation for GitHub repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/coderocket-deploy"
+ },
+ {
+  "name": "CodSpeed - Optimize Performance & Eliminate Regressions",
+  "slug": "codspeed-continuous-performance-analysis",
+  "publisher": "CodSpeed - Optimize Performance, Eliminate Regressions",
+  "publisher_login": "CodSpeedHQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "CodSpeed integrates into dev and CI workflows to measure performance, detect regressions, and enable actionable optimizations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For public open-source projects, free, forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2684,
+  "url": "https://github.com/marketplace/codspeed-continuous-performance-analysis"
+ },
+ {
+  "name": "CPods Falcon",
+  "slug": "cpods_oauth",
+  "publisher": "CPods Falcon",
+  "publisher_login": "CPods-Falcon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "CPods Falcon is DevOps offering for easy ML Ops",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CPods Git Integration. CPods Git integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/cpods_oauth"
+ },
+ {
+  "name": "Daxtack",
+  "slug": "daxtack",
+  "publisher": "Daxtack",
+  "publisher_login": "Daxtack",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI-powered debugging that auto-comments fixes on your PRs. No copy-paste. No context switching. Just results",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Use it and Let us know. You will get 100 analysis per month in beta stage.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/daxtack"
+ },
+ {
+  "name": "DeepWiki",
+  "slug": "komment-docs",
+  "publisher": "Komment",
+  "publisher_login": "komment-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Unlock rich insights about any codebase in minutes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with DocOps",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 802,
+  "url": "https://github.com/marketplace/komment-docs"
+ },
+ {
+  "name": "ElasticScale DevOps",
+  "slug": "elasticscale-devops",
+  "publisher": "Alex",
+  "publisher_login": "alexjeen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Give ElasticScale engineers time-based access to your GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Always free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/elasticscale-devops"
+ },
+ {
+  "name": "Endevor® Bridge for Git by Broadcom",
+  "slug": "ca-endevor-bridge-for-git",
+  "publisher": "Broadcom",
+  "publisher_login": "Broadcom-CA",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Use Git to work on Mainframe applications managed in Endevor®. Contact Broadcom to get started",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CA Endevor Bridge for Git. BEFORE YOU HIT INSTALL: Visit our page to get started! https://mainframe.broadcom.com/broadcom-modern-mainframe-developer-experience",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 51,
+  "url": "https://github.com/marketplace/ca-endevor-bridge-for-git"
+ },
+ {
+  "name": "Exlogare CI Failure Analyzer",
+  "slug": "exlogare-ci-failure-analyzer",
+  "publisher": "exlogare",
+  "publisher_login": "exlogare",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Turn red CI into a one-line root cause. Exlogare analyzes every failed workflow_run and comments back on your PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try Exlogare on up to 10 repositories — 20 free analyses, no credit card. Upgrade at exlogare.net for monthly quotas.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/exlogare-ci-failure-analyzer"
+ },
+ {
+  "name": "Faster CI",
+  "slug": "faster-ci",
+  "publisher": "Faster CI",
+  "publisher_login": "fasterci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Fast, Secure and Economical runners for GitHub Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free trial for PRO version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 64,
+  "url": "https://github.com/marketplace/faster-ci"
+ },
+ {
+  "name": "Fire CI",
+  "slug": "fire-ci",
+  "publisher": "Fire CI",
+  "publisher_login": "fire-ci",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Turn your team laptops into a farm of Docker based CI servers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Always Free. For hobbyists and testing around.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 232,
+  "url": "https://github.com/marketplace/fire-ci"
+ },
+ {
+  "name": "Flagsmith: Feature Flags, Remote Config and AB Testing Service",
+  "slug": "bullet-train-feature-flags",
+  "publisher": "Flagsmith",
+  "publisher_login": "Flagsmith",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Manage feature flags across web, mobile and server side application",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try us out - no credit card required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1751,
+  "url": "https://github.com/marketplace/bullet-train-feature-flags"
+ },
+ {
+  "name": "Flaptastic",
+  "slug": "flaptastic",
+  "publisher": "Flaptastic",
+  "publisher_login": "FlaptasticApps",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Manage flaky unit tests. Click a checkbox to instantly disable any test on all branches. Works with your current test suite",
+  "pricing": "Gratuit + payant (dès 249 $/mois)",
+  "plans": [
+   {
+    "name": "Evaluation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Small Team",
+    "price": "$249",
+    "monthlyPriceInCents": 24900,
+    "isPaid": true
+   },
+   {
+    "name": "Standard",
+    "price": "$999",
+    "monthlyPriceInCents": 99900,
+    "isPaid": true
+   },
+   {
+    "name": "Flagship",
+    "price": "$4,999",
+    "monthlyPriceInCents": 499900,
+    "isPaid": true
+   }
+  ],
+  "installations": 68,
+  "url": "https://github.com/marketplace/flaptastic"
+ },
+ {
+  "name": "GitHint Bot",
+  "slug": "githint-bot",
+  "publisher": "Franklin Chieze",
+  "publisher_login": "Chieze-Franklin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "GitHint ensures that your pull requests follow specified conventions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. Install GitHint for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 127,
+  "url": "https://github.com/marketplace/githint-bot"
+ },
+ {
+  "name": "Gitlights Actions Analytics",
+  "slug": "gitlights-actions-analytics",
+  "publisher": "Gitlights",
+  "publisher_login": "gitlights-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Dashboards and metrics to understand and optimize your GitHub Actions workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. This plan has all Gitlights Actions features for a top-notch experience! - 15 days free trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/gitlights-actions-analytics"
+ },
+ {
+  "name": "GitSpider CI",
+  "slug": "gitspider-ci",
+  "publisher": "GitSpider",
+  "publisher_login": "GitSpider-hq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "GitHub Actions monitoring: alerts on CI slowdowns, failures & wasted minutes, with the blame-commit on the PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Watch your GitHub Actions free: dashboard, waste detectors, cost estimates, and email alerts. Slack + PR comments on paid plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/gitspider-ci"
+ },
+ {
+  "name": "GradientCI",
+  "slug": "gradientci",
+  "publisher": "Paperspace",
+  "publisher_login": "Paperspace",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "GradientCI: Add a simple config file to your GitHub repo to train ML models directly from git commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Use GradientCI for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1980,
+  "url": "https://github.com/marketplace/gradientci"
+ },
+ {
+  "name": "Gravity CI",
+  "slug": "gravity-ci",
+  "publisher": "Mainmatter",
+  "publisher_login": "mainmatter",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Gravity monitors build artifact sizes to prevent accidental increases – right in your CI pipeline",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Gravity is free for public repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/gravity-ci"
+ },
+ {
+  "name": "Greenlight Actions",
+  "slug": "greenlight-actions",
+  "publisher": "Praxiom Systems LLC",
+  "publisher_login": "praxiom-systems",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Greenlight Actions seamlessly pauses the expensive CI until you approve",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individual developers who want to stop wasting CI minutes on pull requests.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/greenlight-actions"
+ },
+ {
+  "name": "Indeema Tambo",
+  "slug": "indeema-tambo",
+  "publisher": "Indeema Inc.",
+  "publisher_login": "IndeemaSoftware",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Solution for web developers and DevOps to automize and speedup server setup process",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All the features in DevOps that you need",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/indeema-tambo"
+ },
+ {
+  "name": "Infracost",
+  "slug": "infracost",
+  "publisher": "Infracost",
+  "publisher_login": "infracost",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "See cloud cost estimates and FinOps best practices for Terraform in pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Cloud cost estimates for Terraform in pull requests",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6103,
+  "url": "https://github.com/marketplace/infracost"
+ },
+ {
+  "name": "Leet Hub",
+  "slug": "leet-hub",
+  "publisher": "Qasim Wani",
+  "publisher_login": "QasimWani",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "LeetHub is a chrome extension that automatically pushes your code to GitHub when you solve any Leetcode problem",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "All-in LeetHub experience. High-end functionality support - free & always will be!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/leet-hub"
+ },
+ {
+  "name": "Mainline CI Monitor",
+  "slug": "mainline-ci-monitor",
+  "publisher": "mainline.dev",
+  "publisher_login": "mainline-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Visualise your team's integration frequency",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Mainline CI Monitor. Mainline CI Monitor is free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/mainline-ci-monitor"
+ },
+ {
+  "name": "Managed DevOps Pools",
+  "slug": "managed-devops-pools",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Managed DevOps Pools is an service that offers hosted-on-behalf-of compute for running your GitHub Actions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Managed DevOps Pools plan. Managed DevOps Pools is a free service. You only pay for the compute you use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 109,
+  "url": "https://github.com/marketplace/managed-devops-pools"
+ },
+ {
+  "name": "Microsoft Copilot Managed Runtime",
+  "slug": "microsoft-managed-apps",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Connect GitHub repositories to Microsoft Copilot Managed Runtime for source-driven build, versioning and deployment workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 242,
+  "url": "https://github.com/marketplace/microsoft-managed-apps"
+ },
+ {
+  "name": "Monopolis (beta)",
+  "slug": "monopolis-cloud",
+  "publisher": "Monopolis",
+  "publisher_login": "monopolis-cloud",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Makes monorepo management easier for teams by automating best practices",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free 3. Basic Monopolis subscription with three public repositories and limited metrics",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/monopolis-cloud"
+ },
+ {
+  "name": "Naming Conventions Bot",
+  "slug": "naming-conventions-bot",
+  "publisher": "Naming Conventions Bot",
+  "publisher_login": "conventionsbot",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automatically validates pull requests, branches and commit messages in your Github repositories",
+  "pricing": "Gratuit + payant (dès 10 $/mois)",
+  "plans": [
+   {
+    "name": "Startup",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "MiniBot",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "StandardBot",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   },
+   {
+    "name": "JumboBot",
+    "price": "$150",
+    "monthlyPriceInCents": 15000,
+    "isPaid": true
+   }
+  ],
+  "installations": 326,
+  "url": "https://github.com/marketplace/naming-conventions-bot"
+ },
+ {
+  "name": "ObserveOne CI",
+  "slug": "observeone-ci",
+  "publisher": "ObserveOne",
+  "publisher_login": "Observeone1",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI-generated, self-healing Playwright E2E tests   on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-generated, self-healing Playwright E2E tests on every pull request",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/observeone-ci"
+ },
+ {
+  "name": "ObservePoint Integration",
+  "slug": "observepoint-integration",
+  "publisher": "ObservePoint",
+  "publisher_login": "observepoint",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Simplifies integrating ObservePoint into your GitHub workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ObservePoint Github Integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Both free tier and paid plans are available",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/observepoint-integration"
+ },
+ {
+  "name": "ocaml-benchmarks",
+  "slug": "ocaml-benchmarks",
+  "publisher": "OCurrent",
+  "publisher_login": "ocurrent",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Benchmarking for Ocaml projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan to enroll your repo for benchmarking.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 52,
+  "url": "https://github.com/marketplace/ocaml-benchmarks"
+ },
+ {
+  "name": "Official Nx Cloud App",
+  "slug": "official-nx-cloud-app",
+  "publisher": "Nx",
+  "publisher_login": "nrwl",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "An AI-first build platform that connects everything from your editor to CI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. See Nx Cloud plan details at https://nx.dev/pricing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24539,
+  "url": "https://github.com/marketplace/official-nx-cloud-app"
+ },
+ {
+  "name": "Packit-as-a-Service",
+  "slug": "packit-as-a-service",
+  "publisher": "Packit",
+  "publisher_login": "packit",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "A service which helps you integrate your upstream GitHub project into Fedora ecosystem",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Packit-as-a-Service free plan. Free for open source projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 578,
+  "url": "https://github.com/marketplace/packit-as-a-service"
+ },
+ {
+  "name": "Percy",
+  "slug": "percy",
+  "publisher": "Percy",
+  "publisher_login": "percy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automated visual review platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Percy visual testing and reviews",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/percy"
+ },
+ {
+  "name": "Performance Testing Bot",
+  "slug": "performancetestingbot",
+  "publisher": "Jeff",
+  "publisher_login": "jeffm14",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Easy to use and configure API performance testing application",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. PerformanceTestingBot is free for personal accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 252,
+  "url": "https://github.com/marketplace/performancetestingbot"
+ },
+ {
+  "name": "Poe",
+  "slug": "poe-engineer",
+  "publisher": "Poe Engineer",
+  "publisher_login": "poe-engineer",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Release Management",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Base",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/poe-engineer"
+ },
+ {
+  "name": "power-z-gha-runner",
+  "slug": "power-z-gha-runner",
+  "publisher": "International Business Machines",
+  "publisher_login": "IBM",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automatically build and test your project on IBM hardware",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 93,
+  "url": "https://github.com/marketplace/power-z-gha-runner"
+ },
+ {
+  "name": "pre-commit ci lite",
+  "slug": "pre-commit-ci-lite",
+  "publisher": "pre-commit.ci",
+  "publisher_login": "pre-commit-ci",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "an add-on to github actions which allows safely pushing changes back to pull requests",
+  "pricing": "Gratuit + payant (dès 5 $/mois)",
+  "plans": [
+   {
+    "name": "free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "individual",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   },
+   {
+    "name": "startup",
+    "price": "$10",
+    "monthlyPriceInCents": 1000,
+    "isPaid": true
+   },
+   {
+    "name": "business",
+    "price": "$50",
+    "monthlyPriceInCents": 5000,
+    "isPaid": true
+   }
+  ],
+  "installations": 554,
+  "url": "https://github.com/marketplace/pre-commit-ci-lite"
+ },
+ {
+  "name": "Rapido Companion for Salesforce DevOps",
+  "slug": "rapido-companion-for-salesforce-devops",
+  "publisher": "Rupert Barrow",
+  "publisher_login": "RupertBarrow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Salesforce DevOps from your changeset page - for Admins and Consultants",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Alpha testing. Alpha test the Rapido Companion for Salesforce DevOps Chrome extension",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/rapido-companion-for-salesforce-devops"
+ },
+ {
+  "name": "Restack AI",
+  "slug": "restack-ci-cd",
+  "publisher": "Restack",
+  "publisher_login": "restackio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Automatically build, test and deploy your Restack AI applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3426,
+  "url": "https://github.com/marketplace/restack-ci-cd"
+ },
+ {
+  "name": "RubyCI - CI/CD for Ruby on Rails",
+  "slug": "rubyci",
+  "publisher": "RubyCI",
+  "publisher_login": "RubyCI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Fastest and feature rich Ruby on Rails focused CI/CD",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For starters",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 412,
+  "url": "https://github.com/marketplace/rubyci"
+ },
+ {
+  "name": "Rultor.com",
+  "slug": "rultor-com",
+  "publisher": "Yegor Bugayenko",
+  "publisher_login": "yegor256",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "GitHub chatbot to merge, deploy, and release your repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for everybody. You get it for free (it's sponsored by Zerocracy)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/rultor-com"
+ },
+ {
+  "name": "Run RSpec commands",
+  "slug": "run-rspec-commands",
+  "publisher": "Vitor Oliveira",
+  "publisher_login": "vbrazo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Each time that new code is pushed into your repo, you can have a RSpec command automatically run",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. GitHub Action for RSpec is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 41,
+  "url": "https://github.com/marketplace/run-rspec-commands"
+ },
+ {
+  "name": "SadaivCI",
+  "slug": "sadaivci",
+  "publisher": "Sadaiv CI",
+  "publisher_login": "sadaiv-ci",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Backup Utilities",
+    "slug": "backup-utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Sadaiv provides easy backups for Github repositories on web3 infrastructure for free and builds your on-chain developer id",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Free plan to backup public repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 67,
+  "url": "https://github.com/marketplace/sadaivci"
+ },
+ {
+  "name": "scalr.io",
+  "slug": "scalr-io",
+  "publisher": "Scalr",
+  "publisher_login": "Scalr",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Centralize Terraform administration while decentralizing operations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 50 free runs per month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2733,
+  "url": "https://github.com/marketplace/scalr-io"
+ },
+ {
+  "name": "Screenshotbot",
+  "slug": "screenshotbot",
+  "publisher": "Arnold Noronha",
+  "publisher_login": "tdrhq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Get notified when screenshots of your app changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Screenshotbot.io Free Github Integration. Integrates Screenshotbot.io.to your Github account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 104,
+  "url": "https://github.com/marketplace/screenshotbot"
+ },
+ {
+  "name": "Semantic PR Title",
+  "slug": "semantic-pr-title",
+  "publisher": "Cole Hafner",
+  "publisher_login": "coleHafner",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Verifies PR title complies with Angular commit convention standard (or custom regex)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This product is free to use and modify",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 122,
+  "url": "https://github.com/marketplace/semantic-pr-title"
+ },
+ {
+  "name": "Semantic PRs",
+  "slug": "semantic-prs",
+  "publisher": "Ben Ezard",
+  "publisher_login": "Ezard",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Check that pull requests follow the Conventional Commits spec",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free as in beer, free as in speech, free as in Dobby is a free elf",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1073,
+  "url": "https://github.com/marketplace/semantic-prs"
+ },
+ {
+  "name": "Semantic Pull Requests",
+  "slug": "semantic-pull-requests",
+  "publisher": "Probot",
+  "publisher_login": "probot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Write semantic commit messages and let the robots do the versioning and releasing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. The free plan. The only plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3581,
+  "url": "https://github.com/marketplace/semantic-pull-requests"
+ },
+ {
+  "name": "seriesci",
+  "slug": "series-ci",
+  "publisher": "Mirco Zeiss",
+  "publisher_login": "zemirco",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Time Series Data for Continuous Integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for open source repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 103,
+  "url": "https://github.com/marketplace/series-ci"
+ },
+ {
+  "name": "Ship | Build Monitoring",
+  "slug": "shipapp-io",
+  "publisher": "Ship",
+  "publisher_login": "ship-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Elegant desktop + menu bar app to monitor CI/CD builds",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free!. Free to add to your GitHub Organizations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 65,
+  "url": "https://github.com/marketplace/shipapp-io"
+ },
+ {
+  "name": "side8 pipeline",
+  "slug": "side8-pipeline",
+  "publisher": "side(8)",
+  "publisher_login": "side8",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AWS CloudFormation CI/CD",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "amuse-bouche. a taste of the pipeline.side8 life with 20 free Pull Requests per month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 71,
+  "url": "https://github.com/marketplace/side8-pipeline"
+ },
+ {
+  "name": "Simplr Business Suite",
+  "slug": "simplr-business-suite",
+  "publisher": "Emmanuel Tayo Odekunle",
+  "publisher_login": "nuelodek",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Simplr is an ultra heavyweight and business logic software built for professionals with all tools to go agile",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. Simplr is an ultra heavyweight and business logic software built for professionals with all tools to go agile and manage business processes.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/simplr-business-suite"
+ },
+ {
+  "name": "Skyvia Data Integration",
+  "slug": "skyvia-data-integration",
+  "publisher": "Skyvia",
+  "publisher_login": "SkyviaApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Integrate GitHub data with more than 200 cloud apps and databases",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Basic integration for small volume of data",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/skyvia-data-integration"
+ },
+ {
+  "name": "spacelift.io",
+  "slug": "spacelift-io",
+  "publisher": "Spacelift",
+  "publisher_login": "spacelift-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Spacelift is a sophisticated and compliant infrastructure delivery platform for infrastructure as code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6710,
+  "url": "https://github.com/marketplace/spacelift-io"
+ },
+ {
+  "name": "Swimm Documentation",
+  "slug": "swimm-io",
+  "publisher": "Swimm",
+  "publisher_login": "swimmio",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Keep code docs up to date with every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Start with a small project and try out Swimm with your team.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1353,
+  "url": "https://github.com/marketplace/swimm-io"
+ },
+ {
+  "name": "Test KC ",
+  "slug": "azure-oidc-test",
+  "publisher": "ChandraKanth",
+  "publisher_login": "kchandra548",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Test",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "test. free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 44,
+  "url": "https://github.com/marketplace/azure-oidc-test"
+ },
+ {
+  "name": "The Plumber App",
+  "slug": "the-plumber-app",
+  "publisher": "theplumber.dev",
+  "publisher_login": "theplumber-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI-powered CI failure diagnosis. When your pipeline breaks, The Plumber analyzes and provides the fix",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try The Plumber on your public repositories. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/the-plumber-app"
+ },
+ {
+  "name": "TruPositive AI",
+  "slug": "trupositive-ai",
+  "publisher": "trupositive.ai",
+  "publisher_login": "trupositive-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Explain cloud cost spikes at the Git commit level",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free – Requires TRU+ account. Installs the TRU+ GitHub App and enables Git-based cost attribution. Pricing, trials, and enterprise plans are managed directly in TRU+.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/trupositive-ai"
+ },
+ {
+  "name": "UnfoldCI",
+  "slug": "unfoldci",
+  "publisher": "UnfoldAI-Labs",
+  "publisher_login": "UnfoldAI-Labs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "AI-powered flaky test detection, analysis, and auto-fix insights for GitHub Actions. Make your CI fast, stable, and reliable",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Detect and fix flaky tests with AI. Get started unlimited test monitoring with 10 AI analyses per month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 82,
+  "url": "https://github.com/marketplace/unfoldci"
+ },
+ {
+  "name": "VisWiz.io",
+  "slug": "viswiz-io",
+  "publisher": "VisWiz.io",
+  "publisher_login": "viswiz-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Visual Regression Testing as a Service",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try visual regression testing without commitment",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 40,
+  "url": "https://github.com/marketplace/viswiz-io"
+ },
+ {
+  "name": "Watnwy",
+  "slug": "watnwy",
+  "publisher": "Watnwy",
+  "publisher_login": "watnwy",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Connect your Watnwy Tech radar with your codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early adopter. The Watnwy platform is still very young and at the moment the accent is put on getting as much early users as possible so that we can get valuable feedback and implement the right features moving forward. So for the time being, we don‘t talk about money.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 41,
+  "url": "https://github.com/marketplace/watnwy"
+ },
+ {
+  "name": "Weaverse",
+  "slug": "weaverse",
+  "publisher": "Weaverse",
+  "publisher_login": "Weaverse",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Take your Shopify storefronts to the next level with Weaverse for Github - the first Hydrogen-driven website builder",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for private and public repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 47,
+  "url": "https://github.com/marketplace/weaverse"
+ },
+ {
+  "name": "Workflow Generator GitHub Actions",
+  "slug": "gawg-workflow-generator",
+  "publisher": "Álvaro García Pizarro",
+  "publisher_login": "alvarogarciapiz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Generate GitHub Actions Workflows in seconds for your project",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Automate your GitHub Actions with GAWG, the tool that converts your project needs into efficient GitHub Actions workflows.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/gawg-workflow-generator"
+ },
+ {
+  "name": "Zekt - Workflow Orchestration",
+  "slug": "zekt-workflow-orchestration",
+  "publisher": "zekt-dev-org",
+  "publisher_login": "zekt-dev-org",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Continuous integration",
+   "slug": "continuous-integration"
+  },
+  "description": "Secure cross-organization GitHub orchestration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Zekt Orchestration. Free to install. Billing for extended services is handled externally by the provider.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/zekt-workflow-orchestration"
+ }
+]
