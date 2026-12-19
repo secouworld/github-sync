@@ -1,0 +1,8064 @@
+[
+ {
+  "name": "AAMP GitHub Bridge",
+  "slug": "aamp-github-bridge",
+  "publisher": "xiongdian-bytedance",
+  "publisher_login": "xiongdian-bytedance",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect to any AI Agents to maintain your repository",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free to use AAMP bridge",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/aamp-github-bridge"
+ },
+ {
+  "name": "AgenticMail",
+  "slug": "agenticmail",
+  "publisher": "Agentic Mail",
+  "publisher_login": "agenticmail",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Tag AgenticMail in any GitHub issue or PR and an AI agent reads it and replies inline",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for everyone — unlimited @agenticmail mentions, auto-triage, and auto-summary across all repos in your account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/agenticmail"
+ },
+ {
+  "name": "agnixa.com",
+  "slug": "agnixa-com",
+  "publisher": "Agnixa",
+  "publisher_login": "agnixa",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An AI DevOps engineer that understands your code and handles the rest",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Try Agnixa Free. Free for Everyone",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/agnixa-com"
+ },
+ {
+  "name": "AI Document Creator",
+  "slug": "ai-document-creator",
+  "publisher": "Woden AI",
+  "publisher_login": "wodenagi",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Revolutionary AI-powered documentation that keeps developers & product managers in sync with every code change",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with AI-powered documentation at no cost",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 74,
+  "url": "https://github.com/marketplace/ai-document-creator"
+ },
+ {
+  "name": "AI Issue Labeler",
+  "slug": "coder-labeler",
+  "publisher": "Coder",
+  "publisher_login": "coder",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Bot that labels your issues for you based on your past labelling decisions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. coder-labeler is free and open source for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 63,
+  "url": "https://github.com/marketplace/coder-labeler"
+ },
+ {
+  "name": "AI Release Notes",
+  "slug": "ai-github-release-notes",
+  "publisher": "Rainbow Labs Inc.",
+  "publisher_login": "rainbow-labs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Release notes generated using the commit history in a PR and AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Introductory Plan. Get unlimited AI Generated Release Notes for GitHub on all your PRs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 66,
+  "url": "https://github.com/marketplace/ai-github-release-notes"
+ },
+ {
+  "name": "Airbyte Agent Engine",
+  "slug": "airbyte-agent-engine",
+  "publisher": "Airbyte",
+  "publisher_login": "airbytehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Airbyte Agent Engine is the data layer that enables AI agents with real-time access to business data and tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. Free to get started. 5,000 tool calls/month, all connectors included, no credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/airbyte-agent-engine"
+ },
+ {
+  "name": "Arcus By Testsigma",
+  "slug": "arcus-by-testsigma",
+  "publisher": "Testsigma Technologies Inc",
+  "publisher_login": "TestsigmaInc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-generated test cases, coverage gap detection, and a go/no-go release verdict on every pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. GitHub integration for Arcus. Every pull request automatically triggers AI-driven test generation, test coverage, and test plan creation, with the change context pushed into Arcus and mapped to the right session and sprint",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/arcus-by-testsigma"
+ },
+ {
+  "name": "Assay by The Meridian Lab",
+  "slug": "assay-by-the-meridian-lab",
+  "publisher": "Matt Mayberry",
+  "publisher_login": "mattmayberry",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Detect AI-generated issues, pull requests, and comments. Automatic scoring. Free for open source",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Assay Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/assay-by-the-meridian-lab"
+ },
+ {
+  "name": "Assembly Git",
+  "slug": "assembly-git",
+  "publisher": "Assembly",
+  "publisher_login": "assembly-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Get context on what your code does and why",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free version of Assembly AI.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/assembly-git"
+ },
+ {
+  "name": "Astronuts",
+  "slug": "astronuts-app",
+  "publisher": "Astronuts",
+  "publisher_login": "astronuts-app",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automated your pull request code reviews, line-by-line code suggestions,, static code analysis and walkthrough summary",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Automated AI code reviews on public and private repos",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 37,
+  "url": "https://github.com/marketplace/astronuts-app"
+ },
+ {
+  "name": "auditdude.com",
+  "slug": "auditdude-com",
+  "publisher": "Saïd M.",
+  "publisher_login": "saidM",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI security scanner for your GitHub repos — finds vulnerabilities on every push and opens fix PRs automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. One free security scan of your first repo. See every finding and its severity — details and fixes unlock on a paid plan.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/auditdude-com"
+ },
+ {
+  "name": "AuraOne Rubric PR Bot",
+  "slug": "auraone-rubric-pr-bot",
+  "publisher": "AuraOne",
+  "publisher_login": "auraoneai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI rubric review automation for GitHub pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free rubric review automation for pull requests that change AuraOne rubric files.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/auraone-rubric-pr-bot"
+ },
+ {
+  "name": "Aurora Coach for GitHub",
+  "slug": "aurora-coach-for-github",
+  "publisher": "Aurora Coach",
+  "publisher_login": "Aurora-Coach-Com",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connects to your GitHub workflow. Turns PRs, reviews, and deployments into coaching context. Real data, better coaching",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Aurora Coach for GitHub. Connects your GitHub workflow to Aurora Coach. Real engineering metrics powering better coaching.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/aurora-coach-for-github"
+ },
+ {
+  "name": "AutoCommit AI",
+  "slug": "autocommit-ai",
+  "publisher": "AutoCommit AI",
+  "publisher_login": "autocommit-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Let your code speak for itself",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. For a limited time only, use AutoCommit.AI for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/autocommit-ai"
+ },
+ {
+  "name": "Autohive AI",
+  "slug": "autohive-ai",
+  "publisher": "Autohive AI",
+  "publisher_login": "Autohive-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate GitHub repo management: create, update, and sync issues, PRs, branches, workflows, and more from your workspace",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Access all Autohive/Github capabilities",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 78,
+  "url": "https://github.com/marketplace/autohive-ai"
+ },
+ {
+  "name": "automation-app-bot",
+  "slug": "automation-app-bot",
+  "publisher": "Ammar Knowledge",
+  "publisher_login": "ammar-knowledge",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "All the missing GitHub automation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. All the missing GitHub automation",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/automation-app-bot"
+ },
+ {
+  "name": "ax-prover-base",
+  "slug": "ax-prover-base",
+  "publisher": "Axiomatic X",
+  "publisher_login": "AxiomaticX",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A minimal agent for automated theorem proving in Lean4",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta user. Try the github integration for ax-prover-base",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/ax-prover-base"
+ },
+ {
+  "name": "BeyondCodingLab",
+  "slug": "beyondcodinglab",
+  "publisher": "BeyondCoding",
+  "publisher_login": "BeyondCodingLab",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "BeyondCoding is the orchestration platform for AI-assisted development",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free During Public Beta. BeyondCoding is currently free to install and use while we are in our public beta.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/beyondcodinglab"
+ },
+ {
+  "name": "Blogcop",
+  "slug": "outdated-article",
+  "publisher": "OmbuLabs.ai",
+  "publisher_login": "ombulabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Manage the outdated articles from your Jekyll blog",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. All features included",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/outdated-article"
+ },
+ {
+  "name": "Bloomfilter Platform",
+  "slug": "bloomfilter-platform",
+  "publisher": "Bloomfilter",
+  "publisher_login": "Bloomfilter-Engineering",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Increase The Transparency, Predictability, and Efficiency of Software Development with AI Driven Process Mining",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Increase The Transparency, Predictability, and Efficiency of Software Development with AI Driven Process Mining",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 31,
+  "url": "https://github.com/marketplace/bloomfilter-platform"
+ },
+ {
+  "name": "Bug Shot",
+  "slug": "bug-shot",
+  "publisher": "Varsuite",
+  "publisher_login": "Varsuite-Media-Group-Ltd",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Screenshots to bug reports in seconds",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 20 bug reports per month for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/bug-shot"
+ },
+ {
+  "name": "Builder.io Integration",
+  "slug": "builder-io-integration",
+  "publisher": "Builder.io",
+  "publisher_login": "BuilderIO",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect AI-Powered Visual Editing to any Github repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The Github app is 100% free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 70203,
+  "url": "https://github.com/marketplace/builder-io-integration"
+ },
+ {
+  "name": "burden-bot",
+  "slug": "burden-bot",
+  "publisher": "Liu Yang",
+  "publisher_login": "yeahyangliu",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "a bot to help open source maintainer manage their workload",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "trial plan. free to install",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/burden-bot"
+ },
+ {
+  "name": "Caddie - Code Monitoring",
+  "slug": "caddie-code-monitoring",
+  "publisher": "Caddie",
+  "publisher_login": "CaddieInc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Caddie tracks Github, Slack, and other metrics to get a bird's eye view of your organization's productivity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "General Plan. Plan for all usage.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/caddie-code-monitoring"
+ },
+ {
+  "name": "Caddie OAuth",
+  "slug": "caddie-oauth",
+  "publisher": "Caddie",
+  "publisher_login": "CaddieInc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Caddie tracks Github, Slack, and other metrics to get a bird's eye view of your organization's productivity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "General Plan. Plan for all usage.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/caddie-oauth"
+ },
+ {
+  "name": "changes.page",
+  "slug": "changes-page",
+  "publisher": "Techulus",
+  "publisher_login": "techulus",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Changelogs and roadmaps made smarter, faster, and user-focused",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI changelog generator, you need a Pro changes.page account to use this feature.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/changes-page"
+ },
+ {
+  "name": "ChartDB",
+  "slug": "chartdb",
+  "publisher": "ChartDB",
+  "publisher_login": "chartdb",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Database diagrams editor with AI that allows you to visualize and design your DB with a single query",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "ChartDB - Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "ChartDB Pro",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   },
+   {
+    "name": "ChartDB Team",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   }
+  ],
+  "installations": 5954,
+  "url": "https://github.com/marketplace/chartdb"
+ },
+ {
+  "name": "ChatCody",
+  "slug": "chatcody",
+  "publisher": "ChatCody",
+  "publisher_login": "chatcody",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Efficient code review made easy with a GPT-based chat bot for pull requests. Streamline the process, save time, and deliver h",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. Free Installation with trial visit our website for more details",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 648,
+  "url": "https://github.com/marketplace/chatcody"
+ },
+ {
+  "name": "ChatGPTBot",
+  "slug": "chatgptbot",
+  "publisher": "oceanlvr",
+  "publisher_login": "oceanlvr",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "ChatGPT Github App",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free for person. free for person",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8796,
+  "url": "https://github.com/marketplace/chatgptbot"
+ },
+ {
+  "name": "Clemsbot App",
+  "slug": "clemsbot-app",
+  "publisher": "Clement Sam",
+  "publisher_login": "profclems",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A GitHub Assistant bot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. No payment required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 87,
+  "url": "https://github.com/marketplace/clemsbot-app"
+ },
+ {
+  "name": "CloudAEye DevProd",
+  "slug": "cloudaeye-devprod",
+  "publisher": "CloudAEye",
+  "publisher_login": "CloudAEye",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI companion for test failure analysis, code review and Q&A",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Individual. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 25,
+  "url": "https://github.com/marketplace/cloudaeye-devprod"
+ },
+ {
+  "name": "CloudAEye-powered observability",
+  "slug": "cloudaeye-powered-observability",
+  "publisher": "Nazrul Islam",
+  "publisher_login": "nazrul-cloudaeye",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered observability for cloud applications",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This application is free to use with CloudAEye subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/cloudaeye-powered-observability"
+ },
+ {
+  "name": "CloudBees Smart Tests",
+  "slug": "launchable-app",
+  "publisher": "Launchable, Inc.",
+  "publisher_login": "launchableinc",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "CloudBees Smart Tests is a test failure intelligence platform that makes your test failure investigations easier and faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 47,
+  "url": "https://github.com/marketplace/launchable-app"
+ },
+ {
+  "name": "cloudeagle.ai",
+  "slug": "cloudeagle-ai",
+  "publisher": "cloudeagle.ai",
+  "publisher_login": "cloudeagle-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "CloudEagle helps finance, operations, and IT teams save money on SaaS (software subscription) spend",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "cloudeagle. When you need your SaaS management to match your rapid growth.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/cloudeagle-ai"
+ },
+ {
+  "name": "Co-Tower",
+  "slug": "co-tower",
+  "publisher": "Etz-Hadaat-MLS",
+  "publisher_login": "etz-hadaat",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A centralized dashboard for monitoring and managing GitHub Copilot agents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/co-tower"
+ },
+ {
+  "name": "Codara AI Code Review",
+  "slug": "codara-ai-code-review",
+  "publisher": "Codara",
+  "publisher_login": "codara-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Decrease Bugs and Ship Code Quicker",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 106,
+  "url": "https://github.com/marketplace/codara-ai-code-review"
+ },
+ {
+  "name": "Code Companion AI",
+  "slug": "code-companion-ai",
+  "publisher": "will.iam",
+  "publisher_login": "iamwill123",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Code Companion AI is expertly crafted to simplify the process of documenting PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium . Fully featured PR support.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/code-companion-ai"
+ },
+ {
+  "name": "Code Prime AI",
+  "slug": "code-prime-ai",
+  "publisher": "Tony James",
+  "publisher_login": "tonycodes",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Code Prime: Turbocharge Your Development with AI-Driven Code Reviews and Refactoring",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 100 Free tokens, resets every month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/code-prime-ai"
+ },
+ {
+  "name": "CodeAgent Mobile",
+  "slug": "codeagent-mobile",
+  "publisher": "Edgar Durand",
+  "publisher_login": "edgar-durand",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Deploy and control GitHub Codespaces from your phone — pair Claude Code agents into mobile chat sessions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1020,
+  "url": "https://github.com/marketplace/codeagent-mobile"
+ },
+ {
+  "name": "Codecloud Agent",
+  "slug": "codecloud-agent",
+  "publisher": "Robin Bilgil",
+  "publisher_login": "rbilgil",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Run OpenCode against your GitHub repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Install CodeCloud on your repositories. Mention @codecloud-agent in any PR comment to get AI agents that implement changes, fix bugs, and create pull requests. Manage your subscription and AI provider settings at codecloud.dev",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/codecloud-agent"
+ },
+ {
+  "name": "CodeConverse AI",
+  "slug": "codeconverse-ai",
+  "publisher": "Moatless",
+  "publisher_login": "MoatlessAI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Indexes Github repositories so you can conveniently find, read and write code from ChatGPT",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is app is still an early beta and free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 610,
+  "url": "https://github.com/marketplace/codeconverse-ai"
+ },
+ {
+  "name": "codefaceapp",
+  "slug": "codefaceapp",
+  "publisher": "Rahman ",
+  "publisher_login": "RahmaNiftaliyev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "CodeFace is a web application that allows you to track code changes and share them with your team",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CodeFace Auth subs. free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/codefaceapp"
+ },
+ {
+  "name": "CodeFlash AI",
+  "slug": "codeflash-ai",
+  "publisher": "codeflash ⚡️",
+  "publisher_login": "codeflash-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Optimize the performance of your Python code automatically with AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For more usage checkout : https://www.codeflash.ai/pricing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 389,
+  "url": "https://github.com/marketplace/codeflash-ai"
+ },
+ {
+  "name": "CodeLantern AI",
+  "slug": "codelantern-ai",
+  "publisher": "CodeLantern",
+  "publisher_login": "codelantern-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Keep your GitHub Issues, Projects, and PRs up to date when using CodeLantern agentic dev skills",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This integration is available to all GitHub organizations",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/codelantern-ai"
+ },
+ {
+  "name": "Codenudge",
+  "slug": "codenudge",
+  "publisher": "Codenudge",
+  "publisher_login": "codenudge",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered pull request reviews, summaries, and contributor insights — directly in GitHub. Review faster, ship better",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with Codenudge at no cost.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/codenudge"
+ },
+ {
+  "name": "CodeRabbit",
+  "slug": "coderabbitai",
+  "publisher": "CodeRabbit",
+  "publisher_login": "coderabbitai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Faster AI code reviews and agentic app security. Ship code 2x faster with half as many bugs",
+  "pricing": "Gratuit + payant (dès 30 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Essentials",
+    "price": "$30",
+    "monthlyPriceInCents": 3000,
+    "isPaid": true
+   },
+   {
+    "name": "Team",
+    "price": "$60",
+    "monthlyPriceInCents": 6000,
+    "isPaid": true
+   },
+   {
+    "name": "Advanced",
+    "price": "$90",
+    "monthlyPriceInCents": 9000,
+    "isPaid": true
+   }
+  ],
+  "installations": 408712,
+  "url": "https://github.com/marketplace/coderabbitai"
+ },
+ {
+  "name": "CodeReviewBot.AI",
+  "slug": "review-gpt",
+  "publisher": "Code Review Bot AI",
+  "publisher_login": "codereviewbot-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Ship better code faster with instant AI reviews on every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Opensource",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Free Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 555,
+  "url": "https://github.com/marketplace/review-gpt"
+ },
+ {
+  "name": "CodeReviewGen",
+  "slug": "codereviewgen",
+  "publisher": "Mind Circuits",
+  "publisher_login": "Mindcircuits",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate the review of your software code using the power of AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Code Review Gen Pricing Plan. Celebrating the lunch of Mindcircuits, making CodeReviewGen free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/codereviewgen"
+ },
+ {
+  "name": "Codespy AI Detector",
+  "slug": "codespy-ai-detector",
+  "publisher": "codespyai",
+  "publisher_login": "codespyai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Codespy AI Detector for Source Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The free Codespy AI Github App",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 94,
+  "url": "https://github.com/marketplace/codespy-ai-detector"
+ },
+ {
+  "name": "CodeSummaryIO",
+  "slug": "codesummaryio",
+  "publisher": "CodeSummaryIO",
+  "publisher_login": "CodeSummaryAI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "CodesummaryIO allows you to automate the documentation process as your codebase changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free tier gets access to our standard AI model",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/codesummaryio"
+ },
+ {
+  "name": "CodevBots",
+  "slug": "codevbots",
+  "publisher": "Prince Reyes",
+  "publisher_login": "reyesprince31",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automation bot that will create PR once any branch merged into develop branch, and will squash merged into main",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "CodevsFree. Feel Free to use this and drop some feedback",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/codevbots"
+ },
+ {
+  "name": "Cody: Your AI Code Review Assistant",
+  "slug": "cody-your-ai-code-review-assistant",
+  "publisher": "Kavin Sharma",
+  "publisher_login": "kavinsharma",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "\"Cody: AI-driven code review that enhances accuracy and speeds up approvals.\"",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Cody ist ist still in Beta so it is free to use for you",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 86,
+  "url": "https://github.com/marketplace/cody-your-ai-code-review-assistant"
+ },
+ {
+  "name": "com.cleverchuk.doers",
+  "slug": "com-cleverchuk-doers",
+  "publisher": "cleverchuk",
+  "publisher_login": "cleverchuk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Create, Manage, Collaborate",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. Free app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/com-cleverchuk-doers"
+ },
+ {
+  "name": "Commet AI",
+  "slug": "commet-ai",
+  "publisher": "CommetAI",
+  "publisher_login": "CommetAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automated code documentation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Automated Documentation. Create comprehensive documentation in minutes and save time and effort for other important tasks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/commet-ai"
+ },
+ {
+  "name": "Commit Clarity",
+  "slug": "commit-clarity",
+  "publisher": "Alchemy Labs HQ",
+  "publisher_login": "Alchemy-Labs-HQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Developer productivity enhanced",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. Get started with our free plan, a great starter to evaluate our product",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/commit-clarity"
+ },
+ {
+  "name": "commit-collab",
+  "slug": "commit-collab",
+  "publisher": "dwoen",
+  "publisher_login": "dwoen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Simple tool to summarize commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Basic",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/commit-collab"
+ },
+ {
+  "name": "CommitClarity.dev",
+  "slug": "commitclarity-dev",
+  "publisher": "Alchemy Labs HQ",
+  "publisher_login": "Alchemy-Labs-HQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Engineering insights that supercharge dev velocity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. Get started with our free plan, a great starter to evaluate our product",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/commitclarity-dev"
+ },
+ {
+  "name": "Commitments Bot",
+  "slug": "commitments-bot",
+  "publisher": "Miracle Onyenma",
+  "publisher_login": "miracleonyenma",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Turn every commit into an announcement, sharing updates, milestones, and progress with your team or audience in real-time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. Free for beta testers and early users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/commitments-bot"
+ },
+ {
+  "name": "CommitPower",
+  "slug": "commitpower",
+  "publisher": "Emir Elçuk",
+  "publisher_login": "emirelcuk",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Commit Power - AI Code Review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Developer. First version of Commit Power",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/commitpower"
+ },
+ {
+  "name": "ComparEdge",
+  "slug": "comparedge",
+  "publisher": "ComparEdge",
+  "publisher_login": "comparedge",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Verified pricing, alternatives & comparisons for 495+ SaaS and AI tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to SaaS pricing data for 495+ tools. No limits, no account required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/comparedge"
+ },
+ {
+  "name": "Copilot Metrics Viewer",
+  "slug": "copilot-metrics-viewer",
+  "publisher": "Piotr Karpala",
+  "publisher_login": "karpikpl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Display Copilot usage metrics",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for Orgs",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 63,
+  "url": "https://github.com/marketplace/copilot-metrics-viewer"
+ },
+ {
+  "name": "Cosign PR Risk Review",
+  "slug": "cosign-pr-risk-review",
+  "publisher": "Cosign.AI",
+  "publisher_login": "Cosign-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Catch launch risk in pull requests before it reaches customers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Founders Only. Cosign.ai PR Risk Review - Founders Only",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/cosign-pr-risk-review"
+ },
+ {
+  "name": "CrowChat.me",
+  "slug": "crowchat-me",
+  "publisher": "AIxLab.tech",
+  "publisher_login": "AixLabTech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect your custom AI Agent with GitHub to brainstorm ideas, create issues and manage repos from any device",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FREE. Free Tester Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/crowchat-me"
+ },
+ {
+  "name": "CRUZ Code",
+  "slug": "cruz-code",
+  "publisher": "Nico",
+  "publisher_login": "NicoPlattner",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Code performance reviews by AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Early access version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/cruz-code"
+ },
+ {
+  "name": "cto.new",
+  "slug": "engine-labs",
+  "publisher": "Engine Labs",
+  "publisher_login": "Engine-Labs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Completely free AI code agent. Use the best frontier models from Anthropic, OpenAI & more with no credit card or API keys",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FREE. cto.new is completely free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 41942,
+  "url": "https://github.com/marketplace/engine-labs"
+ },
+ {
+  "name": "D7.8.5",
+  "slug": "d7-8-5",
+  "publisher": "webtechnicom",
+  "publisher_login": "5446812",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "API Install TWILIO Communication",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Entreprise VOIP Flat. VOIP System API",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49,
+  "url": "https://github.com/marketplace/d7-8-5"
+ },
+ {
+  "name": "Dashgen Web App",
+  "slug": "dashgen-web-app",
+  "publisher": "Codedash",
+  "publisher_login": "CodeAtDash",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect with top AI models using your own API keys for secure, flexible, and cost-effective integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This platform is free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/dashgen-web-app"
+ },
+ {
+  "name": "deariary",
+  "slug": "deariary",
+  "publisher": "Deariary",
+  "publisher_login": "deariary",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Your diary, fully automatic. Connect your tools and AI writes your journal every morning",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub and let AI write your diary every morning, automatically",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/deariary"
+ },
+ {
+  "name": "DeepDocs AI",
+  "slug": "deepdocsai",
+  "publisher": "DeepDocs",
+  "publisher_login": "DeepDocsAI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Fix Outdated Docs Automatically With Your Changing Codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Great for small personal projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 244,
+  "url": "https://github.com/marketplace/deepdocsai"
+ },
+ {
+  "name": "Deeployed Peer",
+  "slug": "deeployed-peer",
+  "publisher": "Deeployed Peer",
+  "publisher_login": "Deeployed-Peer",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Your AI coding peer — assisting pull request flows with real-time code suggestions, and smart reviews",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Deeployed-Peer Free Plan. Experience the full power of Deeployed-Peer — your AI pull request assistant — completely free during our Beta period.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/deeployed-peer"
+ },
+ {
+  "name": "devloai",
+  "slug": "devloai",
+  "publisher": "devlo",
+  "publisher_login": "devlo-org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI Productivity Platform. Assign tickets, tasks, code reviews and track team productivity. Responds to @devloai",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan to get you started with devlo",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1065,
+  "url": "https://github.com/marketplace/devloai"
+ },
+ {
+  "name": "DevSeerAI",
+  "slug": "devseerai",
+  "publisher": "DevSeerAI",
+  "publisher_login": "DevSeerAi",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Turn GitHub Issues into detailed development roadmaps, time estimates, and implementation guides in seconds using AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The product is currently in public beta, so anyone can try it and provide feedback.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/devseerai"
+ },
+ {
+  "name": "Devzery",
+  "slug": "devzery",
+  "publisher": "Devzery",
+  "publisher_login": "devzery",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Self-Driving AI Agent for API Functional Regression Testing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Try the tool out for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/devzery"
+ },
+ {
+  "name": "Diffgraph",
+  "slug": "diffgraph",
+  "publisher": "Tijs Martens",
+  "publisher_login": "TijsM",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI pull request visualization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. Free trial during the beta phase",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/diffgraph"
+ },
+ {
+  "name": "Doc Holiday App",
+  "slug": "doc-holiday-app",
+  "publisher": "Sandgarden",
+  "publisher_login": "sandgardenhq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Doc Holiday automatically transforms code commits and product specs into crystal-clear documentation and release notes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Doc Holiday Pricing Plan. This marketplace app provides Github integration with our paid-for service. Users of this app must already have an account open with Sandgarden / Doc Holiday.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/doc-holiday-app"
+ },
+ {
+  "name": "docsalot",
+  "slug": "docs-alot",
+  "publisher": "SlashML",
+  "publisher_login": "slashml",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatically create docs for your cross repo PRs and changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Document every change, even if it's cross-repo",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/docs-alot"
+ },
+ {
+  "name": "DocuGardener",
+  "slug": "docugardener",
+  "publisher": "DocuGardener",
+  "publisher_login": "docugardener",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Catch documentation drift in every PR. Auto-fix with AI Author Mode. Zero-retention, CI-native",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Up to 3 repositories, 50 analyses/month. Upgrade at docugardener.dev for Pro and Team plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/docugardener"
+ },
+ {
+  "name": "DocuWriter AI Autopilot",
+  "slug": "docuwriter-ai-autopilot",
+  "publisher": "DocuWriter.ai",
+  "publisher_login": "DocuWriter-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Keeps codebase documentation current automatically, with doc-update suggestions generated on every push and pull request",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Default. Platform billing",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 118,
+  "url": "https://github.com/marketplace/docuwriter-ai-autopilot"
+ },
+ {
+  "name": "Dosu App",
+  "slug": "dosu-app",
+  "publisher": "Devin Stein",
+  "publisher_login": "devstein",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Dosu turns your codebase into a living knowledge base that everyone can understand",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Dosu is free for OSS communities",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2721,
+  "url": "https://github.com/marketplace/dosu-app"
+ },
+ {
+  "name": "Draft Product Manager Agent",
+  "slug": "draft-product-manager-agent",
+  "publisher": "Idode",
+  "publisher_login": "idodekerobo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The PM brain for Claude Code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. Standard Github integration for Draft PM Agent",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/draft-product-manager-agent"
+ },
+ {
+  "name": "EasyMemo",
+  "slug": "easymemo",
+  "publisher": "Ming",
+  "publisher_login": "mruanGitHub",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A useful and small application as a lightweight editor and an easy memo that is very user-friendly",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "EasyMemo. SmallEditor A useful and small application as a lightweight editor and an easy memo that is very user-friendly.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/easymemo"
+ },
+ {
+  "name": "ECC Tools",
+  "slug": "ecc-tools",
+  "publisher": "ECC Tools",
+  "publisher_login": "ECC-Tools",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "GitHub App that turns repo history into skills, PRs, guardrails, and rollout plans for AI coding agents",
+  "pricing": "Gratuit + payant (dès 19 $/mois)",
+  "plans": [
+   {
+    "name": "Open Source",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro",
+    "price": "$19",
+    "monthlyPriceInCents": 1900,
+    "isPaid": true
+   }
+  ],
+  "installations": 10795,
+  "url": "https://github.com/marketplace/ecc-tools"
+ },
+ {
+  "name": "EightBit Ai Reviewer",
+  "slug": "eightbit-ai-reviewer",
+  "publisher": "RISHABH MISHRA",
+  "publisher_login": "R1SH4BH81",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The Eightbit AI Reviewer is a production-ready GitHub App that scans your Pull Requests and direct commits for logic bugs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "EightBit starter plan. The 8-bit AI Reviewer is a production-ready GitHub App that scans your Pull Requests and direct commits for logic bugs, security vulnerabilities, and performance bottlenecks.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/eightbit-ai-reviewer"
+ },
+ {
+  "name": "EnhanceDocs",
+  "slug": "enhancedocs",
+  "publisher": "EnhanceDocs",
+  "publisher_login": "enhancedocs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Documentation search with Natural Language",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "EnhanceDocs Managed. Managed natural language search plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/enhancedocs"
+ },
+ {
+  "name": "ErnesTechDotCom",
+  "slug": "ernestechdotcom",
+  "publisher": "Ernest Mushinge",
+  "publisher_login": "ErnestMushinge",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A social Network for Software Developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Meet Software Developers around the World",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/ernestechdotcom"
+ },
+ {
+  "name": "Evergreen Docs",
+  "slug": "evergreen-docs",
+  "publisher": "Evergreen",
+  "publisher_login": "EvergreenDocs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Keep your documentation green and fresh",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro. Free for the first 100 users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/evergreen-docs"
+ },
+ {
+  "name": "Ewake.ai",
+  "slug": "ewake-ai",
+  "publisher": "Ewake.ai",
+  "publisher_login": "ewake-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI SRE agent specialised in production issue resolution",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Enjoy your AI SRE teammate!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/ewake-ai"
+ },
+ {
+  "name": "Exalate AI-Assisted Two-Way Issue Sync [Jira, ServiceNow, Azure DevOps, Zendesk, Salesforce & More]",
+  "slug": "exalate-issue-sync",
+  "publisher": "Exalate",
+  "publisher_login": "Exalate-team",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Don't be confined by only no-code integration apps. Set up an integration with the help of scripts across Github &other tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Exalate Issue Sync. Sync Github issues with Jira & other systems for free with Basic Mode in Exalate Classic Console",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2084,
+  "url": "https://github.com/marketplace/exalate-issue-sync"
+ },
+ {
+  "name": "Exo AI - Writes tests using LLMs for all files when a PR is opened",
+  "slug": "exo-github-app-uses-llms-to-write-a-test-for-all-files-when-a-pr-is-opened",
+  "publisher": "Exo",
+  "publisher_login": "Exoaihq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Exo AI - AI generated tests for all",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free trial. Free trial for up to 100 tests",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/exo-github-app-uses-llms-to-write-a-test-for-all-files-when-a-pr-is-opened"
+ },
+ {
+  "name": "Fastn Connect",
+  "slug": "fastn-connect",
+  "publisher": "fastn",
+  "publisher_login": "fastn-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Securely connect GitHub and any app to your AI agents and applications through one integration layer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub and your apps to your AI agents and tools, with per-user identity and policy controls.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49,
+  "url": "https://github.com/marketplace/fastn-connect"
+ },
+ {
+  "name": "Figstack",
+  "slug": "figstack",
+  "publisher": "Figstack",
+  "publisher_login": "figstack",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Your intelligent reviewing companion",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unrestricted Figstack for $0",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 112,
+  "url": "https://github.com/marketplace/figstack"
+ },
+ {
+  "name": "Findr AI",
+  "slug": "findr-ai",
+  "publisher": "Findr",
+  "publisher_login": "findrAdmin",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Perplexity for workplace apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free forever. Unified search all your apps at once",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/findr-ai"
+ },
+ {
+  "name": "Fine AI",
+  "slug": "fine-ai",
+  "publisher": "Fine",
+  "publisher_login": "finehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered Pull Requests Companion",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individuals and small organizations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3920,
+  "url": "https://github.com/marketplace/fine-ai"
+ },
+ {
+  "name": "FixBugs",
+  "slug": "solve-bug",
+  "publisher": "Modulo AI",
+  "publisher_login": "ai-mo-du-lo",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An interactive bot that analyzes issues and generates fixes using a novel hypothesis - repro - fix validation loop",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. 'solve-bug' from Modulo AI is an interactive bot that analyzes bugs, fixes them and then validates the fixes.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/solve-bug"
+ },
+ {
+  "name": "Follow Your Tribe",
+  "slug": "follow-your-tribe",
+  "publisher": "Code 60N",
+  "publisher_login": "Code-60N",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Coding styles of popular open source code for your project",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free for OpenSource or personal projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 83,
+  "url": "https://github.com/marketplace/follow-your-tribe"
+ },
+ {
+  "name": "FollowRabbit AI",
+  "slug": "followrabbit-ai",
+  "publisher": "Rabbit",
+  "publisher_login": "followrabbit-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Shift cloud cost left. AI-powered GCP cost reviews on every Terraform PR. Free. No onboarding",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free cost specific code review. Free cost related code reviews",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/followrabbit-ai"
+ },
+ {
+  "name": "Foundational Data",
+  "slug": "foundational-data",
+  "publisher": "Foundational Data",
+  "publisher_login": "foundational-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Build data pipelines with confidence. You build, we'll validate and find your issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Gain control over your data today",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/foundational-data"
+ },
+ {
+  "name": "FoxShield AI",
+  "slug": "foxshield-ai",
+  "publisher": "Paulo Fox",
+  "publisher_login": "PauloFox0105",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI code review with 3 parallel agents. Catches bugs & vulnerabilities before merge. Up to 59% more affordable",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to all 3 agents during beta. Unlimited PR reviews.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/foxshield-ai"
+ },
+ {
+  "name": "FRP (Testing)",
+  "slug": "frp-testing",
+  "publisher": "Eshan Pandey",
+  "publisher_login": "ichbineshan",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Fynix Review Pilot Testing Application",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This is completely free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/frp-testing"
+ },
+ {
+  "name": "Gagam AI",
+  "slug": "gagam-ai",
+  "publisher": "Rachid Aachich",
+  "publisher_login": "rachid-aachich",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Get AI-powered issue insights on Github with Gagam - the OpenAI integration for faster solutions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free use on all your public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 38,
+  "url": "https://github.com/marketplace/gagam-ai"
+ },
+ {
+  "name": "ghadaam-cli",
+  "slug": "ghadaam-cli",
+  "publisher": "sahandmohammadrezaii",
+  "publisher_login": "sahandmohammadrehzaii",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A pioneer in a new era of thought and technology made for you",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. A pioneer in a new era of thought and technology made for you",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/ghadaam-cli"
+ },
+ {
+  "name": "GitAuto AI",
+  "slug": "gitauto-ai",
+  "publisher": "GitAuto",
+  "publisher_login": "gitautoai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI Software Engineer for Backend",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free version including 10 issues a month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 317,
+  "url": "https://github.com/marketplace/gitauto-ai"
+ },
+ {
+  "name": "GitGab Bot",
+  "slug": "gitgab-bot",
+  "publisher": "Phil Gabardo",
+  "publisher_login": "PhilGabardo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect your Github repos to ChatGPT",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use GitGab for free before you purchase a subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/gitgab-bot"
+ },
+ {
+  "name": "GitHub Copilot for Jira",
+  "slug": "github-copilot-for-jira",
+  "publisher": "GitHub",
+  "publisher_login": "github",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Assign Jira issues to GitHub Copilot coding agent, get draft pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3759,
+  "url": "https://github.com/marketplace/github-copilot-for-jira"
+ },
+ {
+  "name": "GitHub Copilot for Linear",
+  "slug": "github-copilot-for-linear",
+  "publisher": "GitHub",
+  "publisher_login": "github",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Assign issues in Linear to Copilot coding agent, our asynchronous, autonomous background agent",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8365,
+  "url": "https://github.com/marketplace/github-copilot-for-linear"
+ },
+ {
+  "name": "GitRecap - GitPages",
+  "slug": "gitrecap-gitpages",
+  "publisher": "bruno_v",
+  "publisher_login": "BrunoV21",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A modular Python tool that aggregates and formats user-authored messages from repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free of charge",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/gitrecap-gitpages"
+ },
+ {
+  "name": "GitUnion Product Companion",
+  "slug": "gitunion-product-companion",
+  "publisher": "Khalon Bridge",
+  "publisher_login": "Khalon-Bridge",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Scope and ship products faster with your own AI product companion",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Free Credits",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/gitunion-product-companion"
+ },
+ {
+  "name": "Gomboc.AI Community",
+  "slug": "gomboc-ai-community",
+  "publisher": "Gomboc.AI",
+  "publisher_login": "Gomboc-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatically fix infrastructure-as-code (IaC) security misconfigurations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Gomboc AI Community. Gomboc Community edition",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 39,
+  "url": "https://github.com/marketplace/gomboc-ai-community"
+ },
+ {
+  "name": "Gooroo.dev: Instant Code Review",
+  "slug": "gooroo-dev-app",
+  "publisher": "Gooroo.dev",
+  "publisher_login": "gooroo-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Instant Code Review and fixes. Security, Performance, Typos, Mistakes, Best Practices",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free trial plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 54,
+  "url": "https://github.com/marketplace/gooroo-dev-app"
+ },
+ {
+  "name": "GossipMessageApp",
+  "slug": "gossipmessageapp",
+  "publisher": "Gossip Message App",
+  "publisher_login": "GossipMessageApp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Gossip is a encrypted message app, so we dont have our app in any App store, as we don't want to compromise on your privacy",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Gossip is free encrypted message App",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 58,
+  "url": "https://github.com/marketplace/gossipmessageapp"
+ },
+ {
+  "name": "Greptile Apps",
+  "slug": "greptile-apps",
+  "publisher": "Greptile",
+  "publisher_login": "greptileai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI code reviews with context from your codebase",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Greptile's free Starter plan reviews pull requests with context from your codebase. Includes 50 credits per month for one active developer.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 49471,
+  "url": "https://github.com/marketplace/greptile-apps"
+ },
+ {
+  "name": "Grit App",
+  "slug": "grit-app",
+  "publisher": "Grit",
+  "publisher_login": "getgrit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Software maintenance on autopilot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Grit - Individuals. Free plan for individuals to try out Grit.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1526,
+  "url": "https://github.com/marketplace/grit-app"
+ },
+ {
+  "name": "Gru Agent",
+  "slug": "gru-agent",
+  "publisher": "Gru.ai",
+  "publisher_login": "gru-agent",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Test Gru provides enterprise-level unit test automation services for clients",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Testing Phase. Forget about Unit Testing, get covered automatically. Free trial for 5 assignments per month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1217,
+  "url": "https://github.com/marketplace/gru-agent"
+ },
+ {
+  "name": "Hall of Automata",
+  "slug": "hall-of-automata",
+  "publisher": "MockaSort Studio",
+  "publisher_login": "MockaSort-Studio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The Hall of Automata is MockaSort Studio's framework for deploying named AI agents across the organization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Open Source Software. No free tier. No premium. Free and Customizable",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/hall-of-automata"
+ },
+ {
+  "name": "Hydra Maintainer",
+  "slug": "hydra-maintainer",
+  "publisher": "Mohit Yadav",
+  "publisher_login": "mohityadav8",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Self-hosted GitHub automation for maintainers: PR health scoring, reviewer suggestions, contributor tracking",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Self-hosted, fully-featured. No usage limits, no vendor lock-in.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/hydra-maintainer"
+ },
+ {
+  "name": "Inspector Monitoring AI",
+  "slug": "inspector-monitoring-ai",
+  "publisher": "Inspector",
+  "publisher_login": "inspector-apm",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Bug fix proposals that automatically fix your application errors",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Inspector Tier. Connect this app to your Inspector Account to enable this integration.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 156,
+  "url": "https://github.com/marketplace/inspector-monitoring-ai"
+ },
+ {
+  "name": "InstaPR",
+  "slug": "instapr",
+  "publisher": "planoCode",
+  "publisher_login": "PlanoCode",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered Instant PR Reviews: Boost Code Quality & Merge Faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-powered instant PR comments",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 33,
+  "url": "https://github.com/marketplace/instapr"
+ },
+ {
+  "name": "IrisAgent",
+  "slug": "irisagent",
+  "publisher": "IrisAgent",
+  "publisher_login": "IrisAgent",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Scale community support on GitHub with AI-based issue resolution",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Standard. AI-powered issue resolution and reporting",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/irisagent"
+ },
+ {
+  "name": "Ironbee AI",
+  "slug": "ironbee-ai",
+  "publisher": "IronBee",
+  "publisher_login": "ironbee-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Your AI QA engineer Catches bugs before you ship",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Ironbee Plan. Connect your repositories and run automated deployment verifications on your pull  requests at no cost, up to 100 job verifications per month, with full results, screenshots, traces and more in the IronBee console.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 80,
+  "url": "https://github.com/marketplace/ironbee-ai"
+ },
+ {
+  "name": "JambuBot",
+  "slug": "jambubot",
+  "publisher": "wenjielee11",
+  "publisher_login": "wenjielee11",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate various GitHub repository tasks, including issue management, pull request handling, and more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/jambubot"
+ },
+ {
+  "name": "JENRES",
+  "slug": "jenres",
+  "publisher": "res-it",
+  "publisher_login": "res-it",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Empowering developers to focus on what matters, JENRES tidies, tests and enhances your code directly from GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free/Open Source. For open source projects to support developers.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/jenres"
+ },
+ {
+  "name": "Kebechet",
+  "slug": "khebhut",
+  "publisher": "Artificial Intelligence Center of Excellence",
+  "publisher_login": "AICoE",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "I'm Kebechet bot, goddess of freshness - I will keep your source code fresh and up-to-date",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free-for-opensource. This service is provide by Red Hat, free to all open source project; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 55,
+  "url": "https://github.com/marketplace/khebhut"
+ },
+ {
+  "name": "Keboola",
+  "slug": "keboola",
+  "publisher": "Keboola",
+  "publisher_login": "keboola",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Allowing you data app deployment to Keboola Platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free for all . Free for all",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/keboola"
+ },
+ {
+  "name": "Keploy",
+  "slug": "keploy",
+  "publisher": "Keploy Inc",
+  "publisher_login": "keploy",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI that writes VALIDATED UNIT TESTS right inside your GitHub PRs—saving 80% of your testing time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Forever. Always free plan to generate tests with keploy",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1742,
+  "url": "https://github.com/marketplace/keploy"
+ },
+ {
+  "name": "Keypup",
+  "slug": "keypup-assistant",
+  "publisher": "Keypup",
+  "publisher_login": "keypup-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Ship faster and remove bottlenecks with AI-driven development analytics that optimize your engineering workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free forever. All of Keypup, free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1933,
+  "url": "https://github.com/marketplace/keypup-assistant"
+ },
+ {
+  "name": "KiloConnect",
+  "slug": "kiloconnect",
+  "publisher": "Kilo Code",
+  "publisher_login": "Kilo-Org",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI coding agent with code review, autocomplete, and cloud agents for your repos",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI code review, cloud agents, and one-click deploy for public repos.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 48025,
+  "url": "https://github.com/marketplace/kiloconnect"
+ },
+ {
+  "name": "KnowLoom",
+  "slug": "knowloom",
+  "publisher": "iamzifei",
+  "publisher_login": "iamzifei",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI Knowledge OS — Ask anything about your company. Connects to code, tickets, and   conversations for instant answers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with Knowloom — connect your tools and ask AI-powered questions about your company's codebase, tickets, and conversations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/knowloom"
+ },
+ {
+  "name": "Label Bot",
+  "slug": "label-bot",
+  "publisher": "review-bots",
+  "publisher_login": "review-bots",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Labels your PR with a Size and Kind using AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source. Free for public projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 90,
+  "url": "https://github.com/marketplace/label-bot"
+ },
+ {
+  "name": "LambdaTest AI Cloud",
+  "slug": "lambdatest-ai-cloud",
+  "publisher": "TestMu AI (Formerly LambdaTest)",
+  "publisher_login": "LambdaTest",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "End-to-end AI testing: author, execute & analyze-all within GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Requires KaneAI Subscription). End-to-end automated testing: author, execute & analyze-all within GitHub.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 226,
+  "url": "https://github.com/marketplace/lambdatest-ai-cloud"
+ },
+ {
+  "name": "LambdaTest HyperExecute",
+  "slug": "lambdatest-hyperexecute",
+  "publisher": "TestMu AI (Formerly LambdaTest)",
+  "publisher_login": "LambdaTest",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Seamless GitHub integration for HyperExecute with secure token management and enterprise-grade workflow support",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (Requires HyperExecute Subscription). Seamless GitHub integration with HyperExecute, including automated token management and enterprise security",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/lambdatest-hyperexecute"
+ },
+ {
+  "name": "LaunchDarkly for GitHub Copilot",
+  "slug": "launchdarkly-copilot-extension",
+  "publisher": "LaunchDarkly",
+  "publisher_login": "launchdarkly",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The LaunchDarkly Copilot Extension, available under @launchdarkly-app",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 675,
+  "url": "https://github.com/marketplace/launchdarkly-copilot-extension"
+ },
+ {
+  "name": "LeetBot-V2",
+  "slug": "leetbot-v2",
+  "publisher": "Vikramaditya Singh",
+  "publisher_login": "Ghat0tkach",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Leetbot is a friendly ai assistant helpful for practicing DSA and helps to upload user code directly to github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Leebot-premium. Everything is free, and included in this plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/leetbot-v2"
+ },
+ {
+  "name": "lineai-agent",
+  "slug": "lineai-agent",
+  "publisher": "Lineai Intelligence",
+  "publisher_login": "lineai-intelligence",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code Scanning Ready",
+    "slug": "code-scanning-ready"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "One GitHub App links your org to Lineai. Install once; works for both direct installs and approval requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This integration to Lineai is free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/lineai-agent"
+ },
+ {
+  "name": "LOCI Review",
+  "slug": "loci-agentic-ai",
+  "publisher": "Auroralabs",
+  "publisher_login": "auroralabs-loci",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Line of Code Insights (LOCI) Agentic AI is the First Hardware-Aware Optimization Agent for CPUs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "LOCI Agentic AI. Free for all LOCI users",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/loci-agentic-ai"
+ },
+ {
+  "name": "LovableBot",
+  "slug": "lovablebot",
+  "publisher": "Lovable",
+  "publisher_login": "GPT-Engineer-App",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Keep your Lovable project synced both ways",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free with Lovable. This integration is available to all users on Lovable plans.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2671844,
+  "url": "https://github.com/marketplace/lovablebot"
+ },
+ {
+  "name": "Luna Code Checker",
+  "slug": "luna-code-checker",
+  "publisher": "Luna OpenLabs",
+  "publisher_login": "LunaOpenLabs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An advanced web-based tool for checking JavaScript code using ESLint",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "OpenSoure. It's free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/luna-code-checker"
+ },
+ {
+  "name": "Luna HTML Fixer",
+  "slug": "luna-html-fixer",
+  "publisher": "Faisal Dad Khan",
+  "publisher_login": "faisaldadkhan13",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An intelligent HTML code fixer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "OpenSoure. It's free to use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/luna-html-fixer"
+ },
+ {
+  "name": "MarkdownLM",
+  "slug": "markdownlm-code-review-ci-context-retrieval-based-on-your-documents",
+  "publisher": "MarkdownLM",
+  "publisher_login": "MarkdownLM",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "MarkdownLM enforces your coding rules and blocks violations in Git hooks, CI, and PR review",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Individuals. Free Policy PR review for public repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15,
+  "url": "https://github.com/marketplace/markdownlm-code-review-ci-context-retrieval-based-on-your-documents"
+ },
+ {
+  "name": "MarPy.io",
+  "slug": "marpy-io",
+  "publisher": "Seth Black",
+  "publisher_login": "sethblack",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An IDE and Platform built for Python developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. For trying marpy on a real project with no credit card required. Includes 1 project, 50 pod-hours per month, 1 GB storage, managed MariaDB, BYOK support, and core IDE plus migration guardrails.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/marpy-io"
+ },
+ {
+  "name": "Mastermind Assistant",
+  "slug": "mastermind-assistant",
+  "publisher": "Mastermind",
+  "publisher_login": "Convessa",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI and Voice Assistant Designed Specifically for Developers",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free to enable. Mastermind is free to enable and has a 30-day trial period",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/mastermind-assistant"
+ },
+ {
+  "name": "mdgrok",
+  "slug": "mdgrok",
+  "publisher": "Rasty Turek",
+  "publisher_login": "ehmo",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Browse and search AGENTS.md and CLAUDE.md files from 500+ GitHub repos. Copy patterns that make AI assistants useful",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get all benefits of mdgrok free of charge",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/mdgrok"
+ },
+ {
+  "name": "MeerAI Reviewer",
+  "slug": "meerai-reviewer",
+  "publisher": "Mohammed Saif",
+  "publisher_login": "moesaif",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered GitHub PR reviews with bug detection, code suggestions, and testing guidance",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Try MeerAI Reviewer for Free Now",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/meerai-reviewer"
+ },
+ {
+  "name": "Membrane",
+  "slug": "integration-app",
+  "publisher": "Membrane",
+  "publisher_login": "membranehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "API management",
+    "slug": "api-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect your GitHub with a growing number of apps",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Sign up for a free trial period during which you can put our integration platform to test",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 129,
+  "url": "https://github.com/marketplace/integration-app"
+ },
+ {
+  "name": "Mermaid Diagram Sync",
+  "slug": "mermaid-diagram-sync",
+  "publisher": "Mermaid",
+  "publisher_login": "Mermaid-Chart",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatically synchronizes Mermaid diagrams with code changes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. You can get started by creating a free account on mermaid.ai. This gives you access to try the features right away. Once your AI credits are used, you can easily upgrade to a plan that suits your needs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1190,
+  "url": "https://github.com/marketplace/mermaid-diagram-sync"
+ },
+ {
+  "name": "Mesrai App",
+  "slug": "mesrai-app",
+  "publisher": "Mesrai",
+  "publisher_login": "mesraiofficial",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Mesrai is an intelligent PR Review Pilot that automates code analysis, catches edge cases, and accelerates ship time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Early Access (100% Free). Join the next generation of developers shipping code faster. For a limited time during our early access phase, Mesrai is completely free for all users. What's included:  Unlimited automated PR reviews.  Instant line-by-line code analysis.  Deep edge case detection and logic checks.  Security vulnerability scanning.  Support for all major programming languages.  Works seamlessly on both public and private repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 50,
+  "url": "https://github.com/marketplace/mesrai-app"
+ },
+ {
+  "name": "Microsoft Copilot app",
+  "slug": "microsoft-copilot-app",
+  "publisher": "Microsoft",
+  "publisher_login": "microsoft",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Turn ideas into working software using natural language. Describe what you need, and Copilot builds it",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Connect your GitHub account to Microsoft Copilot to build, review, and ship code without leaving the app.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 334,
+  "url": "https://github.com/marketplace/microsoft-copilot-app"
+ },
+ {
+  "name": "Microsoft Security Context",
+  "slug": "microsoft-security-context",
+  "publisher": "Microsoft Cloud Security",
+  "publisher_login": "Microsoft-Cloud-Security",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Microsoft Security Context",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Microsoft Security Context - Free Tier. Microsoft Security Context access plans",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 786,
+  "url": "https://github.com/marketplace/microsoft-security-context"
+ },
+ {
+  "name": "Miro Agent App",
+  "slug": "miro-agent-app",
+  "publisher": "Miro",
+  "publisher_login": "miroapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Agent apps",
+    "slug": "agent-apps"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Miro Agentic Integration with Github",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free [With your Miro Account]. Free with your Miro Account, this agent is there to interface with your Miro Boards",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 818,
+  "url": "https://github.com/marketplace/miro-agent-app"
+ },
+ {
+  "name": "Miro GitHub Connector",
+  "slug": "miro-github-connector",
+  "publisher": "Miro",
+  "publisher_login": "miroapp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect Miro's AI to GitHub so agents can read code, issues, and PRs directly from your boards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free (with your Miro account). No additional charge beyond your existing Miro and GitHub plans (confirm before launch).",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/miro-github-connector"
+ },
+ {
+  "name": "MonocleAI",
+  "slug": "monocleai",
+  "publisher": "MonocleAI",
+  "publisher_login": "monocle-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An AI application which detects, reports and fixes security bugs in your code",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Private Preview. Free to use app for all C/C++ repos during private preview",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 80,
+  "url": "https://github.com/marketplace/monocleai"
+ },
+ {
+  "name": "MyDayPranav",
+  "slug": "mydaypranav",
+  "publisher": "Pranav Gauba",
+  "publisher_login": "pranavgaba11",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Get all github details in a single place",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/mydaypranav"
+ },
+ {
+  "name": "neraton",
+  "slug": "neraton",
+  "publisher": "neraton",
+  "publisher_login": "neraton",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The AI engine for your chat and work flows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free starter plan. Start with our free no obligation 7 day trial with no payment information required",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/neraton"
+ },
+ {
+  "name": "NEXUPIRA",
+  "slug": "nexupira",
+  "publisher": "jojonexupira",
+  "publisher_login": "jojo960527",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI automation platform that connects GitHub with your workflows using natural language",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "NEXUPIRA. Full access to NEXUPIRA's GitHub integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/nexupira"
+ },
+ {
+  "name": "Nightfall DLP: GitHub Secrets Scanner",
+  "slug": "watchtower-radar",
+  "publisher": "Nightfall AI",
+  "publisher_login": "nightfallai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Nightfall automatically detects PII, credentials, secrets, and more in GitHub repos via machine learning. Free tier",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. 100 free scans per month.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/watchtower-radar"
+ },
+ {
+  "name": "Nudge Bot",
+  "slug": "nudge-bot",
+  "publisher": "Suhail Gupta",
+  "publisher_login": "suhailga",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Nudge: Accelerating Overdue Pull Requests toward Completion",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free For All (Public and Private Repositories). You are free to track any number of PRs for any number of repositories.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/nudge-bot"
+ },
+ {
+  "name": "Nudgify",
+  "slug": "nudgify",
+  "publisher": "kenny-convertize",
+  "publisher_login": "kenny-convertize",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect your Github repository with Nudgify to display your Push and Pull events as nudges on your websites",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Nudgify. The new Github Push & Pull Integration offers a seamless way utilize your push and pull events on Github as nudges to help you boost Social Proof through Nudgify",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 93,
+  "url": "https://github.com/marketplace/nudgify"
+ },
+ {
+  "name": "OctaPHP",
+  "slug": "octaphp",
+  "publisher": "Melquecedec Catang-catang",
+  "publisher_login": "synestergates788",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Open Source management",
+    "slug": "open-source-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A lightweight PHP framework designed for complex web algorithm, highly customizable and extensible",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "free. A lightweight PHP framework with less than 40MB designed for complex web algorithm, highly customizable and extensible",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 264,
+  "url": "https://github.com/marketplace/octaphp"
+ },
+ {
+  "name": "Octomind Execute ",
+  "slug": "octomind-execute",
+  "publisher": "OctoMind.dev",
+  "publisher_login": "OctoMind-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "GA Action to trigger Octomind UI tests from your CI. We will report test results directly to your PR comments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Forever. We'll always have a freemium option.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 46,
+  "url": "https://github.com/marketplace/octomind-execute"
+ },
+ {
+  "name": "Octonous",
+  "slug": "octonous",
+  "publisher": "Mozilla AI",
+  "publisher_login": "mozilla-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Octonous lets you build AI agents and automate workflows with secure GitHub access",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Everything you need to build and run AI agents with GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 202,
+  "url": "https://github.com/marketplace/octonous"
+ },
+ {
+  "name": "Ogment AI Platform",
+  "slug": "ogment-ai-platform",
+  "publisher": "Amaury Soviche",
+  "publisher_login": "asoviche",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Put AI agents to work, safely",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. Connect Github for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/ogment-ai-platform"
+ },
+ {
+  "name": "Oki AI Integration",
+  "slug": "oki-ai-integration",
+  "publisher": "Oki AI",
+  "publisher_login": "OkiAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Oki AI reads your repos to help you understand what your team is working on and how your projects are tracking",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Oki AI. Pricing will be handled separately",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 96,
+  "url": "https://github.com/marketplace/oki-ai-integration"
+ },
+ {
+  "name": "Open Buckets",
+  "slug": "open-buckets",
+  "publisher": "OpenBuckets",
+  "publisher_login": "openbuckets",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "OpenBuckets.io is a security tool for identifying vulnerabilities in cloud storage buckets across various platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Best to get started and get an experience of how openbuckets can help you",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/open-buckets"
+ },
+ {
+  "name": "OpenCode",
+  "slug": "opencode-copilot",
+  "publisher": "Anomaly",
+  "publisher_login": "anomalyco",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Login to OpenCode through Github Copilot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. OpenCode Copilot has no additional charges",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 648346,
+  "url": "https://github.com/marketplace/opencode-copilot"
+ },
+ {
+  "name": "OpenCSG-starship",
+  "slug": "opencsg-starship",
+  "publisher": "OpenCSG",
+  "publisher_login": "OpenCSGs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI code assistant powered by OpenCSG",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Trial. free to trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 11,
+  "url": "https://github.com/marketplace/opencsg-starship"
+ },
+ {
+  "name": "Optivio Copilot",
+  "slug": "optivio-copilot",
+  "publisher": "Optivio",
+  "publisher_login": "OptivioHQ",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The autonomous AI co-pilot for project management and SDLC efficiency",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For growing engineering teams. Full Optivio Copilot across all integrations.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/optivio-copilot"
+ },
+ {
+  "name": "OrangePro.AI",
+  "slug": "orange-pro-ai",
+  "publisher": "orangepro.ai",
+  "publisher_login": "OrangeproAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered PR checks that turn stories and code changes into instant, risk-aware automated tests inside GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free Trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/orange-pro-ai"
+ },
+ {
+  "name": "PDF Automation Server for Linux",
+  "slug": "pdf-automation-server-for-linux",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "PDF Automation Server is a modular server product that provides a rich set of PDF processing functions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Automation Server. Free Trial Version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/pdf-automation-server-for-linux"
+ },
+ {
+  "name": "PDF Automation Server for macOS",
+  "slug": "pdf-automation-server-for-macos",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "PDF Automation Server is a modular server product that provides a rich set of PDF processing functions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Automation Server. Free Trial Version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/pdf-automation-server-for-macos"
+ },
+ {
+  "name": "PeakU AI analytics",
+  "slug": "peaku-ai-analytics",
+  "publisher": "Juan Isaza",
+  "publisher_login": "jisazaTappsi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI to speed up code reviews and improve your code quality",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "All included developer's access. Analytics of each user code, suggestions plus a measurement of code quality.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/peaku-ai-analytics"
+ },
+ {
+  "name": "Penify.dev",
+  "slug": "snorkell-ai",
+  "publisher": "Penify",
+  "publisher_login": "Penify-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate Software Documentation of your Git Repository using LLMs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Enjoy up to 20 commits per account, perfect for private/public repositories seeking streamlined documentation.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 177,
+  "url": "https://github.com/marketplace/snorkell-ai"
+ },
+ {
+  "name": "Persana AI: GitHub Leads – Uncover Stargazers' Contacts, Personalized Emails & Company & Lead Enrichment",
+  "slug": "persana-ai-github-leads-uncover-stargazers-contacts-personalized-emails-company-lead-enrichment",
+  "publisher": "Persana-AI",
+  "publisher_login": "Persana-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Boost your outreach with our GitHub app! Discover stargazers' details, personalize emails, explore powerful AI insights",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Experience the Power of AI-Driven Sales Prospecting  Start your journey with Persana AI's Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/persana-ai-github-leads-uncover-stargazers-contacts-personalized-emails-company-lead-enrichment"
+ },
+ {
+  "name": "PictuBot",
+  "slug": "pictubot",
+  "publisher": "Pictubot",
+  "publisher_login": "pictubot",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "GitHub app for perceptual image optimization",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for public and private repositories",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/pictubot"
+ },
+ {
+  "name": "PlanVersion",
+  "slug": "planversion",
+  "publisher": "leonlolleonlol",
+  "publisher_login": "leonlolleonlol",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-Native pipeline for Software Architecture",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Planversion - Free. AI-native pipeline for Software Architecture with full traceability",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/planversion"
+ },
+ {
+  "name": "Power Platform GitHub Connector",
+  "slug": "power-platform-ghe-connector",
+  "publisher": "robsantomsft",
+  "publisher_login": "robsantomsft",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connects Microsoft Power Platform services to GitHub Enterprise Cloud organizations and repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Provides access for Power Platform products to GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/power-platform-ghe-connector"
+ },
+ {
+  "name": "PR Autopilot",
+  "slug": "pr-autopilot",
+  "publisher": "dunncarlin-bit",
+  "publisher_login": "dunncarlin-bit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Auto-writes pull request descriptions from your diff using AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Public repositories, forever free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/pr-autopilot"
+ },
+ {
+  "name": "PR Explainer Bot",
+  "slug": "pr-explainer-bot",
+  "publisher": "kcrz",
+  "publisher_login": "PR-explainer-bot",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "GitHub bot that automatically analyses and explain pull requests when they are created",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Free plan with basic features of the bot",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 175,
+  "url": "https://github.com/marketplace/pr-explainer-bot"
+ },
+ {
+  "name": "PR Guardian AI",
+  "slug": "pr-guardian-ai",
+  "publisher": "Amir",
+  "publisher_login": "AmirhosseinHonardoust",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered GitHub app that reviews pull requests, finds issues, and improves code quality automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free AI-powered pull request reviews with instant feedback to improve your code quality.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/pr-guardian-ai"
+ },
+ {
+  "name": "PR Pilot AI",
+  "slug": "pr-pilot-ai",
+  "publisher": "Arcane Engineering",
+  "publisher_login": "arc-eng",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A text-to-task platform for GitHub developers to trigger AI-driven development tasks in their repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Every Github user gets 500 credits for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 55,
+  "url": "https://github.com/marketplace/pr-pilot-ai"
+ },
+ {
+  "name": "PRBeliefs",
+  "slug": "prbeliefs",
+  "publisher": "Dhruva-Aher",
+  "publisher_login": "Dhruva-Aher",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Autonomous PR reviews that enforce your team's past decisions. Catches repeated mistakes, not just bugs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Full access — autonomous PR reviews, belief system, confidence scoring. Free while in beta.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/prbeliefs"
+ },
+ {
+  "name": "PRDraft",
+  "slug": "prdraft",
+  "publisher": "Jeffrin",
+  "publisher_login": "Jeffrin-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Auto-writes your PR description from the diff. 2-click install, no config, works on any repo",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. 10 PRs per month. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/prdraft"
+ },
+ {
+  "name": "PRismAI-Reviewer",
+  "slug": "prismai-reviewer",
+  "publisher": "PRism AI Reviewer",
+  "publisher_login": "prismai-reviewer",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Multi-pass AI code reviews with inline findings, fix suggestions, risk scoring, and reviewer recommendations on every PR",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 50 reviews/month. Bug pass and design pass on every PR",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/prismai-reviewer"
+ },
+ {
+  "name": "PromptQL GitHub",
+  "slug": "promptql-github",
+  "publisher": "Hasura",
+  "publisher_login": "hasura",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Connect GitHub to PromptQL and query repos, issues, PRs with natural language. Cross-reference with 30+ data sources",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Connect GitHub repositories to PromptQL's AI workspace",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 253,
+  "url": "https://github.com/marketplace/promptql-github"
+ },
+ {
+  "name": "Prosecurelabs",
+  "slug": "prosecurelabs",
+  "publisher": "Arul Prakash.R",
+  "publisher_login": "Arul-Prakash-R",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate design checks and visual testing in GitHub workflows with the DesignMedia Plugin",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "prosecurelabs. Detects outdated software dependencies and versions in your codebase or project, helping you stay secure and up-to-date",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/prosecurelabs"
+ },
+ {
+  "name": "Proton",
+  "slug": "doctor-pr",
+  "publisher": "Proton",
+  "publisher_login": "proton-codes",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Address PR reviews automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/doctor-pr"
+ },
+ {
+  "name": "PullGeniusAI",
+  "slug": "pullgeniusai",
+  "publisher": "PullGeniusHQ",
+  "publisher_login": "PullGeniusHQ",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "PullGenius - AI Code Review / Enhancement Tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free 7 day trial. Free 7 day trial",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/pullgeniusai"
+ },
+ {
+  "name": "PushToProd.ai",
+  "slug": "pushtoprod-ai",
+  "publisher": "PushToProd.ai",
+  "publisher_login": "push-to-prod-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A documentation engine and workflow accelerator",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The app is currently free to use! We encourage contributions and feedback based on your experience with the app.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 9,
+  "url": "https://github.com/marketplace/pushtoprod-ai"
+ },
+ {
+  "name": "QE Sentinel",
+  "slug": "qe-sentinel",
+  "publisher": "QE Sentinel-AI",
+  "publisher_login": "QE-Sentinel-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "QE Sentinel analyzes every pull request, highlights risk, finds missing tests, and tracks test debt over time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Start free. Upgrade when QE Sentinel starts catching issues before production.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/qe-sentinel"
+ },
+ {
+  "name": "Qodo - Free for Open Source Projects",
+  "slug": "qodo-merge-pro-for-open-source",
+  "publisher": "Qodo",
+  "publisher_login": "qodo-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Qodo is the AI code review platform",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Qodo - Free for Open Source projects. Qodo is the platform for AI code reviews",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1009,
+  "url": "https://github.com/marketplace/qodo-merge-pro-for-open-source"
+ },
+ {
+  "name": "Qodo: The AI Code Quality & Governance Platform",
+  "slug": "qodo-merge-pro",
+  "publisher": "Qodo",
+  "publisher_login": "qodo-ai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Context-aware PR review that enforces your team's standards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free 14-Day Trial. Unlimited reviews. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32765,
+  "url": "https://github.com/marketplace/qodo-merge-pro"
+ },
+ {
+  "name": "Quod AI",
+  "slug": "quod-ai",
+  "publisher": "Quod AI",
+  "publisher_login": "QuodAI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Our app has moved to: https://github.com/marketplace/quod-ai-app",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. Free Beta",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/quod-ai"
+ },
+ {
+  "name": "Rail Debug",
+  "slug": "rail-debug",
+  "publisher": "Samuel J Shamber",
+  "publisher_login": "PhoenixWild29",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "When CI fails, Rail Debug posts the root cause and fix as a commit comment: automatically",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 100 CI failure analyses/month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/rail-debug"
+ },
+ {
+  "name": "Re-Facto",
+  "slug": "re-facto",
+  "publisher": "Re-Facto AI",
+  "publisher_login": "re-factor",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Worry Less, Code More",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. We got you covered!!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/re-facto"
+ },
+ {
+  "name": "Refacto.ai: Precise AI Code Review",
+  "slug": "refacto-ai-precise-ai-code-review",
+  "publisher": "devdynamics-ai",
+  "publisher_login": "devdynamics-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatically detect critical bugs, security vulnerabilities, and code quality issues with intelligent, actionable feedback",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium. Free for all.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 35,
+  "url": "https://github.com/marketplace/refacto-ai-precise-ai-code-review"
+ },
+ {
+  "name": "Refactory - PR Assistant",
+  "slug": "refactory-analyze-pr-refactor-functions-write-tests-create-documentations",
+  "publisher": "CoderBotics",
+  "publisher_login": "CoderBotics-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Convert your PR into a masterpiece",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. An entry-level plan offering essential PR analysis and comment-driven controls, designed for developers looking to experience Refactory's core features.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 20,
+  "url": "https://github.com/marketplace/refactory-analyze-pr-refactor-functions-write-tests-create-documentations"
+ },
+ {
+  "name": "ReleaseMind",
+  "slug": "releasemind",
+  "publisher": "Aureuma AI",
+  "publisher_login": "Aureuma",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI for your GitHub Releases and release note. Draft clear, review‑ready releases from tags, PRs, and history",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Core ReleaseMind workflow: generate review‑ready release notes from tags, PRs, and diffs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/releasemind"
+ },
+ {
+  "name": "ReleasePad",
+  "slug": "releasepad",
+  "publisher": "Felix Macx",
+  "publisher_login": "felixmacx",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Auto-generate changelogs from your GitHub commits using AI. Ship fast, communicate faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 53,
+  "url": "https://github.com/marketplace/releasepad"
+ },
+ {
+  "name": "RepoBird",
+  "slug": "repobird",
+  "publisher": "RepoBird",
+  "publisher_login": "RepoBird",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI coding agent that solves GitHub issues with production-ready pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Basic. Free plan with 10 basic runs and 1 pro run available",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 124,
+  "url": "https://github.com/marketplace/repobird"
+ },
+ {
+  "name": "Repolyze By Ossium Inc.",
+  "slug": "repolyze-by-ossium-inc",
+  "publisher": "Manish Kumar",
+  "publisher_login": "ig-imanish",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Analyze your GitHub repository with actionable insights, visual diagrams, and exportable reports",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro Plan. Pro plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 85,
+  "url": "https://github.com/marketplace/repolyze-by-ossium-inc"
+ },
+ {
+  "name": "RepoWrit",
+  "slug": "repowrit",
+  "publisher": "RepoWrit",
+  "publisher_login": "RepoWrit",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered documentation health monitoring that reviews every push, generates PR summaries, and keeps your docs in sync",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Hobby. Perfect for open-source contributors and personal side projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/repowrit"
+ },
+ {
+  "name": "Resummit.ai",
+  "slug": "resummit-ai",
+  "publisher": "Resummit.ai",
+  "publisher_login": "Resummit-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered, ATS-optimized resume builder that transforms GitHub repositories into professional resumes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Full access to the core AI resume workspace, automatic repository scoring, and print-ready ATS-optimized PDF exports",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 36,
+  "url": "https://github.com/marketplace/resummit-ai"
+ },
+ {
+  "name": "Revvu AI",
+  "slug": "revvu-ai",
+  "publisher": "revvu.xyz",
+  "publisher_login": "Revvu-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered code reviews for every pull request — automated inline comments with suggestions, warnings, and improvements",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited AI pull-request reviews on public and private repositories. No credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 14,
+  "url": "https://github.com/marketplace/revvu-ai"
+ },
+ {
+  "name": "Roubo for GitHub",
+  "slug": "roubo-for-github",
+  "publisher": "David Poxon",
+  "publisher_login": "davidpoxon",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Run AI coding agents on multiple GitHub issues in parallel. Each task gets its own worktree, ports, and database",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for personal and commercial use, under the Apache 2.0 licence. No usage limits, no tiers, no paywalls.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/roubo-for-github"
+ },
+ {
+  "name": "Saldor",
+  "slug": "saldor-ai",
+  "publisher": "Saldor",
+  "publisher_login": "saldor-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI coding bot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Free Trial - You need approval for this app to work - Request Access for Saldor here: https://saldor.com/request-access",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 13,
+  "url": "https://github.com/marketplace/saldor-ai"
+ },
+ {
+  "name": "Salesforce PR Reviewer",
+  "slug": "salesforce-pr-reviewer",
+  "publisher": "susmith-kumar",
+  "publisher_login": "susmith-kumar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI code review for Salesforce PRs — catches Apex governor limits, LWC issues & more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 10 AI-powered Salesforce PR reviews per month",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/salesforce-pr-reviewer"
+ },
+ {
+  "name": "SDLC Genius",
+  "slug": "sdlc-genius",
+  "publisher": "Softo",
+  "publisher_login": "SoftoDev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Revolutionize your Software Development Life Cycle with AI: faster, safer, and smarter at every stage",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free - Early Bird. Free plan for Early Birds on the beta phase.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/sdlc-genius"
+ },
+ {
+  "name": "ShipLogs",
+  "slug": "shiplogs",
+  "publisher": "Xdge Technologies",
+  "publisher_login": "xdgetech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered changelog generator from GitHub pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. 1 repo, 3 changelogs/month, developer mode. AI-generated release notes from your merged PRs.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/shiplogs"
+ },
+ {
+  "name": "ShipRelay App",
+  "slug": "shiprelay-app",
+  "publisher": "ShipRelay",
+  "publisher_login": "getshiprelay",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "From git tag to user engagement — AI changelogs, email digests, widgets, and analytics in one pipeline",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. AI-powered release communication for your GitHub repos",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/shiprelay-app"
+ },
+ {
+  "name": "SlopWeaver",
+  "slug": "slopweaver",
+  "publisher": "SlopWeaver",
+  "publisher_login": "slopweaver-oauth",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI work console that syncs GitHub notifications, issues, and PRs into one inbox",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Sync GitHub notifications, issues, and PRs into your unified inbox",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/slopweaver"
+ },
+ {
+  "name": "SmythOs",
+  "slug": "smythos",
+  "publisher": "Alaa-eddine K.",
+  "publisher_login": "alaa-eddine-k",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatically connect GitHub to AI agents in SmythOs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with SmythOs for free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/smythos"
+ },
+ {
+  "name": "SoftwareTesting.ai | Intelligent Code Coverage | AI Software Testing & Unit Testing",
+  "slug": "softwaretesting-ai-intelligent-code-coverage",
+  "publisher": "SoftwareTesting.ai",
+  "publisher_login": "SoftwareTestingAI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The code quality platform that identifies coverage gaps and suggests how to resolve them",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free while SoftwareTesting.ai is in beta",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 84,
+  "url": "https://github.com/marketplace/softwaretesting-ai-intelligent-code-coverage"
+ },
+ {
+  "name": "Solvin AI",
+  "slug": "solvin-ai",
+  "publisher": "Solvin AI",
+  "publisher_login": "solvin-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Solvin autonomously delivers fully validated bug fixes, turning software maintenance into a background task",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Risk Free. Outcome based pricing, pay only per merged approved bug fix PR - see website for pricing details",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/solvin-ai"
+ },
+ {
+  "name": "SPHIOR CODE",
+  "slug": "sphior-code",
+  "publisher": "TORANOSUKE TANIGAKI",
+  "publisher_login": "Toraastrta",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Keep AI-written vulnerabilities out of main. Security checks on every pull request, with the same result every time",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Dependency checks on pull requests that change your lockfiles, 20 scans a month, across unlimited repositories. Code scanning and line-by-line pull request review start with Pro at $19/month on sphior.com.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/sphior-code"
+ },
+ {
+  "name": "SQL Auto Optimization - Postgres/MySQL/MariaDB/Aurora",
+  "slug": "sql-auto-optimization-postgres-mysql-mariadb-aurora",
+  "publisher": "EverSQL",
+  "publisher_login": "eversql",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automatic SQL Optimization, Automatic SQL profiler,  SQL performance linter, Optimization API for SQL, Postgres/MySQL/MariaDB",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "SQL Optimization. One free SQL Optimization [PostgreSQL/MySQL]",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 251,
+  "url": "https://github.com/marketplace/sql-auto-optimization-postgres-mysql-mariadb-aurora"
+ },
+ {
+  "name": "Squadron AI",
+  "slug": "squadron-ai",
+  "publisher": "SquadronAI",
+  "publisher_login": "Squadron-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI assisted code reviews with in-depth context, real-time chat and issue analysis",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pro. Automated AI-assisted code reviews, issue analysis, real-time chat and daily reports.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 30,
+  "url": "https://github.com/marketplace/squadron-ai"
+ },
+ {
+  "name": "stackguard-io",
+  "slug": "stackguard-io",
+  "publisher": "StackGuard",
+  "publisher_login": "StackGuard-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Security",
+    "slug": "security"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Remediation First Platform for Non-Human Identities (NHIs) and Secrets",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Risk Accessment. Get your free risk assessment today",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 23,
+  "url": "https://github.com/marketplace/stackguard-io"
+ },
+ {
+  "name": "Stitchflow for GitHub",
+  "slug": "stitchflow-for-github",
+  "publisher": "Stitchflow",
+  "publisher_login": "stitchflow-builders",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "See and act on all your IT data in one place",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free tier. It is free to add the Github integration",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/stitchflow-for-github"
+ },
+ {
+  "name": "stivbot",
+  "slug": "stivbot",
+  "publisher": "stivbot",
+  "publisher_login": "stivbot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The Business Planning Bot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Validate your business ideas and write business plans in no time for free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 63,
+  "url": "https://github.com/marketplace/stivbot"
+ },
+ {
+  "name": "Sweep AI",
+  "slug": "sweep-ai",
+  "publisher": "Sweep AI",
+  "publisher_login": "sweepai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI Coding Assistant for JetBrains",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. No limits as we are still in alpha, but try not to abuse it.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4376,
+  "url": "https://github.com/marketplace/sweep-ai"
+ },
+ {
+  "name": "Tagline Agent",
+  "slug": "tagline-agent",
+  "publisher": "Helican HQ",
+  "publisher_login": "HelicanHQ",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Github-native release management agent",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Public Preview. Free during public preview. Full access to all features, no limits",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/tagline-agent"
+ },
+ {
+  "name": "Tana for GitHub",
+  "slug": "tana-for-github",
+  "publisher": "hermanhelling",
+  "publisher_login": "hermanhelling",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Talk through a bug, task, or change and Tana files it in GitHub, with context, before the call ends",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Create and manage GitHub issues and pull requests from your Tana meetings and chats.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/tana-for-github"
+ },
+ {
+  "name": "TasksMind",
+  "slug": "tasksmind",
+  "publisher": "TasksMind",
+  "publisher_login": "TasksMind",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Customer retention infrastructure for production bugs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Enterprise. The AI engineer for developers on call.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/tasksmind"
+ },
+ {
+  "name": "Telegram Sender Extension",
+  "slug": "telegram-sender-extension",
+  "publisher": "Elainenice",
+  "publisher_login": "Elainenice",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Use Telegram Sender extension to connect your  customer on Telegram and grow you business now",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This extension is completely free, does not require your account and password, runs only locally on your browser, and all services do not depend on any third party.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 392,
+  "url": "https://github.com/marketplace/telegram-sender-extension"
+ },
+ {
+  "name": "termux-os",
+  "slug": "termux-os",
+  "publisher": "Sean Hutcheson II",
+  "publisher_login": "seanrulez",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "a multi script bash shell",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "enhancement. bash shell",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/termux-os"
+ },
+ {
+  "name": "TestAzureML",
+  "slug": "testazureml",
+  "publisher": "Microsoft Azure",
+  "publisher_login": "Azure",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "For integrating Github and AzureML",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "FreePlan. This app is free to use with AzureML",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 149,
+  "url": "https://github.com/marketplace/testazureml"
+ },
+ {
+  "name": "TestDino | Playwright Test Companion",
+  "slug": "testdino-playwright-reporter",
+  "publisher": "TestDino",
+  "publisher_login": "testdino-hq",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Testing",
+    "slug": "testing"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "TestDino is a companion and analytics layer for Playwright tests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Community. Perfect for individual developers and small teams getting started with AI-powered Playwright test analytics.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 117,
+  "url": "https://github.com/marketplace/testdino-playwright-reporter"
+ },
+ {
+  "name": "The CTRL Bot",
+  "slug": "the-ctrl-bot",
+  "publisher": "Bob",
+  "publisher_login": "bobbbay",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Container CI",
+    "slug": "container-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A general-purpose GitHub Bot, working around *your* scripts",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open Source Kid . All the features of CTRL, free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 115,
+  "url": "https://github.com/marketplace/the-ctrl-bot"
+ },
+ {
+  "name": "theissue.ai",
+  "slug": "theissue-ai",
+  "publisher": "The-Issue-Is",
+  "publisher_login": "The-Issue-Is",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Enhancing Issue reporting with LLM and Agents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 24,
+  "url": "https://github.com/marketplace/theissue-ai"
+ },
+ {
+  "name": "Tiza - Horário Escolar",
+  "slug": "tiza-horario-escolar",
+  "publisher": "George Fonseca",
+  "publisher_login": "georgehgfonseca",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Tiza",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/tiza-horario-escolar"
+ },
+ {
+  "name": "torvalds.dev",
+  "slug": "torvalds-dev",
+  "publisher": "Number Labs - Torvalds.dev",
+  "publisher_login": "torvalds-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Torvalds is an AI-powered GitHub maintenance assistant",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Torvalds is a state-of-the-art AI-powered GitHub maintenance assistant",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/torvalds-dev"
+ },
+ {
+  "name": "TPM-AI",
+  "slug": "tpm-ai",
+  "publisher": "Rodney Smith",
+  "publisher_login": "rodneysdf",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code search",
+    "slug": "code-search"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Give TPM-AI access to individual repos for RAG AI prompts",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Authorize access to repos as content to AI prompts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/tpm-ai"
+ },
+ {
+  "name": "Traces GitHub App",
+  "slug": "traces-github-app",
+  "publisher": "Traces",
+  "publisher_login": "traces-sh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Share sessions from coding agents and connect them to your GitHub commits",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Traces Core . For individuals & small teams",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 83,
+  "url": "https://github.com/marketplace/traces-github-app"
+ },
+ {
+  "name": "Tracy - AI Code Analyzer",
+  "slug": "tracy-ai-code-analyzer",
+  "publisher": "Mobb",
+  "publisher_login": "mobb-dev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Detect and understand AI-generated code in your pull requests",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Tracy Basics. Detect and explain AI-generated code in your pull requests.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 12,
+  "url": "https://github.com/marketplace/tracy-ai-code-analyzer"
+ },
+ {
+  "name": "Translatabot",
+  "slug": "translatabot",
+  "publisher": "jannikb",
+  "publisher_login": "jannikb9",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Localization",
+    "slug": "localization"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate localization in any language with AI-powered PRs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Unlimited translation pull requests using Google's Gemini model",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 93,
+  "url": "https://github.com/marketplace/translatabot"
+ },
+ {
+  "name": "Trapi-ai",
+  "slug": "trapi-ai",
+  "publisher": "Trapi",
+  "publisher_login": "TRAPI-AI",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Automate your Travel API Integrations",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Get started with Trapi for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/trapi-ai"
+ },
+ {
+  "name": "Triavo",
+  "slug": "triavo",
+  "publisher": "suhaib_lone",
+  "publisher_login": "suhaib-lone",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered GitHub issue triage that analyzes contributions and automatically suggests the best developer to each issue",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free access to Triavo's ML-powered automation tool to help developers understand and manage their repositories more efficiently.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/triavo"
+ },
+ {
+  "name": "ubiquity-os",
+  "slug": "ubiquity-os",
+  "publisher": "UbiquityOS",
+  "publisher_login": "ubiquity-os",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI manager for remote teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pilot Program. Private program for select research partners.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 29,
+  "url": "https://github.com/marketplace/ubiquity-os"
+ },
+ {
+  "name": "UnfoldAI",
+  "slug": "unfoldai",
+  "publisher": "UnfoldAI-Labs",
+  "publisher_login": "UnfoldAI-Labs",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Supervision infrastructure for AI coding agents. Know what your agents changed, what they broke, and how to fix it",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Trial. Get started with essential features at no cost, perfect for individuals exploring our service.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1363,
+  "url": "https://github.com/marketplace/unfoldai"
+ },
+ {
+  "name": "VelocityAI | Market Standard",
+  "slug": "velocityai-market-standard",
+  "publisher": "Market Standard",
+  "publisher_login": "marketstandard",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "An AI coworker, not just a copilot",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. VelocityAI is free to install. To enable full code reviews, visit our website.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 26,
+  "url": "https://github.com/marketplace/velocityai-market-standard"
+ },
+ {
+  "name": "vibe-checkr",
+  "slug": "vibe-checkr",
+  "publisher": "SlashML",
+  "publisher_login": "slashml",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Summarize your PR changes easily",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Summarize every change and detect potential vulnerabilities easily.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/vibe-checkr"
+ },
+ {
+  "name": "Voltage-Manager",
+  "slug": "voltage-manager",
+  "publisher": "grendizer",
+  "publisher_login": "grendizerh",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Voltage is an easy to use package manager",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Voltage plan. Voltage is available for organizations and users by subscribing to this plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/voltage-manager"
+ },
+ {
+  "name": "Vynix Agent",
+  "slug": "vynix-agent",
+  "publisher": "Suraj Sharma",
+  "publisher_login": "Surajsharma07",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Visual feedback & annotation platform (PHP/Slim backend, React/Vite dashboard, MCP server, embeddable widget)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For trying Vynix on a single site.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 34,
+  "url": "https://github.com/marketplace/vynix-agent"
+ },
+ {
+  "name": "watchflow",
+  "slug": "watchflow",
+  "publisher": "Warestack",
+  "publisher_login": "warestack",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Advanced GitHub Governance with custom review policies and contribution standards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Preview (Hosted). Try Watchflow with no setup — hosted GitHub App + live preview of smart rule enforcement.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 78,
+  "url": "https://github.com/marketplace/watchflow"
+ },
+ {
+  "name": "wellcode-cli",
+  "slug": "wellcode-cli",
+  "publisher": "Pimouss",
+  "publisher_login": "pimoussTO",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Engineering Metrics Powered by AI",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This product is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 8,
+  "url": "https://github.com/marketplace/wellcode-cli"
+ },
+ {
+  "name": "wellcode.ai",
+  "slug": "wellcode-ai",
+  "publisher": "wellcode.ai",
+  "publisher_login": "wellcode-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI-powered GitHub app providing metrics, insights, and rewards for developers directly within their PR workflow",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Beta. wellcode.ai uses AI to analyze your GitHub repositories and provide insights to improve code quality, team efficiency, and developer wellness along with a reward system for developers and contributors.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/wellcode-ai"
+ },
+ {
+  "name": "What The Diff",
+  "slug": "what-the-diff",
+  "publisher": "Beyond Code",
+  "publisher_login": "beyondcode",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Your AI-powered code review assistant",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The free plan has a limit of 25,000 tokens per month but already gives you great value for your team.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5527,
+  "url": "https://github.com/marketplace/what-the-diff"
+ },
+ {
+  "name": "xhawk.ai",
+  "slug": "xhawk-ai",
+  "publisher": "xhawk",
+  "publisher_login": "XHawkCorp",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI Workforce for Outer Loop Automation",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan to get started",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 556,
+  "url": "https://github.com/marketplace/xhawk-ai"
+ },
+ {
+  "name": "xpander.ai",
+  "slug": "xpander-ai",
+  "publisher": "xpander.ai",
+  "publisher_login": "xpander-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "The AI Agent platform for production-grade agents. Equip agents with state, tools, user management, and more",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/xpander-ai"
+ },
+ {
+  "name": "xSyched.com - MyGPTInfo",
+  "slug": "xsyched-com-mygptinfo",
+  "publisher": "Ron[ny] Pinkas",
+  "publisher_login": "ronpinkas",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "AI powered Nature Language Assistant with unlimited contextual memory",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free!. xSyched and its MyGPTInfo portal are free services.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1,
+  "url": "https://github.com/marketplace/xsyched-com-mygptinfo"
+ },
+ {
+  "name": "youextractor",
+  "slug": "youextractor",
+  "publisher": "Omogo Peter Onyedika",
+  "publisher_login": "onyedika-glitch",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A YouTube extraction tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Hobby. A youtube extraction tool",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 17,
+  "url": "https://github.com/marketplace/youextractor"
+ },
+ {
+  "name": "ZeoBot",
+  "slug": "zeobot",
+  "publisher": "ZeoFlow",
+  "publisher_login": "zeoflow",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "A Probot App that automates your repositories",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use the Zeobot App at its maximum capability",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/zeobot"
+ },
+ {
+  "name": "Zumbro Bot",
+  "slug": "zumbro-bot",
+  "publisher": "Caparra",
+  "publisher_login": "caparraai",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "AI Assisted",
+   "slug": "ai-assisted"
+  },
+  "description": "Zumbro is a DevOps automation tool that helps your team define, apply, and enforce engineering standards",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Zumbro Free. The AI-powered automation tool that helps your team define and apply engineering standards",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/zumbro-bot"
+ }
+]
