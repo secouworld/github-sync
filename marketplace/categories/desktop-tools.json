@@ -1,0 +1,662 @@
+[
+ {
+  "name": "aforabbasi.com",
+  "slug": "aforabbasi-com",
+  "publisher": "Ahmed Abbasi",
+  "publisher_login": "aforabbasi96",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Elevate your project with authenticity and innovation with our dedication transforms visions into immersive realities",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Creative Cut Pro. Access top-tier video editing solutions with Creative Cut Pro, Tailored and seamless video editing services available 24/7.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/aforabbasi-com"
+ },
+ {
+  "name": "BootGen",
+  "slug": "bootgen",
+  "publisher": "BootGen",
+  "publisher_login": "BootGen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Starter Project Generator for ASP.NET 5 & Vue 3",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It is free :)",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/bootgen"
+ },
+ {
+  "name": "Code Expander",
+  "slug": "code-expander",
+  "publisher": "Dillon Xu",
+  "publisher_login": "xudaolong",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Type faster using abbreviations for phrases with gist",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "community of oncework. Type faster using abbreviations for phrases with gist.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 21,
+  "url": "https://github.com/marketplace/code-expander"
+ },
+ {
+  "name": "Cozy Watch",
+  "slug": "cozy-watch",
+  "publisher": "Cozy Watch",
+  "publisher_login": "Cozy-Watch",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "GitHub Notifications App",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Track one active repository and receive notifications for new pull requests and added reviews.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10,
+  "url": "https://github.com/marketplace/cozy-watch"
+ },
+ {
+  "name": "Curiosity for GitHub",
+  "slug": "curiosity-for-github",
+  "publisher": "Curiosity",
+  "publisher_login": "curiosity-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Search all your apps and data in one place",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Curiosity for GitHub is a free add-on to your Curiosity desktop app",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 187,
+  "url": "https://github.com/marketplace/curiosity-for-github"
+ },
+ {
+  "name": "Forky.io",
+  "slug": "forky-io",
+  "publisher": "Daniel Sont",
+  "publisher_login": "ds0nt",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "A zen mindmapping tool",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free to use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 213,
+  "url": "https://github.com/marketplace/forky-io"
+ },
+ {
+  "name": "Git Streaks",
+  "slug": "git-streaks",
+  "publisher": "Honghao",
+  "publisher_login": "honghaoz",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Make coding on GitHub a habit",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free on GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 795,
+  "url": "https://github.com/marketplace/git-streaks"
+ },
+ {
+  "name": "Jam.dev",
+  "slug": "jam-dev-for-github",
+  "publisher": "Jam",
+  "publisher_login": "jamdotdev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Create GitHub issues with all the details developers need to resolve bugs faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Use Jam, free forever.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 10530,
+  "url": "https://github.com/marketplace/jam-dev-for-github"
+ },
+ {
+  "name": "Neat",
+  "slug": "notifications-by-neat",
+  "publisher": "Neat",
+  "publisher_login": "neat-run",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "GitHub notifications in your macOS menu bar. Alternative to DevHub, Octobox, and Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Tier. Anyone can use Neat for free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 806,
+  "url": "https://github.com/marketplace/notifications-by-neat"
+ },
+ {
+  "name": "NotesHub: Notes App",
+  "slug": "noteshub-notes-app",
+  "publisher": "NotesHub",
+  "publisher_login": "NotesHubApp",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Fully cross-platform, vendor-agnostic, markdown-based note-taking app with deep GitHub integration",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for every functionality",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1151,
+  "url": "https://github.com/marketplace/noteshub-notes-app"
+ },
+ {
+  "name": "octo.app",
+  "slug": "octo-editor",
+  "publisher": "David Myers",
+  "publisher_login": "davidmyersdev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Build your knowledge base",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. For individuals who want to maintain a personal knowledge base",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 216,
+  "url": "https://github.com/marketplace/octo-editor"
+ },
+ {
+  "name": "PDF Automation Server for Windows",
+  "slug": "pdf-automation-server-for-windows",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "PDF Automation Server is a modular server product that provides a rich set of PDF processing functions",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Automation Server. Free Trial Version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 101,
+  "url": "https://github.com/marketplace/pdf-automation-server-for-windows"
+ },
+ {
+  "name": "PDF Studio for macOS",
+  "slug": "pdf-studio-for-macos",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "An easy to use, full-featured PDF editing software",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Studio . Free Trial Version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 182,
+  "url": "https://github.com/marketplace/pdf-studio-for-macos"
+ },
+ {
+  "name": "PDF Studio for Windows",
+  "slug": "pdf-studio-for-windows",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "An easy to use, full-featured PDF editing software",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Studio . Free Trial Version",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 465,
+  "url": "https://github.com/marketplace/pdf-studio-for-windows"
+ },
+ {
+  "name": "PDF Studio Viewer",
+  "slug": "pdf-studio-viewer",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "PDF Studio Viewer is a Free PDF Viewer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Studio Viewer. Free Viewer",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 256,
+  "url": "https://github.com/marketplace/pdf-studio-viewer"
+ },
+ {
+  "name": "PDF Studio Viewer for Linux",
+  "slug": "pdf-studio-viewer-for-linux",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Create, Review and Edit PDF Documents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Studio Viewer. Free Viewer",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 171,
+  "url": "https://github.com/marketplace/pdf-studio-viewer-for-linux"
+ },
+ {
+  "name": "PDF Studio Viewer for macOS",
+  "slug": "pdf-studio-viewer-for-macos",
+  "publisher": "qoppasoftwareatl",
+  "publisher_login": "qoppasoftwareatl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Create, Review and Edit PDF Documents",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "PDF Studio Viewer. Free Viewer",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 98,
+  "url": "https://github.com/marketplace/pdf-studio-viewer-for-macos"
+ },
+ {
+  "name": "Pullwalla",
+  "slug": "pullwalla",
+  "publisher": "Uptech Studio",
+  "publisher_login": "uptech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Stay on top of pull requests with Pullwalla - your unified pull request manager",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Get the freemium version and use it with a single account",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 68,
+  "url": "https://github.com/marketplace/pullwalla"
+ },
+ {
+  "name": "Snippie for macOS",
+  "slug": "snippie-for-macos",
+  "publisher": "Aayush ",
+  "publisher_login": "Aayush9029",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Revolutionize your coding workflow with Snippie, the ultimate Gist / Snippets manager",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "App Store . Download from Apple App Store.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/snippie-for-macos"
+ },
+ {
+  "name": "Sturdy Devtools",
+  "slug": "sturdy-devtools",
+  "publisher": "Codeball",
+  "publisher_login": "sturdy-dev",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Desktop tools",
+    "slug": "desktop-tools"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Desktop tools",
+   "slug": "desktop-tools"
+  },
+  "description": "Real-time code collaboration for teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. It's free!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 306,
+  "url": "https://github.com/marketplace/sturdy-devtools"
+ }
+]
