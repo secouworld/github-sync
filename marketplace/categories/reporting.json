@@ -1,0 +1,1178 @@
+[
+ {
+  "name": "Agile Sprints",
+  "slug": "agile-sprints",
+  "publisher": "Agily Technologies",
+  "publisher_login": "agily-technologies",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Get sprints reports based on your GitHub activity",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The free plan includes a single PDF report per organization",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/agile-sprints"
+ },
+ {
+  "name": "Airbyte.io",
+  "slug": "airbyte-io",
+  "publisher": "Airbyte",
+  "publisher_login": "airbytehq",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Airbyte is the new open-source data integration platform that consolidates your data into your warehouses",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Open-Source. Free as Open Source Unlimited connectors",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 43,
+  "url": "https://github.com/marketplace/airbyte-io"
+ },
+ {
+  "name": "Allstacks Analytics",
+  "slug": "allstacks-analytics",
+  "publisher": "Allstacks",
+  "publisher_login": "Allstacks",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Allstacks Analytics Platform helps you build software better",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Get Started With Allstacks. Allstacks offers a limited trial of the full platform for users that sign up through Github Marketplace.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 123,
+  "url": "https://github.com/marketplace/allstacks-analytics"
+ },
+ {
+  "name": "Analytics & Reports",
+  "slug": "analytics-reports",
+  "publisher": "Screenful",
+  "publisher_login": "Screenful",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Instant Analytics and Automated Reports for GitHub, Jira, Linear, and more. Track velocity, lead & cycle times, throughput",
+  "pricing": "Payant (dès 79 $/mois)",
+  "plans": [
+   {
+    "name": "Pro",
+    "price": "$79",
+    "monthlyPriceInCents": 7900,
+    "isPaid": true
+   },
+   {
+    "name": "Scale",
+    "price": "$179",
+    "monthlyPriceInCents": 17900,
+    "isPaid": true
+   },
+   {
+    "name": "Enterprise",
+    "price": "$399",
+    "monthlyPriceInCents": 39900,
+    "isPaid": true
+   }
+  ],
+  "installations": 181,
+  "url": "https://github.com/marketplace/analytics-reports"
+ },
+ {
+  "name": "Antenna",
+  "slug": "software-for-github",
+  "publisher": "Antenna",
+  "publisher_login": "swdotcom",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Measure AI adoption, prove productivity gains, optimize token spend, and forecast engineering ROI",
+  "pricing": "Payant (dès 15 $/mois)",
+  "plans": [
+   {
+    "name": "GitHub Copilot Telemetry",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   },
+   {
+    "name": "Business",
+    "price": "$29",
+    "monthlyPriceInCents": 2900,
+    "isPaid": true
+   }
+  ],
+  "installations": 1935,
+  "url": "https://github.com/marketplace/software-for-github"
+ },
+ {
+  "name": "AudITech Integration",
+  "slug": "auditech-integration",
+  "publisher": "AudITech",
+  "publisher_login": "audit-tech",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "AudITech GitHub Integration App",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. This app is free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 28,
+  "url": "https://github.com/marketplace/auditech-integration"
+ },
+ {
+  "name": "Bondsmith",
+  "slug": "octolense-github-actions-dashboard",
+  "publisher": "Bondsmith.dev",
+  "publisher_login": "Bondsmithdev",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "One queue for every PR, review, and CI failure across your org. Linked to Jira, actionable from Slack",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free plan. Perfect for trying Bondsmith and monitoring small projects.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 276,
+  "url": "https://github.com/marketplace/octolense-github-actions-dashboard"
+ },
+ {
+  "name": "Bugpilot",
+  "slug": "bugpilot",
+  "publisher": "bugpilot",
+  "publisher_login": "bugpilot",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Bugpilot automatically collects screenshots, screen recordings, steps to reproduce, and technical data",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Bugpilot App for GitHub is free to be installed. You will need a Bugpilot account in order to use it.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/bugpilot"
+ },
+ {
+  "name": "Byrnu PrimeFactor",
+  "slug": "byrnu-primefactor",
+  "publisher": "Byrnu",
+  "publisher_login": "Byrnu",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Copilot Dashboard - Planning, Audit, Review and Performance Tracking",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Essentials . Free plan for Github Copilot Statistics module",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16,
+  "url": "https://github.com/marketplace/byrnu-primefactor"
+ },
+ {
+  "name": "Changelogg",
+  "slug": "prclbot-automate-your-pull-requests-to-changelogs-generation-flow",
+  "publisher": "System D Labs",
+  "publisher_login": "System-D-Labs",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Automatic, effortless, no-code changelog for every release",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Unlimited public and private repositories in individual or organization accounts",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 233,
+  "url": "https://github.com/marketplace/prclbot-automate-your-pull-requests-to-changelogs-generation-flow"
+ },
+ {
+  "name": "Devdynamics App",
+  "slug": "devdynamics-app",
+  "publisher": "devdynamics-ai",
+  "publisher_login": "devdynamics-ai",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Ship better quality software. Faster",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Freemium",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Freemium",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 165,
+  "url": "https://github.com/marketplace/devdynamics-app"
+ },
+ {
+  "name": "DevOps KPI Collector",
+  "slug": "devops-kpi-collector",
+  "publisher": "Microsoft Consulting Services",
+  "publisher_login": "Microsoft-Consulting-Services",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Read Only access to collect DevOps KPI Data and generate Dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for Use",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 176,
+  "url": "https://github.com/marketplace/devops-kpi-collector"
+ },
+ {
+  "name": "Fermionics",
+  "slug": "fermionics",
+  "publisher": "fermionics",
+  "publisher_login": "fermionics",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Track engineering team efficiency with DORA metrics. Get started in less than 2 minutes",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/fermionics"
+ },
+ {
+  "name": "Fintune Team Manager",
+  "slug": "fintune-team-manager",
+  "publisher": "Fintune App",
+  "publisher_login": "fintune-app",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Time tracking",
+    "slug": "time-tracking"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "View and manage teams visually, forecast financials and manage your departments",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pre-Launch. While we are in very early alpha, all access (within fair limits) will be free.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/fintune-team-manager"
+ },
+ {
+  "name": "Git-Brief.app",
+  "slug": "gitwrapped-io",
+  "publisher": "GitBrief",
+  "publisher_login": "GitWrapped",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "GitBrief - Turn GitHub activity into board-ready PDFs. Privacy focuses AI insights",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. 1 board-ready PDF per repo, no credit card, instant generation, read-only & privacy-first 🔒",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 18,
+  "url": "https://github.com/marketplace/gitwrapped-io"
+ },
+ {
+  "name": "GitHub SmartBoard",
+  "slug": "dsb-for-github",
+  "publisher": "Canarys Automations",
+  "publisher_login": "CanarysAutomations",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Ultimate end-to-end and one-stop Dashboard for GitHub",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Ultimate end-to-end and one stop Dashboard for GitHub",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 81,
+  "url": "https://github.com/marketplace/dsb-for-github"
+ },
+ {
+  "name": "GitInsights",
+  "slug": "gitinsights-io",
+  "publisher": "GitInsights",
+  "publisher_login": "gitinsights-io",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Code quality",
+    "slug": "code-quality"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Engineering Insights. Analyze velocity and output. Measure AI impact",
+  "pricing": "Payant (dès 4 $/mois)",
+  "plans": [
+   {
+    "name": "GitInsights 2.0. Engineering metrics for organizations",
+    "price": "$4",
+    "monthlyPriceInCents": 400,
+    "isPaid": true
+   }
+  ],
+  "installations": 216,
+  "url": "https://github.com/marketplace/gitinsights-io"
+ },
+ {
+  "name": "GitSavvy",
+  "slug": "gitrhythm-com",
+  "publisher": "Bryce Thomsen",
+  "publisher_login": "brycethomsen",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Track pull request metrics during business hours",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 5,
+  "url": "https://github.com/marketplace/gitrhythm-com"
+ },
+ {
+  "name": "iftrue.co",
+  "slug": "iftrue-co",
+  "publisher": "IFTRUE",
+  "publisher_login": "iftrueco",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "iftrue leverages developer experience and DORA metrics to provide insights that enhance team productivity, engagement, and we",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "iftrue. Access to all iftrue features, no credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/iftrue-co"
+ },
+ {
+  "name": "Issues REST API Function",
+  "slug": "issues-rest-api-function",
+  "publisher": "Team Amaze",
+  "publisher_login": "TeamAmaze",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Want to automate GitHub issue creation? Use this app and get away with the burden of implementing GitHub authentication APIs",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free use API",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 131,
+  "url": "https://github.com/marketplace/issues-rest-api-function"
+ },
+ {
+  "name": "JellyBeanBot",
+  "slug": "jellybeanbot",
+  "publisher": "Jelly Bean Jar",
+  "publisher_login": "jellybeanjar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Dependency management",
+    "slug": "dependency-management"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "An app that scans your repo for jellybean.yml files and syncs the details with your Jelly Bean Jar account",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 22,
+  "url": "https://github.com/marketplace/jellybeanbot"
+ },
+ {
+  "name": "joyn.one",
+  "slug": "joyn-one",
+  "publisher": "Joyn",
+  "publisher_login": "JoynConnect",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Translating product & engineering progress for customer-facing teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Github <> Joyn Integration . Connect your Github repositories to your Joyn account to map releases, commits, and other deployment activities.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 3,
+  "url": "https://github.com/marketplace/joyn-one"
+ },
+ {
+  "name": "Links for Confluence",
+  "slug": "links-for-confluence",
+  "publisher": "Move Work Forward",
+  "publisher_login": "moveworkforward",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Publishing",
+    "slug": "publishing"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Brings information from Github to Confluence from Atlassian",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Github Links for Confluence. Display Github information in Confluence",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 249,
+  "url": "https://github.com/marketplace/links-for-confluence"
+ },
+ {
+  "name": "MultitudesCo",
+  "slug": "multitudesco",
+  "publisher": "Multitudes",
+  "publisher_login": "MultitudesCo",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Analytics and coaching to create happier, higher-performing teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pilot . This plan is for organizations who are participating in a pilot of Multitudes.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 82,
+  "url": "https://github.com/marketplace/multitudesco"
+ },
+ {
+  "name": "OkayHQ",
+  "slug": "okayhq",
+  "publisher": "Okay Software Inc.",
+  "publisher_login": "OkayHQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Analytics for dev tools",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter Account. For teams of 10 or less",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 107,
+  "url": "https://github.com/marketplace/okayhq"
+ },
+ {
+  "name": "Portable Reputation (Test)",
+  "slug": "portable-reputation-test",
+  "publisher": "Vitaly Rudenko",
+  "publisher_login": "vitalyrudenko-affinidi",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Portable Reputation (Test)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/portable-reputation-test"
+ },
+ {
+  "name": "Sliteteam",
+  "slug": "sliteteam",
+  "publisher": "Slite",
+  "publisher_login": "sliteteam",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Seamlessly syncing GitHub and Slite. Unfurl, and synchronize GitHub issues and PR within your AI-powered Slite knowledge base",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Seamlessly syncing GitHub and Slite. Unfurl, and synchronize GitHub issues and PR within your AI-powered Slite knowledge base",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 362,
+  "url": "https://github.com/marketplace/sliteteam"
+ },
+ {
+  "name": "Snitch-Bot",
+  "slug": "snitch-bot",
+  "publisher": "Debjeet Das",
+  "publisher_login": "dasdebjeet",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "A GitHub App built with Probot that A Probot app and whatsapp-web.js which will send update about your repo in whatsapp",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Starter. Hey! Its free. Happy coding....😊😊",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 73,
+  "url": "https://github.com/marketplace/snitch-bot"
+ },
+ {
+  "name": "SourceTraq",
+  "slug": "sourcetraq",
+  "publisher": "Shridhar TL",
+  "publisher_login": "shridhar-tl",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "SourceTraq provides detailed commit and PR analytics to help teams boost collaboration and optimize development workflows",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Starter Plan. Get started with SourceTraq’s full-featured analytics for your GitHub repositories at no cost. Ideal for individual developers and small teams.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/sourcetraq"
+ },
+ {
+  "name": "Summer Connector",
+  "slug": "summer-connector",
+  "publisher": "Summer",
+  "publisher_login": "SummerForeverCo",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Create GitHub Connectors in Summer",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. The Summer Connector is free to use for all Summer customers",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 2,
+  "url": "https://github.com/marketplace/summer-connector"
+ },
+ {
+  "name": "SuperBeings Connector",
+  "slug": "superbeings-connector",
+  "publisher": "SuperBeings",
+  "publisher_login": "SuperBeings",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Connector to help monitor development metrics on SuperBeings dashboard",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/superbeings-connector"
+ },
+ {
+  "name": "Swarmia",
+  "slug": "swarmia",
+  "publisher": "Swarmia",
+  "publisher_login": "swarmia",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Chat",
+    "slug": "chat"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Measure and improve developer productivity — works with Jira, Linear, Slack, and Teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Swarmia. Access to all Swarmia features, no credit card required.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 1898,
+  "url": "https://github.com/marketplace/swarmia"
+ },
+ {
+  "name": "TechieRank.com",
+  "slug": "techierank-com",
+  "publisher": "Reputationaire",
+  "publisher_login": "reputationaire",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Check your GitHub (& Stack Overflow) rank & share a free verified credential of ranking & account ownership to your LinkedIn",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Check your GitHub (& Stack Overflow) rank & share a free verified credential of ranking & account ownership to your LinkedIn!",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 27,
+  "url": "https://github.com/marketplace/techierank-com"
+ },
+ {
+  "name": "Uplevel for GitHub",
+  "slug": "uplevel-for-github",
+  "publisher": "UplevelTeam",
+  "publisher_login": "UpLevelTeam",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Connect GitHub data to measure what drives delivery: team dynamics, workflow friction, environment efficiency, and AI impact",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Uplevel GitHub Connector. Free for Uplevel platform customers. Not a standalone product. Visit uplevelteam.com to learn about platform pricing and features",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 4,
+  "url": "https://github.com/marketplace/uplevel-for-github"
+ },
+ {
+  "name": "Valven Atlas",
+  "slug": "valven-atlas",
+  "publisher": "Valven",
+  "publisher_login": "valven",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "Valven Atlas enables retrieving advanced insights on the software delivery process for the engineering teams",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Plan. Free for 1 repository.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 7,
+  "url": "https://github.com/marketplace/valven-atlas"
+ },
+ {
+  "name": "Workflow Reporter",
+  "slug": "workflow-reporter",
+  "publisher": "Divyanshu Shekhar",
+  "publisher_login": "divshekhar",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Reporting",
+   "slug": "reporting"
+  },
+  "description": "A GitHub app to report failed workflow job actions and notify PR creator with custom report messages for failed task",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free Reporting. Free version of workflow reporter",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 41,
+  "url": "https://github.com/marketplace/workflow-reporter"
+ }
+]
