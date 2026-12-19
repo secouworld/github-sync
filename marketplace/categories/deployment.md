@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Deployment
 
-58 applications dont Deployment est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+59 applications dont Deployment est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | D2X Launchpad | MuseLab D2X | Create repositories fully configured for Well-Architected Salesforce development preconfigured for Actions and Codespaces | Gratuit | [Page officielle](https://github.com/marketplace/d2x-launchpad) |
 | Dash by Resizes | resizes | A self-service platform for software development teams that accelerates deployment by simplifying cloud infrastructure | Gratuit + payant (dès 18 $/mois) | [Page officielle](https://github.com/marketplace/dash-by-resizes) |
 | Deliverybot | Deliverybot | Deploy your code using GitHub API's. Automatic deployments, PR deployments and integrations for any service | Gratuit | [Page officielle](https://github.com/marketplace/deliverybot) |
+| Deploybot-app | poseidon | Manage and automate Github Deployments across repos and organizations | Gratuit + payant (dès 4 $/mois) | [Page officielle](https://github.com/marketplace/deploybot-app) |
 | Deployment.io | Deployment.io | Simple and powerful AI-powered DevOps & SRE assistant that saves time and enhances developer experience | Gratuit | [Page officielle](https://github.com/marketplace/deployment-io) |
 | DeployWizard | Digital Subversion | Create preview URLs for your Pull Requests with DeployWizard | Gratuit | [Page officielle](https://github.com/marketplace/deploywizard) |
 | Devopness | Devopness | Deploy your apps and open-source repos to any cloud (AWS, Azure, GCP, DigitalOcean, Hetzner, and more) | Gratuit | [Page officielle](https://github.com/marketplace/devopness) |

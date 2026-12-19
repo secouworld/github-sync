@@ -407,6 +407,51 @@
   "url": "https://github.com/marketplace/deliverybot"
  },
  {
+  "name": "Deploybot-app",
+  "slug": "deploybot-app",
+  "publisher": "poseidon",
+  "publisher_login": "poseidon",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Deployment",
+    "slug": "deployment"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Deployment",
+   "slug": "deployment"
+  },
+  "description": "Manage and automate Github Deployments across repos and organizations",
+  "pricing": "Gratuit + payant (dès 4 $/mois)",
+  "plans": [
+   {
+    "name": "Free Tier",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Pro Plan",
+    "price": "$4",
+    "monthlyPriceInCents": 400,
+    "isPaid": true
+   },
+   {
+    "name": "Startup Plan",
+    "price": "$6",
+    "monthlyPriceInCents": 600,
+    "isPaid": true
+   }
+  ],
+  "installations": 426,
+  "url": "https://github.com/marketplace/deploybot-app"
+ },
+ {
   "name": "Deployment.io",
   "slug": "deployment-io",
   "publisher": "Deployment.io",
