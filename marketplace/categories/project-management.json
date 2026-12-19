@@ -2402,6 +2402,45 @@
   "url": "https://github.com/marketplace/mokuren-chrome-extension"
  },
  {
+  "name": "Mokuren for GitHub",
+  "slug": "mokuren-for-github",
+  "publisher": "tinp-lab",
+  "publisher_login": "tinp-lab",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Code review",
+    "slug": "code-review"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Open GitHub Issues in the sidebar",
+  "pricing": "Payant (dès 2 $/mois)",
+  "plans": [
+   {
+    "name": "Standard",
+    "price": "$2",
+    "monthlyPriceInCents": 200,
+    "isPaid": true
+   },
+   {
+    "name": "Developer support",
+    "price": "$5",
+    "monthlyPriceInCents": 500,
+    "isPaid": true
+   }
+  ],
+  "installations": 122,
+  "url": "https://github.com/marketplace/mokuren-for-github"
+ },
+ {
   "name": "monday.com + GitHub",
   "slug": "monday-com-github",
   "publisher": "monday.com",
@@ -3840,6 +3879,51 @@
   "url": "https://github.com/marketplace/tagdebt-bot"
  },
  {
+  "name": "Tara AI",
+  "slug": "tara-ai",
+  "publisher": "Optimal AI",
+  "publisher_login": "Optimal-AI",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "AI Assisted",
+    "slug": "ai-assisted"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "Collaborate as a team from requirement to release in one platform. Syncs to Github issues & your entire workflow in real-time",
+  "pricing": "Gratuit + payant (dès 8 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Premium",
+    "price": "$8",
+    "monthlyPriceInCents": 800,
+    "isPaid": true
+   },
+   {
+    "name": "Co-pilot",
+    "price": "$15",
+    "monthlyPriceInCents": 1500,
+    "isPaid": true
+   }
+  ],
+  "installations": 1476,
+  "url": "https://github.com/marketplace/tara-ai"
+ },
+ {
   "name": "TaskBounty Autopilot",
   "slug": "taskbounty-bounties",
   "publisher": "eliottreich",
@@ -4437,5 +4521,68 @@
   ],
   "installations": 1167,
   "url": "https://github.com/marketplace/zerocrat"
+ },
+ {
+  "name": "Zube",
+  "slug": "zube",
+  "publisher": "zube",
+  "publisher_login": "zubeio",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Project management",
+    "slug": "project-management"
+   },
+   {
+    "name": "Support",
+    "slug": "support"
+   }
+  ],
+  "primary_category": {
+   "name": "Project management",
+   "slug": "project-management"
+  },
+  "description": "An Agile project management tool that seamlessly integrates with GitHub Issues",
+  "pricing": "Gratuit + payant (dès 100 $/mois)",
+  "plans": [
+   {
+    "name": "Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Micro",
+    "price": "$100",
+    "monthlyPriceInCents": 10000,
+    "isPaid": true
+   },
+   {
+    "name": "Startup",
+    "price": "$250",
+    "monthlyPriceInCents": 25000,
+    "isPaid": true
+   },
+   {
+    "name": "Small Business",
+    "price": "$500",
+    "monthlyPriceInCents": 50000,
+    "isPaid": true
+   },
+   {
+    "name": "Growing Business",
+    "price": "$1,000",
+    "monthlyPriceInCents": 100000,
+    "isPaid": true
+   },
+   {
+    "name": "Large Business",
+    "price": "$2,000",
+    "monthlyPriceInCents": 200000,
+    "isPaid": true
+   }
+  ],
+  "installations": 3841,
+  "url": "https://github.com/marketplace/zube"
  }
 ]

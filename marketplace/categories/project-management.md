@@ -1,6 +1,6 @@
 # SecouWorld Marketplace — Project management
 
-137 applications dont Project management est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
+140 applications dont Project management est la catégorie principale. Chaque lien redirige vers la page officielle GitHub Marketplace.
 
 | App | Éditeur | Description | Prix | Lien |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@
 | Mento Book | Alexis Laporte | Your GitHub docs as a branded portal and a MCP integration | Gratuit | [Page officielle](https://github.com/marketplace/mento-book) |
 | MiddlewareHQ | Middleware | Middleware is a product for engineering leaders to prevent delivery delays and people burnouts | Gratuit | [Page officielle](https://github.com/marketplace/middlewarehq) |
 | Mokuren chrome extension | tinp-lab | It's time to stop filling up your browser tab with GitHub issues | Gratuit | [Page officielle](https://github.com/marketplace/mokuren-chrome-extension) |
+| Mokuren for GitHub | tinp-lab | Open GitHub Issues in the sidebar | Payant (dès 2 $/mois) | [Page officielle](https://github.com/marketplace/mokuren-for-github) |
 | monday.com + GitHub | monday.com | GitHub for monday.com empowers teams to extend their level of automation to address both updates and actions taken in GitHub | Gratuit | [Page officielle](https://github.com/marketplace/monday-com-github) |
 | Mosaic AI Integration | Mosaic | Mosaic is the AI-Powered workforce management software that is radically changing how companies are operated | Gratuit | [Page officielle](https://github.com/marketplace/mosaic-ai-integration) |
 | MyRepoBot for Discord | Redwerk | Connect Github to Discord, configure notifications, and keep up with your repositories updates | Gratuit | [Page officielle](https://github.com/marketplace/myrepobot-for-discord) |
@@ -122,6 +123,7 @@
 | SyncDepot | Martin Miglio | Synchronize your repository's issues and releases with clients. IN DEVELOPMENT | Gratuit | [Page officielle](https://github.com/marketplace/syncdepot) |
 | Tability for Github | Tability | Connect work to the goals that matter | Gratuit | [Page officielle](https://github.com/marketplace/tability-for-github) |
 | TagDebt bot | João Paulo Biazotto | Identify technical debt in issues using ML, and automatically assign labels to facilitate issue management | Gratuit | [Page officielle](https://github.com/marketplace/tagdebt-bot) |
+| Tara AI | Optimal AI | Collaborate as a team from requirement to release in one platform. Syncs to Github issues & your entire workflow in real-time | Gratuit + payant (dès 8 $/mois) | [Page officielle](https://github.com/marketplace/tara-ai) |
 | TaskBounty Autopilot | eliottreich | Verified pull requests for your repo. We lift coverage to 80%, proven in a sandbox against your tests before you merge | Gratuit | [Page officielle](https://github.com/marketplace/taskbounty-bounties) |
 | Teamlytics | Alex Grinman | Team leader board and statistics on code contributions, PRs, code reviews, closing issues, and project managment | Gratuit | [Page officielle](https://github.com/marketplace/teamlytics) |
 | Tegro a Build SDK | Tegro — DeFi & Web3 | Easy integration to add and test code. Allows you to manage the project and make changes from the control panel | Gratuit | [Page officielle](https://github.com/marketplace/tegro-a-build-sdk) |
@@ -141,3 +143,4 @@
 | Zendesk and GitHub integration by Git-Zen | Git-Zen | Sync Zendesk tickets to GitHub issues/PRs. Support sees when fixes ship. Engineers stop getting pinged for status updates | Gratuit | [Page officielle](https://github.com/marketplace/git-zen) |
 | Zenhub | Zenhub | Project management that's seamlessly integrated with GitHub’s data & interface, builds powerful insights & automates tasks | Gratuit | [Page officielle](https://github.com/marketplace/zenhub) |
 | Zerocrat | Zerocracy | A project manager that never sleeps | Gratuit | [Page officielle](https://github.com/marketplace/zerocrat) |
+| Zube | zube | An Agile project management tool that seamlessly integrates with GitHub Issues | Gratuit + payant (dès 100 $/mois) | [Page officielle](https://github.com/marketplace/zube) |
