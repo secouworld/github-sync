@@ -1,0 +1,258 @@
+[
+ {
+  "name": "AmblyopiaTreatment",
+  "slug": "amblyopiatreatment",
+  "publisher": "Daniil Gourianov",
+  "publisher_login": "Daniil-Gourianov",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "the training and rehabilitation of disorders of binocular and monocular vision",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "pl. https://play.google.com/store/apps/dev?id=5051819208088601877",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/amblyopiatreatment"
+ },
+ {
+  "name": "Beetle App",
+  "slug": "beetle-app",
+  "publisher": "Ömer Karaca",
+  "publisher_login": "karacca",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "Reporting",
+    "slug": "reporting"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Collect feedback & bug reports on your Android apps into your GitHub Issues",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free for both open source and private projects",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 58,
+  "url": "https://github.com/marketplace/beetle-app"
+ },
+ {
+  "name": "Codeit",
+  "slug": "codeit-codes",
+  "publisher": "Codeit",
+  "publisher_login": "codeitcodes",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "IDEs",
+    "slug": "ides"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Mobile code editor connected to Git",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 449,
+  "url": "https://github.com/marketplace/codeit-codes"
+ },
+ {
+  "name": "ObsiSync",
+  "slug": "obsisync",
+  "publisher": "Robera Tadesse",
+  "publisher_login": "Roberamelaek",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "Learning",
+    "slug": "learning"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Github Synced note taking app for mobile",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ObsiSynce yearly. No payment plan for know",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 6,
+  "url": "https://github.com/marketplace/obsisync"
+ },
+ {
+  "name": "OctodroidBuildService",
+  "slug": "octodroidbuildservice",
+  "publisher": "pokemaniac05",
+  "publisher_login": "pokemaniac05",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "This app is a rolling-release distribution of Octodroid (unofficial open-source Github client for Android devices)",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "pokemaniac05. OctodroidBuildService price plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 32,
+  "url": "https://github.com/marketplace/octodroidbuildservice"
+ },
+ {
+  "name": "Push To Display",
+  "slug": "push-to-display",
+  "publisher": "PushToDisplay",
+  "publisher_login": "pushtodisplay",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "Monitoring",
+    "slug": "monitoring"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Push content to boards on iOS and Android devices via HTTP, CLI, GitHub Action, or MCP with panel-targeted routing",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Free. Free",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 19,
+  "url": "https://github.com/marketplace/push-to-display"
+ },
+ {
+  "name": "Vigil: Background Video & Recorder",
+  "slug": "vigil-secret-video-recorder",
+  "publisher": "Devsig Technologies Private Limited",
+  "publisher_login": "devsig",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   },
+   {
+    "name": "Utilities",
+    "slug": "utilities"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Stay Secure | Record Safely | Background Voice & Video Recorder",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Vigil. Vigil allows you to record videos in background mode or when the phone is in a locked state.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 0,
+  "url": "https://github.com/marketplace/vigil-secret-video-recorder"
+ },
+ {
+  "name": "ZLGithubClient",
+  "slug": "zlgithubclient",
+  "publisher": "Angel",
+  "publisher_login": "MengAndJie",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile",
+   "slug": "mobile"
+  },
+  "description": "Github iOS Client based on Github REST V3 API and GraphQL V4 API",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "ZLGithubClient. Github iOS Client based on Github REST V3 API and GraphQL V4 API",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 16997,
+  "url": "https://github.com/marketplace/zlgithubclient"
+ }
+]
