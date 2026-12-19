@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Bitrise",
+  "slug": "bitrise-checks",
+  "publisher": "Bitrise",
+  "publisher_login": "bitrise-io",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile CI",
+   "slug": "mobile-ci"
+  },
+  "description": "Bitrise Checks brings Bitrise's mobile CICD into GitHub: Kick off workflows and see build results right there",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Hobby Plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   },
+   {
+    "name": "Open Source plan",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 15090,
+  "url": "https://github.com/marketplace/bitrise-checks"
+ },
+ {
+  "name": "Codemagic CI/CD",
+  "slug": "codemagic-ci-cd",
+  "publisher": "Nevercode",
+  "publisher_login": "NevercodeHQ",
+  "verified_publisher": true,
+  "categories": [
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   },
+   {
+    "name": "Continuous integration",
+    "slug": "continuous-integration"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile CI",
+   "slug": "mobile-ci"
+  },
+  "description": "Cloud-based continuous integration and delivery for Android, iOS, Flutter, React Native, Ionic and Unity projects",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Pay as you go. 500 min of build time on macOS M2 free every month. Only pay for what you use.",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 281068,
+  "url": "https://github.com/marketplace/codemagic-ci-cd"
+ },
+ {
+  "name": "Emerge Tools",
+  "slug": "emerge-tools",
+  "publisher": "Emerge Tools",
+  "publisher_login": "EmergeTools",
+  "verified_publisher": false,
+  "categories": [
+   {
+    "name": "Mobile CI",
+    "slug": "mobile-ci"
+   },
+   {
+    "name": "Mobile",
+    "slug": "mobile"
+   }
+  ],
+  "primary_category": {
+   "name": "Mobile CI",
+   "slug": "mobile-ci"
+  },
+  "description": "Monitor & optimize mobile app performance, get alerted of regressions before they reach your users",
+  "pricing": "Gratuit",
+  "plans": [
+   {
+    "name": "Emerge Tools Free Github Companion. Our Github app is free to use with any active Emerge subscription",
+    "price": "$0",
+    "monthlyPriceInCents": 0,
+    "isPaid": false
+   }
+  ],
+  "installations": 365,
+  "url": "https://github.com/marketplace/emerge-tools"
+ }
+]
